@@ -5,13 +5,13 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Lora&weight=500&size=22&pause=1300&color=B4532A&center=true&vCenter=true&width=760&lines=%F0%9F%8C%B8+Retrieval+that+respects+who+is+asking;%F0%9F%8C%BF+Guardrails+before+and+after+the+model;%F0%9F%8D%82+Evaluations+on+every+release;%E2%9D%84%EF%B8%8F+Voice+agents+that+talk+back+in+real+time" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Lora&weight=500&size=22&pause=1300&color=4D7C3A&center=true&vCenter=true&width=760&lines=%F0%9F%8C%B2+Retrieval+that+respects+who+is+asking;%F0%9F%8C%BF+Guardrails+before+and+after+the+model;%F0%9F%8D%82+Evaluations+on+every+release;%E2%9D%84%EF%B8%8F+Voice+agents+that+talk+back+in+real+time" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <a href="https://hariomacharya.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hariomacharya.vercel.app-D9467A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/hariom-a-218649318/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2F8F46?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:hariomacharya2@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-C2410C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://hariomacharya.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hariomacharya.vercel.app-2E5A3A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/hariom-a-218649318/"><img src="https://img.shields.io/badge/LinkedIn-Connect-34485E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hariomacharya2@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-B45309?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -22,7 +22,7 @@ I'm a final-year Computer Engineering student at LDRP-ITR who builds **applied A
 
 <table>
 <tr>
-<td width="25%" align="center">🌸<br><b>Spring</b><br><sub>Retrieval that respects<br>who is asking</sub></td>
+<td width="25%" align="center">🌱<br><b>Spring</b><br><sub>Retrieval that respects<br>who is asking</sub></td>
 <td width="25%" align="center">🌿<br><b>Summer</b><br><sub>Guardrails before and<br>after the model</sub></td>
 <td width="25%" align="center">🍂<br><b>Autumn</b><br><sub>Evaluations that run<br>on every release</sub></td>
 <td width="25%" align="center">❄️<br><b>Winter</b><br><sub>Quiet, reliable apps<br>around it all</sub></td>
@@ -95,7 +95,7 @@ Built **EaseExpense**, a full-stack expense tracker: budget limits with automate
 ## 🌾 GitHub activity
 
 <p align="center">
-  <img width="49%" src="https://streak-stats.demolab.com/?user=HariomAcharya17&hide_border=true&background=FFF8F0&ring=D9467A&fire=E8772E&currStreakNum=3B2A20&sideNums=3B2A20&currStreakLabel=C2410C&sideLabels=6B5646&dates=8A7565&stroke=E9DCCB" alt="HariomAcharya17's GitHub streak" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=HariomAcharya17&hide_border=true&background=F7F5EE&ring=4D7C3A&fire=C2410C&currStreakNum=3B2A20&sideNums=3B2A20&currStreakLabel=C2410C&sideLabels=6B5646&dates=8A7565&stroke=D8CBB8" alt="HariomAcharya17's GitHub streak" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/HariomAcharya17/HariomAcharya17/main/metrics.isocalendar.svg" width="100%" alt="Isometric contribution calendar" />
@@ -108,9 +108,9 @@ Built **EaseExpense**, a full-stack expense tracker: budget limits with automate
 <p align="center"><sub>Most of my work lives in private repositories. These public ones are a glimpse ✨</sub></p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HariomAcharya17&label=Profile%20views&color=D9467A&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=HariomAcharya17&label=Profile%20views&color=2E5A3A&style=flat-square" alt="Profile views" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:F9A8C9,33:9ED48A,66:F2A33A,100:C9D7EA" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:5E9A3A,33:2F6B3F,66:B45309,100:5C6F84" width="100%" alt="" />
 </p>

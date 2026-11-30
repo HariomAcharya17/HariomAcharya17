@@ -1,68 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="370" viewBox="0 0 600 370" role="img" aria-label="EaseExpense: A budgeting app built during my internship at NST: daily spending against category limits, email alerts before you overspend, and monthly PDF statements.">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF3EE"/><stop offset="1" stop-color="#F9D9CC"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8F0E8"/><stop offset="1" stop-color="#EAD5C1"/></linearGradient>
     <clipPath id="c"><rect width="600" height="370" rx="22"/></clipPath>
   </defs>
   <g clip-path="url(#c)">
     <rect width="600" height="370" fill="url(#bg)"/>
-    <path d="M606 18 C 566 38, 526 36, 486 64" stroke="#7A5235" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M551 40 C 544 58, 536 70, 530 84" stroke="#7A5235" stroke-width="2.5" fill="none" stroke-linecap="round"/><g transform="translate(586 22) rotate(-45)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C2410C"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="2.8s" repeatCount="indefinite"/></path></g><g transform="translate(561 32) rotate(2)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#B45309"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.1s" repeatCount="indefinite"/></path></g><g transform="translate(534 40) rotate(-41)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#DC6B3A"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.4s" repeatCount="indefinite"/></path></g><g transform="translate(506 52) rotate(6)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C2410C"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.7s" repeatCount="indefinite"/></path></g><g transform="translate(486 64) rotate(-37)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#B45309"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.0s" repeatCount="indefinite"/></path></g><g transform="translate(540 64) rotate(10)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#DC6B3A"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.3s" repeatCount="indefinite"/></path></g><g transform="translate(528 84) rotate(-33)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C2410C"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.6s" repeatCount="indefinite"/></path></g><g transform="translate(576 42) rotate(14)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#B45309"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.9s" repeatCount="indefinite"/></path></g>
+    <path d="M606 18 C 566 38, 526 36, 486 64" stroke="#7A5235" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M551 40 C 544 58, 536 70, 530 84" stroke="#7A5235" stroke-width="2.5" fill="none" stroke-linecap="round"/><g transform="translate(586 22) rotate(-45)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9A3412"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="2.8s" repeatCount="indefinite"/></path></g><g transform="translate(561 32) rotate(2)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#B45309"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.1s" repeatCount="indefinite"/></path></g><g transform="translate(534 40) rotate(-41)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7C2D12"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.4s" repeatCount="indefinite"/></path></g><g transform="translate(506 52) rotate(6)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9A3412"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.7s" repeatCount="indefinite"/></path></g><g transform="translate(486 64) rotate(-37)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#B45309"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.0s" repeatCount="indefinite"/></path></g><g transform="translate(540 64) rotate(10)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7C2D12"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.3s" repeatCount="indefinite"/></path></g><g transform="translate(528 84) rotate(-33)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9A3412"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.6s" repeatCount="indefinite"/></path></g><g transform="translate(576 42) rotate(14)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#B45309"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.9s" repeatCount="indefinite"/></path></g>
     
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="11.5s" begin="-2.3s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="353 -20;398 185;335 390" dur="11.5s" begin="-2.3s" repeatCount="indefinite"/>
-      <g transform="scale(0.82)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;445" dur="11.5s" begin="-2.3s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C2410C"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="9.3s" begin="-4.1s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="396 -20;432 185;382 390" dur="9.3s" begin="-4.1s" repeatCount="indefinite"/>
+      <g transform="scale(0.67)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-297" dur="9.3s" begin="-4.1s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#B45309"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="9.2s" begin="-5.8s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="494 -20;536 185;477 390" dur="9.2s" begin="-5.8s" repeatCount="indefinite"/>
-      <g transform="scale(0.76)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-469" dur="9.2s" begin="-5.8s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#B45309"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
-      </g>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="8.3s" begin="-5.0s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="381 -20;341 185;397 390" dur="8.3s" begin="-5.0s" repeatCount="indefinite"/>
-      <g transform="scale(0.75)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;449" dur="8.3s" begin="-5.0s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#B45309"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
-      </g>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="11.6s" begin="-6.9s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="407 -20;340 185;434 390" dur="11.6s" begin="-6.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="10.5s" begin="-2.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="588 -20;534 185;610 390" dur="10.5s" begin="-2.4s" repeatCount="indefinite"/>
       <g transform="scale(0.92)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-477" dur="11.6s" begin="-6.9s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#B45309"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-182" dur="10.5s" begin="-2.4s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#B45309"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="10.3s" begin="-8.0s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="516 -20;582 185;490 390" dur="10.3s" begin="-8.0s" repeatCount="indefinite"/>
-      <g transform="scale(0.92)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-514" dur="10.3s" begin="-8.0s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C2410C"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="8.2s" begin="-2.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="568 -20;534 185;581 390" dur="8.2s" begin="-2.4s" repeatCount="indefinite"/>
+      <g transform="scale(0.65)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-314" dur="8.2s" begin="-2.4s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#B45309"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="11.7s" begin="-9.6s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="539 -20;591 185;518 390" dur="11.7s" begin="-9.6s" repeatCount="indefinite"/>
-      <g transform="scale(0.91)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;346" dur="11.7s" begin="-9.6s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#DC6B3A"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="11.9s" begin="-7.9s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="487 -20;540 185;465 390" dur="11.9s" begin="-7.9s" repeatCount="indefinite"/>
+      <g transform="scale(0.60)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-193" dur="11.9s" begin="-7.9s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9A3412"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="11.8s" begin="-2.9s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="381 -20;408 185;371 390" dur="11.8s" begin="-2.9s" repeatCount="indefinite"/>
-      <g transform="scale(0.63)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-533" dur="11.8s" begin="-2.9s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C2410C"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="13.0s" begin="-0.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="341 -20;275 185;368 390" dur="13.0s" begin="-0.5s" repeatCount="indefinite"/>
+      <g transform="scale(0.89)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;327" dur="13.0s" begin="-0.5s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9A3412"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
-    <text x="36" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#8C2F1B" opacity="0.75">LATE AUTUMN  ·  FULL-STACK PRODUCT</text>
-    <text x="34" y="118" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="44" font-style="italic" font-weight="700" fill="#3B2A20">EaseExpense</text>
-    <rect x="36" y="134" width="64" height="4" rx="2" fill="#8C2F1B" opacity="0.6"/>
-    <text x="36" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#6B5646">A budgeting app built during my internship at NST: daily</text><text x="36" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#6B5646">spending against category limits, email alerts before you</text><text x="36" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#6B5646">overspend, and monthly PDF statements.</text>
-    <g transform="translate(46 288)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C2410C" transform="rotate(40) scale(0.8)"/></g>
-    <text x="62" y="293" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="16" font-style="italic" fill="#8C2F1B">AI assistant that suggests where to save</text>
-    <rect x="36" y="314" width="61" height="26" rx="13" fill="#FCE4DA" stroke="#EFB7A2"/><text x="66" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8C2F1B">React</text><rect x="105" y="314" width="76" height="26" rx="13" fill="#FCE4DA" stroke="#EFB7A2"/><text x="143" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8C2F1B">Node.js</text><rect x="189" y="314" width="76" height="26" rx="13" fill="#FCE4DA" stroke="#EFB7A2"/><text x="227" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8C2F1B">Express</text><rect x="273" y="314" width="76" height="26" rx="13" fill="#FCE4DA" stroke="#EFB7A2"/><text x="310" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8C2F1B">MongoDB</text>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="8.4s" begin="-0.3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="491 -20;538 185;473 390" dur="8.4s" begin="-0.3s" repeatCount="indefinite"/>
+      <g transform="scale(0.80)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-467" dur="8.4s" begin="-0.3s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7C2D12"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="11.3s" begin="-4.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="469 -20;538 185;441 390" dur="11.3s" begin="-4.5s" repeatCount="indefinite"/>
+      <g transform="scale(0.71)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;523" dur="11.3s" begin="-4.5s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7C2D12"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      </g>
+    </g>
+    <text x="36" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#6E3416" opacity="0.75">HARVEST  ·  FULL-STACK PRODUCT</text>
+    <text x="34" y="118" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="42" font-weight="700" letter-spacing="-0.5" fill="#2B2118">EaseExpense</text>
+    <rect x="36" y="134" width="64" height="4" rx="2" fill="#6E3416" opacity="0.6"/>
+    <text x="36" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5A4A3C">A budgeting app built during my internship at NST: daily</text><text x="36" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5A4A3C">spending against category limits, email alerts before you</text><text x="36" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5A4A3C">overspend, and monthly PDF statements.</text>
+    <g transform="translate(46 288)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9A3412" transform="rotate(40) scale(0.8)"/></g>
+    <text x="62" y="293" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#6E3416">AI assistant that suggests where to save</text>
+    <rect x="36" y="314" width="61" height="26" rx="13" fill="#F1E2D3" stroke="#D6B394"/><text x="66" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6E3416">React</text><rect x="105" y="314" width="76" height="26" rx="13" fill="#F1E2D3" stroke="#D6B394"/><text x="143" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6E3416">Node.js</text><rect x="189" y="314" width="76" height="26" rx="13" fill="#F1E2D3" stroke="#D6B394"/><text x="227" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6E3416">Express</text><rect x="273" y="314" width="76" height="26" rx="13" fill="#F1E2D3" stroke="#D6B394"/><text x="310" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6E3416">MongoDB</text>
   </g>
-  <rect x="1" y="1" width="598" height="368" rx="21" fill="none" stroke="#EFB7A2" stroke-width="2"/>
+  <rect x="1" y="1" width="598" height="368" rx="21" fill="none" stroke="#D6B394" stroke-width="2"/>
 </svg>

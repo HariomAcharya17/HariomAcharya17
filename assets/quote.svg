@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="135" viewBox="0 0 900 135" role="img" aria-label="Push first. Ask forgiveness in the PR.">
   <defs>
     <linearGradient id="season" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D9467A"><animate attributeName="stop-color" values="#D9467A;#2F8F46;#C2410C;#5B7590;#D9467A" dur="24s" repeatCount="indefinite" /></stop>
-      <stop offset="100%" stop-color="#C2410C"><animate attributeName="stop-color" values="#C2410C;#5B7590;#D9467A;#2F8F46;#C2410C" dur="24s" repeatCount="indefinite" /></stop>
+      <stop offset="0%" stop-color="#4D7C3A"><animate attributeName="stop-color" values="#4D7C3A;#2F6B3F;#B45309;#4B6478;#4D7C3A" dur="24s" repeatCount="indefinite" /></stop>
+      <stop offset="100%" stop-color="#B45309"><animate attributeName="stop-color" values="#B45309;#4B6478;#4D7C3A;#2F6B3F;#B45309" dur="24s" repeatCount="indefinite" /></stop>
     </linearGradient>
-    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFBF5"/><stop offset="1" stop-color="#FBF0E2"/></linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F5EE"/><stop offset="1" stop-color="#ECE6D8"/></linearGradient>
   </defs>
-  <rect x="1" y="1" width="898" height="133" rx="24" fill="url(#paper)" stroke="#E9DCCB" stroke-width="2" />
-  <text x="450" y="82" text-anchor="middle" fill="url(#season)" font-family="Georgia, 'Palatino Linotype', serif" font-style="italic" font-size="40" font-weight="700">Push first. Ask forgiveness in the PR.</text>
-  <text x="60" y="78" font-size="28">🌸</text>
+  <rect x="1" y="1" width="898" height="133" rx="24" fill="url(#paper)" stroke="#D8CBB8" stroke-width="2" />
+  <text x="450" y="82" text-anchor="middle" fill="url(#season)" font-family="Georgia, 'Palatino Linotype', serif" font-style="italic" font-size="38" font-weight="700">Push first. Ask forgiveness in the PR.</text>
+  <text x="60" y="78" font-size="28">🌲</text>
   <text x="812" y="78" font-size="28">🍂</text>
 </svg>

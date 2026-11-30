@@ -1,23 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Hariom Acharya, Applied AI Engineer. A tree cycles through the four seasons as petals and leaves drift down.">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FBD5E5"><animate attributeName="stop-color" values="#FBD5E5;#CFE6FA;#F9D9B0;#DDE5EF;#FBD5E5" dur="24s" repeatCount="indefinite"/></stop>
-      <stop offset="0.55" stop-color="#FFF1F5"><animate attributeName="stop-color" values="#FFF1F5;#EAF6FF;#FFEBD2;#F2F5F9;#FFF1F5" dur="24s" repeatCount="indefinite"/></stop>
-      <stop offset="1" stop-color="#FFF8F0"><animate attributeName="stop-color" values="#FFF8F0;#F3FBF1;#FFF5E8;#FAFBFD;#FFF8F0" dur="24s" repeatCount="indefinite"/></stop>
+      <stop offset="0" stop-color="#C9DCC4"><animate attributeName="stop-color" values="#C9DCC4;#B9D3E6;#E9B97E;#C7D2DD;#C9DCC4" dur="24s" repeatCount="indefinite"/></stop>
+      <stop offset="0.55" stop-color="#E6EFDF"><animate attributeName="stop-color" values="#E6EFDF;#DCEAF3;#F4D6AE;#E1E7ED;#E6EFDF" dur="24s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#F5F3E8"><animate attributeName="stop-color" values="#F5F3E8;#F1F5F2;#F9EBD6;#F2F4F6;#F5F3E8" dur="24s" repeatCount="indefinite"/></stop>
     </linearGradient>
     <radialGradient id="sun" cx="50%" cy="50%" r="50%">
       <stop offset="0" stop-color="#FFF7D6" stop-opacity="0.95"/>
       <stop offset="1" stop-color="#FFE7A8" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F7F5EE" stop-opacity="0.92"/>
+      <stop offset="0.42" stop-color="#F7F5EE" stop-opacity="0.78"/>
+      <stop offset="0.66" stop-color="#F7F5EE" stop-opacity="0"/>
+    </linearGradient>
     <clipPath id="frame"><rect width="1200" height="440" rx="26"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
     <rect width="1200" height="440" fill="url(#sky)"/>
     <circle cx="860" cy="80" r="120" fill="url(#sun)"><animate attributeName="r" values="110;125;110" dur="8s" repeatCount="indefinite"/></circle>
 
+    <!-- mountain ridges -->
+    <path d="M0 300 L120 210 L210 262 L330 150 L450 250 L560 190 L690 270 L800 175 L930 255 L1060 160 L1200 240 L1200 440 L0 440 Z" fill="#7C8FA3" opacity="0.55"><animate attributeName="fill" values="#7C8FA3;#6C8299;#8C7A6B;#A9B6C4;#7C8FA3" dur="24s" repeatCount="indefinite"/></path>
+    <path d="M330 150 L300 172 L318 170 L330 162 L344 172 L360 170 Z M800 175 L772 196 L790 194 L800 186 L812 196 L828 194 Z M1060 160 L1032 182 L1050 180 L1060 172 L1072 182 L1088 180 Z" fill="#ffffff" opacity="0.85"/>
+    <path d="M0 340 L150 262 L260 318 L380 240 L520 322 L640 268 L760 330 L900 262 L1040 324 L1200 280 L1200 440 L0 440 Z" fill="#5C6F84" opacity="0.6"><animate attributeName="fill" values="#5C6F84;#516780;#6B5848;#8E9DAE;#5C6F84" dur="24s" repeatCount="indefinite"/></path>
+    <path d="M11 308 L-7 371 L28 371 Z" fill="#2E4A36" opacity="0.85"/><rect x="9" y="371" width="4" height="8" fill="#4A3426"/><path d="M40 318 L23 382 L58 382 Z" fill="#2E4A36" opacity="0.85"/><rect x="38" y="382" width="4" height="8" fill="#4A3426"/><path d="M89 315 L71 379 L107 379 Z" fill="#2E4A36" opacity="0.85"/><rect x="87" y="379" width="4" height="8" fill="#4A3426"/><path d="M123 329 L110 374 L135 374 Z" fill="#2E4A36" opacity="0.85"/><rect x="121" y="374" width="4" height="8" fill="#4A3426"/><path d="M151 328 L140 366 L162 366 Z" fill="#2E4A36" opacity="0.85"/><rect x="149" y="366" width="4" height="8" fill="#4A3426"/><path d="M186 331 L173 377 L199 377 Z" fill="#2E4A36" opacity="0.85"/><rect x="184" y="377" width="4" height="8" fill="#4A3426"/><path d="M235 329 L220 381 L250 381 Z" fill="#2E4A36" opacity="0.85"/><rect x="233" y="381" width="4" height="8" fill="#4A3426"/><path d="M272 303 L253 372 L291 372 Z" fill="#2E4A36" opacity="0.85"/><rect x="270" y="372" width="4" height="8" fill="#4A3426"/><path d="M292 324 L280 369 L305 369 Z" fill="#2E4A36" opacity="0.85"/><rect x="290" y="369" width="4" height="8" fill="#4A3426"/><path d="M328 322 L312 380 L344 380 Z" fill="#2E4A36" opacity="0.85"/><rect x="326" y="380" width="4" height="8" fill="#4A3426"/><path d="M377 323 L362 376 L392 376 Z" fill="#2E4A36" opacity="0.85"/><rect x="375" y="376" width="4" height="8" fill="#4A3426"/><path d="M412 336 L401 377 L423 377 Z" fill="#2E4A36" opacity="0.85"/><rect x="410" y="377" width="4" height="8" fill="#4A3426"/><path d="M450 315 L433 378 L468 378 Z" fill="#2E4A36" opacity="0.85"/><rect x="448" y="378" width="4" height="8" fill="#4A3426"/><path d="M478 335 L465 379 L490 379 Z" fill="#2E4A36" opacity="0.85"/><rect x="476" y="379" width="4" height="8" fill="#4A3426"/><path d="M511 318 L493 382 L528 382 Z" fill="#2E4A36" opacity="0.85"/><rect x="509" y="382" width="4" height="8" fill="#4A3426"/><path d="M548 330 L534 381 L562 381 Z" fill="#2E4A36" opacity="0.85"/><rect x="546" y="381" width="4" height="8" fill="#4A3426"/><path d="M590 325 L578 368 L603 368 Z" fill="#2E4A36" opacity="0.85"/><rect x="588" y="368" width="4" height="8" fill="#4A3426"/><path d="M615 312 L596 379 L634 379 Z" fill="#2E4A36" opacity="0.85"/><rect x="613" y="379" width="4" height="8" fill="#4A3426"/><path d="M651 317 L633 382 L669 382 Z" fill="#2E4A36" opacity="0.85"/><rect x="649" y="382" width="4" height="8" fill="#4A3426"/><path d="M697 326 L683 375 L711 375 Z" fill="#2E4A36" opacity="0.85"/><rect x="695" y="375" width="4" height="8" fill="#4A3426"/><path d="M723 343 L712 382 L733 382 Z" fill="#2E4A36" opacity="0.85"/><rect x="721" y="382" width="4" height="8" fill="#4A3426"/><path d="M769 326 L754 381 L784 381 Z" fill="#2E4A36" opacity="0.85"/><rect x="767" y="381" width="4" height="8" fill="#4A3426"/><path d="M801 313 L782 379 L819 379 Z" fill="#2E4A36" opacity="0.85"/><rect x="799" y="379" width="4" height="8" fill="#4A3426"/><path d="M832 325 L819 371 L845 371 Z" fill="#2E4A36" opacity="0.85"/><rect x="830" y="371" width="4" height="8" fill="#4A3426"/><path d="M869 313 L853 370 L885 370 Z" fill="#2E4A36" opacity="0.85"/><rect x="867" y="370" width="4" height="8" fill="#4A3426"/><path d="M1206 320 L1191 375 L1221 375 Z" fill="#2E4A36" opacity="0.85"/><rect x="1204" y="375" width="4" height="8" fill="#4A3426"/>
     <!-- distant hills -->
-    <path d="M0 360 C 180 300, 340 330, 520 312 C 700 294, 860 340, 1200 300 L1200 440 L0 440 Z" fill="#A9D88F" opacity="0.55"><animate attributeName="fill" values="#A9D88F;#86C474;#D9AE72;#E2E8EF;#A9D88F" dur="24s" repeatCount="indefinite"/></path>
-    <path d="M0 392 C 220 350, 420 380, 640 366 C 860 352, 1010 390, 1200 370 L1200 440 L0 440 Z" fill="#BFE3A5"><animate attributeName="fill" values="#BFE3A5;#9ED48A;#E7C590;#EEF2F6;#BFE3A5" dur="24s" repeatCount="indefinite"/></path>
+    <path d="M0 360 C 180 300, 340 330, 520 312 C 700 294, 860 340, 1200 300 L1200 440 L0 440 Z" fill="#5F8A55" opacity="0.8"><animate attributeName="fill" values="#5F8A55;#3D6E48;#7C5A3A;#CDD6E0;#5F8A55" dur="24s" repeatCount="indefinite"/></path>
+    <path d="M0 392 C 220 350, 420 380, 640 366 C 860 352, 1010 390, 1200 370 L1200 440 L0 440 Z" fill="#7FA65A"><animate attributeName="fill" values="#7FA65A;#4F8A4B;#A8743E;#E8EDF2;#7FA65A" dur="24s" repeatCount="indefinite"/></path>
 
     <!-- the tree -->
     <g>
@@ -26,201 +36,210 @@
       <path d="M1030 250 C 1000 225, 960 215, 935 200" stroke="#7A5235" stroke-width="9" fill="none" stroke-linecap="round"/>
       <path d="M1034 235 C 1070 210, 1110 205, 1135 188" stroke="#7A5235" stroke-width="8" fill="none" stroke-linecap="round"/>
       <path d="M1032 215 C 1036 185, 1020 160, 1010 140" stroke="#7A5235" stroke-width="7" fill="none" stroke-linecap="round"/>
-      <circle cx="1013" cy="200" r="25" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="1042" cy="156" r="24" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="1036" cy="195" r="22" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="1089" cy="203" r="28" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="1115" cy="153" r="24" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="970" cy="151" r="30" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="997" cy="166" r="22" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="1073" cy="204" r="27" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="1097" cy="213" r="19" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="1009" cy="170" r="17" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="949" cy="176" r="27" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="967" cy="147" r="20" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="1014" cy="139" r="24" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="968" cy="176" r="22" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="1062" cy="172" r="22" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="1074" cy="222" r="17" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="1103" cy="204" r="27" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="996" cy="215" r="23" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="1056" cy="184" r="20" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="1019" cy="161" r="26" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="947" cy="142" r="22" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="960" cy="220" r="16" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="976" cy="227" r="23" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="1034" cy="149" r="19" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="1097" cy="146" r="18" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="926" cy="150" r="27" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="1018" cy="226" r="21" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="1067" cy="168" r="18" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="1025" cy="170" r="28" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="1030" cy="178" r="22" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="984" cy="147" r="18" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="1117" cy="154" r="26" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="1112" cy="130" r="28" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="977" cy="207" r="17" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="995" cy="194" r="30" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="1062" cy="214" r="17" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="956" cy="150" r="29" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="1137" cy="188" r="25" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="954" cy="111" r="24" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="1107" cy="231" r="30" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="972" cy="180" r="18" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="1001" cy="208" r="28" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle><circle cx="985" cy="172" r="29" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="1079" cy="224" r="16" fill="#F48FB6" opacity="0.92"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" repeatCount="indefinite"/></circle><circle cx="1003" cy="239" r="17" fill="#FBC4DA" opacity="0.92"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" repeatCount="indefinite"/></circle><circle cx="919" cy="165" r="21" fill="#F9A8C9" opacity="0.92"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" repeatCount="indefinite"/></circle>
+      <circle cx="1013" cy="200" r="25" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1042" cy="156" r="24" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1036" cy="195" r="22" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1089" cy="203" r="28" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1115" cy="153" r="24" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="970" cy="151" r="30" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="997" cy="166" r="22" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1073" cy="204" r="27" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1097" cy="213" r="19" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1009" cy="170" r="17" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="949" cy="176" r="27" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="967" cy="147" r="20" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1014" cy="139" r="24" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="968" cy="176" r="22" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1062" cy="172" r="22" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="1074" cy="222" r="17" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1103" cy="204" r="27" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="996" cy="215" r="23" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="1056" cy="184" r="20" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1019" cy="161" r="26" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="947" cy="142" r="22" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="960" cy="220" r="16" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="976" cy="227" r="23" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1034" cy="149" r="19" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="1097" cy="146" r="18" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="926" cy="150" r="27" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1018" cy="226" r="21" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="1067" cy="168" r="18" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1025" cy="170" r="28" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1030" cy="178" r="22" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="984" cy="147" r="18" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1117" cy="154" r="26" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="1112" cy="130" r="28" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="977" cy="207" r="17" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="995" cy="194" r="30" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="1062" cy="214" r="17" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="956" cy="150" r="29" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1137" cy="188" r="25" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="954" cy="111" r="24" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="1107" cy="231" r="30" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="972" cy="180" r="18" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1001" cy="208" r="28" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle><circle cx="985" cy="172" r="29" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="1079" cy="224" r="16" fill="#5E9A3A" opacity="0.92"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" repeatCount="indefinite"/></circle><circle cx="1003" cy="239" r="17" fill="#9CC65B" opacity="0.92"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" repeatCount="indefinite"/></circle><circle cx="919" cy="165" r="21" fill="#7DB34A" opacity="0.92"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <rect width="1200" height="440" fill="url(#mist)"/>
+
+    <!-- birds -->
+    <g fill="none" stroke="#3A3A3A" stroke-width="2" stroke-linecap="round" opacity="0.55">
+      <path d="M0 0 q6 -6 12 0 q6 -6 12 0"><animateTransform attributeName="transform" type="translate" values="420 70;760 40;1240 60" dur="26s" repeatCount="indefinite"/></path>
+      <path d="M0 0 q5 -5 10 0 q5 -5 10 0"><animateTransform attributeName="transform" type="translate" values="380 92;720 64;1210 84" dur="26s" repeatCount="indefinite"/></path>
+      <path d="M0 0 q4 -4 8 0 q4 -4 8 0"><animateTransform attributeName="transform" type="translate" values="450 100;790 80;1260 96" dur="26s" repeatCount="indefinite"/></path>
     </g>
 
     <!-- text -->
-    <text x="70" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="5" fill="#6B5646">APPLIED AI ENGINEER</text>
-    <text x="66" y="182" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="78" font-style="italic" font-weight="700" fill="#3B2A20">Hariom Acharya</text>
-    <rect x="72" y="204" width="300" height="5" rx="2.5" fill="#D9467A"><animate attributeName="fill" values="#D9467A;#2F8F46;#C2410C;#5B7590;#D9467A" dur="24s" repeatCount="indefinite"/></rect>
-    <text x="72" y="252" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="26" fill="#3B2A20">I build LLM pipelines that grow, carefully, into</text>
-    <text x="72" y="286" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="26" fill="#3B2A20">products people can trust.</text>
-    <text x="72" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#6B5646">RAG  ·  guardrails  ·  evaluations  ·  voice agents  ·  full-stack apps</text>
-    <text x="72" y="400" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="17" font-style="italic"><tspan fill="#D9467A">spring<animate attributeName="opacity" values="1;0.28;0.28;0.28;1" dur="24s" calcMode="discrete" repeatCount="indefinite"/></tspan><tspan fill="#B9A89A">  ·  </tspan><tspan fill="#2F8F46">summer<animate attributeName="opacity" values="0.28;1;0.28;0.28;0.28" dur="24s" calcMode="discrete" repeatCount="indefinite"/></tspan><tspan fill="#B9A89A">  ·  </tspan><tspan fill="#C2410C">autumn<animate attributeName="opacity" values="0.28;0.28;1;0.28;0.28" dur="24s" calcMode="discrete" repeatCount="indefinite"/></tspan><tspan fill="#B9A89A">  ·  </tspan><tspan fill="#5B7590">winter<animate attributeName="opacity" values="0.28;0.28;0.28;1;0.28" dur="24s" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
+    <text x="70" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="5" fill="#5A4A3C">APPLIED AI ENGINEER</text>
+    <text x="66" y="182" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="76" font-weight="700" letter-spacing="-1" fill="#2B2118">Hariom Acharya</text>
+    <rect x="72" y="204" width="300" height="5" rx="2.5" fill="#4D7C3A"><animate attributeName="fill" values="#4D7C3A;#2F6B3F;#B45309;#4B6478;#4D7C3A" dur="24s" repeatCount="indefinite"/></rect>
+    <text x="72" y="252" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="26" fill="#2B2118">I build LLM pipelines that hold their ground</text>
+    <text x="72" y="286" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="26" fill="#2B2118">in production, in every season.</text>
+    <text x="72" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5A4A3C">RAG  ·  guardrails  ·  evaluations  ·  voice agents  ·  full-stack apps</text>
+    <text x="72" y="400" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="17" font-style="italic"><tspan fill="#4D7C3A">spring<animate attributeName="opacity" values="1;0.28;0.28;0.28;1" dur="24s" calcMode="discrete" repeatCount="indefinite"/></tspan><tspan fill="#9C8B7C">  ·  </tspan><tspan fill="#2F6B3F">summer<animate attributeName="opacity" values="0.28;1;0.28;0.28;0.28" dur="24s" calcMode="discrete" repeatCount="indefinite"/></tspan><tspan fill="#9C8B7C">  ·  </tspan><tspan fill="#B45309">autumn<animate attributeName="opacity" values="0.28;0.28;1;0.28;0.28" dur="24s" calcMode="discrete" repeatCount="indefinite"/></tspan><tspan fill="#9C8B7C">  ·  </tspan><tspan fill="#4B6478">winter<animate attributeName="opacity" values="0.28;0.28;0.28;1;0.28" dur="24s" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
 
     
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="16.2s" begin="-5.4s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="638 -30;576 220;662 470" dur="16.2s" begin="-5.4s" repeatCount="indefinite"/>
-      <g transform="scale(0.83)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-475" dur="16.2s" begin="-5.4s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#F9A8C9"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
-      </g>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="12.8s" begin="-0.4s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="620 -30;658 220;605 470" dur="12.8s" begin="-0.4s" repeatCount="indefinite"/>
-      <g transform="scale(0.72)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-429" dur="12.8s" begin="-0.4s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#FBC4DA"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
-      </g>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="15.8s" begin="-5.5s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="958 -30;929 220;969 470" dur="15.8s" begin="-5.5s" repeatCount="indefinite"/>
-      <g transform="scale(1.28)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-349" dur="15.8s" begin="-5.5s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#F9A8C9"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
-      </g>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="17.9s" begin="-10.9s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="580 -30;646 220;554 470" dur="17.9s" begin="-10.9s" repeatCount="indefinite"/>
-      <g transform="scale(0.70)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-480" dur="17.9s" begin="-10.9s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#FBC4DA"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
-      </g>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="16.0s" begin="-7.6s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="927 -30;988 220;903 470" dur="16.0s" begin="-7.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="10.1s" begin="-4.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="627 -30;602 220;637 470" dur="10.1s" begin="-4.5s" repeatCount="indefinite"/>
       <g transform="scale(0.81)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-468" dur="16.0s" begin="-7.6s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#FBC4DA"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
-      </g>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="17.6s" begin="-12.7s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="486 -30;455 220;498 470" dur="17.6s" begin="-12.7s" repeatCount="indefinite"/>
-      <g transform="scale(0.80)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;470" dur="17.6s" begin="-12.7s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#F48FB6"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
-      </g>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="17.8s" begin="-11.7s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="979 -30;929 220;999 470" dur="17.8s" begin="-11.7s" repeatCount="indefinite"/>
-      <g transform="scale(0.91)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-185" dur="17.8s" begin="-11.7s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#F48FB6"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
-      </g>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="11.1s" begin="-11.0s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="889 -30;825 220;915 470" dur="11.1s" begin="-11.0s" repeatCount="indefinite"/>
-      <g transform="scale(0.82)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;257" dur="11.1s" begin="-11.0s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#F48FB6"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
-      </g>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="14.4s" begin="-12.0s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="398 -30;456 220;375 470" dur="14.4s" begin="-12.0s" repeatCount="indefinite"/>
-      <g transform="scale(0.74)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;478" dur="14.4s" begin="-12.0s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#F48FB6"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
-      </g>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="14.1s" begin="-12.3s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="196 -30;144 220;217 470" dur="14.1s" begin="-12.3s" repeatCount="indefinite"/>
-      <g transform="scale(1.17)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-231" dur="14.1s" begin="-12.3s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#F48FB6"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-231" dur="10.1s" begin="-4.5s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5E9A3A"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="15.5s" begin="-8.2s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="92 -30;32 220;116 470" dur="15.5s" begin="-8.2s" repeatCount="indefinite"/>
       <g transform="scale(0.99)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-249" dur="15.5s" begin="-8.2s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#F9A8C9"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-249" dur="15.5s" begin="-8.2s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7DB34A"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="14.5s" begin="-11.0s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="609 -30;564 220;627 470" dur="14.5s" begin="-11.0s" repeatCount="indefinite"/>
       <g transform="scale(1.25)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;343" dur="14.5s" begin="-11.0s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#F48FB6"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;343" dur="14.5s" begin="-11.0s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5E9A3A"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="15.6s" begin="-13.7s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="1112 -30;1075 220;1127 470" dur="15.6s" begin="-13.7s" repeatCount="indefinite"/>
       <g transform="scale(1.27)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;229" dur="15.6s" begin="-13.7s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#FBC4DA"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;229" dur="15.6s" begin="-13.7s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9CC65B"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="10.6s" begin="-2.5s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="533 -30;478 220;555 470" dur="10.6s" begin="-2.5s" repeatCount="indefinite"/>
       <g transform="scale(0.74)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-518" dur="10.6s" begin="-2.5s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#F9A8C9"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-518" dur="10.6s" begin="-2.5s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7DB34A"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="11.1s" begin="-5.2s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="314 -30;343 220;302 470" dur="11.1s" begin="-5.2s" repeatCount="indefinite"/>
       <g transform="scale(1.15)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-536" dur="11.1s" begin="-5.2s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#F9A8C9"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-536" dur="11.1s" begin="-5.2s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7DB34A"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="18.0s" begin="-7.2s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="839 -30;798 220;856 470" dur="18.0s" begin="-7.2s" repeatCount="indefinite"/>
       <g transform="scale(0.95)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;187" dur="18.0s" begin="-7.2s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#FBC4DA"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;187" dur="18.0s" begin="-7.2s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9CC65B"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="13.1s" begin="-6.8s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="836 -30;767 220;863 470" dur="13.1s" begin="-6.8s" repeatCount="indefinite"/>
       <g transform="scale(0.88)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-530" dur="13.1s" begin="-6.8s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#F9A8C9"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-530" dur="13.1s" begin="-6.8s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7DB34A"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="10.3s" begin="-8.0s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="328 -30;359 220;316 470" dur="10.3s" begin="-8.0s" repeatCount="indefinite"/>
       <g transform="scale(0.86)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;326" dur="10.3s" begin="-8.0s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#F48FB6"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;326" dur="10.3s" begin="-8.0s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5E9A3A"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="12.2s" begin="-9.8s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="399 -30;465 220;373 470" dur="12.2s" begin="-9.8s" repeatCount="indefinite"/>
       <g transform="scale(0.81)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-408" dur="12.2s" begin="-9.8s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#F9A8C9"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-408" dur="12.2s" begin="-9.8s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7DB34A"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="11.8s" begin="-3.1s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="725 -30;751 220;715 470" dur="11.8s" begin="-3.1s" repeatCount="indefinite"/>
       <g transform="scale(0.77)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;404" dur="11.8s" begin="-3.1s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#F48FB6"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;404" dur="11.8s" begin="-3.1s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5E9A3A"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="17.5s" begin="-17.0s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="843 -30;876 220;830 470" dur="17.5s" begin="-17.0s" repeatCount="indefinite"/>
       <g transform="scale(0.86)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;371" dur="17.5s" begin="-17.0s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#FBC4DA"><animate attributeName="fill" values="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;371" dur="17.5s" begin="-17.0s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9CC65B"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="15.4s" begin="-4.2s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="537 -30;467 220;565 470" dur="15.4s" begin="-4.2s" repeatCount="indefinite"/>
       <g transform="scale(1.18)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-187" dur="15.4s" begin="-4.2s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#F48FB6"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-187" dur="15.4s" begin="-4.2s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5E9A3A"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="17.5s" begin="-1.9s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="571 -30;615 220;553 470" dur="17.5s" begin="-1.9s" repeatCount="indefinite"/>
       <g transform="scale(1.19)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;529" dur="17.5s" begin="-1.9s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#F48FB6"><animate attributeName="fill" values="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;529" dur="17.5s" begin="-1.9s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5E9A3A"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="11.8s" begin="-2.4s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="270 -30;212 220;293 470" dur="11.8s" begin="-2.4s" repeatCount="indefinite"/>
       <g transform="scale(1.23)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;536" dur="11.8s" begin="-2.4s" repeatCount="indefinite"/><path d="M0 -7 C 5 -4, 5 3, 0 7 C -5 3, -5 -4, 0 -7 Z" fill="#F9A8C9"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" begin="0s" repeatCount="indefinite"/></path></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;536" dur="11.8s" begin="-2.4s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7DB34A"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="15.0s" begin="-13.2s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="37 -30;64 220;26 470" dur="15.0s" begin="-13.2s" repeatCount="indefinite"/>
       <g transform="scale(0.96)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;396" dur="15.0s" begin="-13.2s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#F9A8C9"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;396" dur="15.0s" begin="-13.2s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7DB34A"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="11.3s" begin="-5.0s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="553 -30;621 220;526 470" dur="11.3s" begin="-5.0s" repeatCount="indefinite"/>
       <g transform="scale(0.86)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-192" dur="11.3s" begin="-5.0s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#F9A8C9"><animate attributeName="fill" values="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-192" dur="11.3s" begin="-5.0s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7DB34A"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="10.0s" begin="-3.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="434 -30;386 220;453 470" dur="10.0s" begin="-3.8s" repeatCount="indefinite"/>
+      <g transform="scale(0.98)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-362" dur="10.0s" begin="-3.8s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7DB34A"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="10.7s" begin="-4.3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="326 -30;352 220;316 470" dur="10.7s" begin="-4.3s" repeatCount="indefinite"/>
+      <g transform="scale(0.73)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-210" dur="10.7s" begin="-4.3s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5E9A3A"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="16.3s" begin="-9.7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="1056 -30;1113 220;1033 470" dur="16.3s" begin="-9.7s" repeatCount="indefinite"/>
+      <g transform="scale(1.16)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-282" dur="16.3s" begin="-9.7s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7DB34A"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="15.7s" begin="-8.1s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="977 -30;920 220;999 470" dur="15.7s" begin="-8.1s" repeatCount="indefinite"/>
+      <g transform="scale(0.96)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-478" dur="15.7s" begin="-8.1s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7DB34A"><animate attributeName="fill" values="#7DB34A;#2F6B3F;#C2410C;#E4E9EF;#7DB34A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="11.1s" begin="-4.0s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="56 -30;-6 220;81 470" dur="11.1s" begin="-4.0s" repeatCount="indefinite"/>
+      <g transform="scale(0.76)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-405" dur="11.1s" begin="-4.0s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9CC65B"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="13.7s" begin="-1.0s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="326 -30;261 220;352 470" dur="13.7s" begin="-1.0s" repeatCount="indefinite"/>
+      <g transform="scale(1.26)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-448" dur="13.7s" begin="-1.0s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9CC65B"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="16.8s" begin="-3.9s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="959 -30;994 220;945 470" dur="16.8s" begin="-3.9s" repeatCount="indefinite"/>
+      <g transform="scale(1.15)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;484" dur="16.8s" begin="-3.9s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9CC65B"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="12.3s" begin="-0.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="1076 -30;1042 220;1090 470" dur="12.3s" begin="-0.6s" repeatCount="indefinite"/>
+      <g transform="scale(1.08)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;271" dur="12.3s" begin="-0.6s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5E9A3A"><animate attributeName="fill" values="#5E9A3A;#24573A;#9A3412;#CBD4DE;#5E9A3A" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.85;1" dur="10.1s" begin="-0.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="679 -30;623 220;701 470" dur="10.1s" begin="-0.6s" repeatCount="indefinite"/>
+      <g transform="scale(0.86)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;285" dur="10.1s" begin="-0.6s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9CC65B"><animate attributeName="fill" values="#9CC65B;#3F7F4A;#D97706;#F1F4F7;#9CC65B" dur="24s" begin="0s" repeatCount="indefinite"/></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
   </g>
-  <rect x="1" y="1" width="1198" height="438" rx="25" fill="none" stroke="#E9DCCB" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="438" rx="25" fill="none" stroke="#D8CBB8" stroke-width="2"/>
 </svg>

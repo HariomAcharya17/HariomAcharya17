@@ -1,68 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="370" viewBox="0 0 600 370" role="img" aria-label="HireBench: A hiring platform with Ava, a live voice AI interviewer who has read your resume. She follows up, corrects and teaches, in English or Hindi, then a coding round runs real code.">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF6EA"/><stop offset="1" stop-color="#FDE3C3"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBF3E6"/><stop offset="1" stop-color="#F1DDBC"/></linearGradient>
     <clipPath id="c"><rect width="600" height="370" rx="22"/></clipPath>
   </defs>
   <g clip-path="url(#c)">
     <rect width="600" height="370" fill="url(#bg)"/>
-    <path d="M606 18 C 566 38, 526 36, 486 64" stroke="#7A5235" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M551 40 C 544 58, 536 70, 530 84" stroke="#7A5235" stroke-width="2.5" fill="none" stroke-linecap="round"/><g transform="translate(586 22) rotate(-45)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#E8772E"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="2.8s" repeatCount="indefinite"/></path></g><g transform="translate(561 32) rotate(2)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#F2A33A"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.1s" repeatCount="indefinite"/></path></g><g transform="translate(534 40) rotate(-41)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#D9532B"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.4s" repeatCount="indefinite"/></path></g><g transform="translate(506 52) rotate(6)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#E8772E"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.7s" repeatCount="indefinite"/></path></g><g transform="translate(486 64) rotate(-37)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#F2A33A"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.0s" repeatCount="indefinite"/></path></g><g transform="translate(540 64) rotate(10)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#D9532B"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.3s" repeatCount="indefinite"/></path></g><g transform="translate(528 84) rotate(-33)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#E8772E"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.6s" repeatCount="indefinite"/></path></g><g transform="translate(576 42) rotate(14)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#F2A33A"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.9s" repeatCount="indefinite"/></path></g>
+    <path d="M606 18 C 566 38, 526 36, 486 64" stroke="#7A5235" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M551 40 C 544 58, 536 70, 530 84" stroke="#7A5235" stroke-width="2.5" fill="none" stroke-linecap="round"/><g transform="translate(586 22) rotate(-45)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C2410C"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="2.8s" repeatCount="indefinite"/></path></g><g transform="translate(561 32) rotate(2)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#D97706"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.1s" repeatCount="indefinite"/></path></g><g transform="translate(534 40) rotate(-41)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9A3412"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.4s" repeatCount="indefinite"/></path></g><g transform="translate(506 52) rotate(6)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C2410C"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.7s" repeatCount="indefinite"/></path></g><g transform="translate(486 64) rotate(-37)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#D97706"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.0s" repeatCount="indefinite"/></path></g><g transform="translate(540 64) rotate(10)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#9A3412"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.3s" repeatCount="indefinite"/></path></g><g transform="translate(528 84) rotate(-33)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C2410C"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.6s" repeatCount="indefinite"/></path></g><g transform="translate(576 42) rotate(14)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#D97706"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.9s" repeatCount="indefinite"/></path></g>
     
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="9.4s" begin="-0.4s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="567 -20;533 185;580 390" dur="9.4s" begin="-0.4s" repeatCount="indefinite"/>
-      <g transform="scale(0.85)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;271" dur="9.4s" begin="-0.4s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#D9532B"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="12.1s" begin="-7.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="560 -20;493 185;587 390" dur="12.1s" begin="-7.6s" repeatCount="indefinite"/>
+      <g transform="scale(0.97)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-198" dur="12.1s" begin="-7.6s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#D97706"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="8.1s" begin="-0.5s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="478 -20;422 185;500 390" dur="8.1s" begin="-0.5s" repeatCount="indefinite"/>
-      <g transform="scale(0.71)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;285" dur="8.1s" begin="-0.5s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#F2A33A"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="8.7s" begin="-7.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="490 -20;424 185;516 390" dur="8.7s" begin="-7.6s" repeatCount="indefinite"/>
+      <g transform="scale(0.79)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-350" dur="8.7s" begin="-7.6s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#D97706"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="11.8s" begin="-11.8s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="451 -20;412 185;467 390" dur="11.8s" begin="-11.8s" repeatCount="indefinite"/>
-      <g transform="scale(0.82)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;186" dur="11.8s" begin="-11.8s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#E8772E"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="11.7s" begin="-11.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="407 -20;462 185;386 390" dur="11.7s" begin="-11.4s" repeatCount="indefinite"/>
+      <g transform="scale(0.70)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;381" dur="11.7s" begin="-11.4s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C2410C"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="12.8s" begin="-5.8s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="543 -20;509 185;557 390" dur="12.8s" begin="-5.8s" repeatCount="indefinite"/>
-      <g transform="scale(0.71)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-389" dur="12.8s" begin="-5.8s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#D9532B"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="8.8s" begin="-1.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="374 -20;326 185;392 390" dur="8.8s" begin="-1.8s" repeatCount="indefinite"/>
+      <g transform="scale(0.96)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;506" dur="8.8s" begin="-1.8s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#D97706"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="12.8s" begin="-1.7s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="466 -20;418 185;485 390" dur="12.8s" begin="-1.7s" repeatCount="indefinite"/>
-      <g transform="scale(0.93)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;263" dur="12.8s" begin="-1.7s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#F2A33A"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="9.0s" begin="-0.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="366 -20;337 185;378 390" dur="9.0s" begin="-0.8s" repeatCount="indefinite"/>
+      <g transform="scale(0.74)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;273" dur="9.0s" begin="-0.8s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C2410C"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="8.0s" begin="-3.9s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="336 -20;298 185;352 390" dur="8.0s" begin="-3.9s" repeatCount="indefinite"/>
-      <g transform="scale(0.78)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;304" dur="8.0s" begin="-3.9s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#E8772E"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="10.1s" begin="-4.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="525 -20;567 185;508 390" dur="10.1s" begin="-4.2s" repeatCount="indefinite"/>
+      <g transform="scale(0.81)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-359" dur="10.1s" begin="-4.2s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C2410C"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="8.0s" begin="-6.0s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="548 -20;518 185;561 390" dur="8.0s" begin="-6.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="10.6s" begin="-8.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="509 -20;479 185;520 390" dur="10.6s" begin="-8.4s" repeatCount="indefinite"/>
       <g transform="scale(0.94)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-505" dur="8.0s" begin="-6.0s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#F2A33A"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+        <g><animateTransform attributeName="transform" type="rotate" values="0;324" dur="10.6s" begin="-8.4s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#D97706"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
-    <text x="36" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#9A3412" opacity="0.75">AUTUMN  ·  APPLIED AI · VOICE AGENT</text>
-    <text x="34" y="118" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="44" font-style="italic" font-weight="700" fill="#3B2A20">HireBench</text>
-    <rect x="36" y="134" width="64" height="4" rx="2" fill="#9A3412" opacity="0.6"/>
-    <text x="36" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#6B5646">A hiring platform with Ava, a live voice AI interviewer who has</text><text x="36" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#6B5646">read your resume. She follows up, corrects and teaches, in</text><text x="36" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#6B5646">English or Hindi, then a coding round runs real code.</text>
-    <g transform="translate(46 288)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#E8772E" transform="rotate(40) scale(0.8)"/></g>
-    <text x="62" y="293" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="16" font-style="italic" fill="#9A3412">Replies stream and are spoken sentence by sentence</text>
-    <rect x="36" y="314" width="76" height="26" rx="13" fill="#FFEDD5" stroke="#F9C98E"/><text x="74" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9A3412">Next.js</text><rect x="120" y="314" width="54" height="26" rx="13" fill="#FFEDD5" stroke="#F9C98E"/><text x="147" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9A3412">Neon</text><rect x="181" y="314" width="76" height="26" rx="13" fill="#FFEDD5" stroke="#F9C98E"/><text x="219" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9A3412">Drizzle</text><rect x="265" y="314" width="54" height="26" rx="13" fill="#FFEDD5" stroke="#F9C98E"/><text x="292" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9A3412">Groq</text><rect x="327" y="314" width="76" height="26" rx="13" fill="#FFEDD5" stroke="#F9C98E"/><text x="365" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9A3412">Whisper</text><rect x="411" y="314" width="76" height="26" rx="13" fill="#FFEDD5" stroke="#F9C98E"/><text x="449" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9A3412">Pyodide</text>
+    <text x="36" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#8A3B12" opacity="0.75">AUTUMN  ·  APPLIED AI · VOICE AGENT</text>
+    <text x="34" y="118" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="42" font-weight="700" letter-spacing="-0.5" fill="#2B2118">HireBench</text>
+    <rect x="36" y="134" width="64" height="4" rx="2" fill="#8A3B12" opacity="0.6"/>
+    <text x="36" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5A4A3C">A hiring platform with Ava, a live voice AI interviewer who has</text><text x="36" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5A4A3C">read your resume. She follows up, corrects and teaches, in</text><text x="36" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5A4A3C">English or Hindi, then a coding round runs real code.</text>
+    <g transform="translate(46 288)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C2410C" transform="rotate(40) scale(0.8)"/></g>
+    <text x="62" y="293" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#8A3B12">Replies stream and are spoken sentence by sentence</text>
+    <rect x="36" y="314" width="76" height="26" rx="13" fill="#F7E6CC" stroke="#E2BE8A"/><text x="74" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8A3B12">Next.js</text><rect x="120" y="314" width="54" height="26" rx="13" fill="#F7E6CC" stroke="#E2BE8A"/><text x="147" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8A3B12">Neon</text><rect x="181" y="314" width="76" height="26" rx="13" fill="#F7E6CC" stroke="#E2BE8A"/><text x="219" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8A3B12">Drizzle</text><rect x="265" y="314" width="54" height="26" rx="13" fill="#F7E6CC" stroke="#E2BE8A"/><text x="292" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8A3B12">Groq</text><rect x="327" y="314" width="76" height="26" rx="13" fill="#F7E6CC" stroke="#E2BE8A"/><text x="365" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8A3B12">Whisper</text><rect x="411" y="314" width="76" height="26" rx="13" fill="#F7E6CC" stroke="#E2BE8A"/><text x="449" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8A3B12">Pyodide</text>
   </g>
-  <rect x="1" y="1" width="598" height="368" rx="21" fill="none" stroke="#F9C98E" stroke-width="2"/>
+  <rect x="1" y="1" width="598" height="368" rx="21" fill="none" stroke="#E2BE8A" stroke-width="2"/>
 </svg>
