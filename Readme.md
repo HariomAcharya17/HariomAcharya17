@@ -5,38 +5,35 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=A78BFA&center=true&vCenter=true&width=760&lines=Retrieval+that+respects+who+is+asking;Guardrails+before+and+after+the+model;Eval+gates+on+every+release;Voice+agents+that+talk+back+in+real+time;Full-stack+apps+around+the+model" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Lora&weight=500&size=22&pause=1300&color=B4532A&center=true&vCenter=true&width=760&lines=%F0%9F%8C%B8+Retrieval+that+respects+who+is+asking;%F0%9F%8C%BF+Guardrails+before+and+after+the+model;%F0%9F%8D%82+Evaluations+on+every+release;%E2%9D%84%EF%B8%8F+Voice+agents+that+talk+back+in+real+time" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <a href="https://hariomacharya.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hariomacharya.vercel.app-7C5CFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/hariom-a-218649318/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:hariomacharya2@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-F43F5E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://hariomacharya.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hariomacharya.vercel.app-D9467A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/hariom-a-218649318/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2F8F46?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hariomacharya2@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-C2410C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🧠 About me
+## 🌱 About me
 
 I'm a final-year Computer Engineering student at LDRP-ITR who builds **applied AI**: LLM pipelines with retrieval, guardrails and evaluations, and the full-stack products around them. A model is only useful once the pipeline around it is trustworthy, so that's where I spend my time.
 
-```ts
-const hariom = {
-  role: "Applied AI Engineer",
-  buildsWith: ["RAG", "pgvector", "guardrails", "LLM evals", "voice agents"],
-  believes: [
-    "Access control belongs below the model, not in the prompt",
-    "Every release should pass an eval gate",
-    "Stream everything: users feel latency, not throughput",
-  ],
-  currentlyLearning: ["AI agents", "LLM evaluation", "retrieval quality"],
-  basedIn: "Gandhinagar, India",
-};
-```
+<table>
+<tr>
+<td width="25%" align="center">🌸<br><b>Spring</b><br><sub>Retrieval that respects<br>who is asking</sub></td>
+<td width="25%" align="center">🌿<br><b>Summer</b><br><sub>Guardrails before and<br>after the model</sub></td>
+<td width="25%" align="center">🍂<br><b>Autumn</b><br><sub>Evaluations that run<br>on every release</sub></td>
+<td width="25%" align="center">❄️<br><b>Winter</b><br><sub>Quiet, reliable apps<br>around it all</sub></td>
+</tr>
+</table>
+
+<p align="center"><i>Currently growing: AI agents, LLM evaluation and retrieval quality · Gandhinagar, India</i></p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🚀 Featured projects
+## 🍃 Featured projects
 
 <table>
 <tr>
@@ -75,7 +72,7 @@ const hariom = {
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 💼 Experience
+## 🌻 Experience
 
 **Software Development Intern · NST Pvt. Ltd.** &nbsp;<sub>May – June 2026</sub>
 
@@ -83,22 +80,22 @@ Built **EaseExpense**, a full-stack expense tracker: budget limits with automate
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🛠️ Tech stack
+## 🌳 Tech stack
 
 <p align="center">
   <img src="./assets/stack.svg" width="100%" alt="Tech stack" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,nodejs,fastapi,postgres,supabase,mongodb,pytorch,tensorflow,sklearn,tailwind,docker,githubactions,vercel,git&perline=17" alt="Tech icons" />
+  <img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,nodejs,fastapi,postgres,supabase,mongodb,pytorch,tensorflow,sklearn,tailwind,docker,githubactions,vercel,git&perline=17&theme=light" alt="Tech icons" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 📈 GitHub activity
+## 🌾 GitHub activity
 
 <p align="center">
-  <img width="49%" src="https://streak-stats.demolab.com/?user=HariomAcharya17&theme=tokyonight&hide_border=true&background=0B1022&ring=A78BFA&fire=F472B6&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B&stroke=1E293B" alt="HariomAcharya17's GitHub streak" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=HariomAcharya17&hide_border=true&background=FFF8F0&ring=D9467A&fire=E8772E&currStreakNum=3B2A20&sideNums=3B2A20&currStreakLabel=C2410C&sideLabels=6B5646&dates=8A7565&stroke=E9DCCB" alt="HariomAcharya17's GitHub streak" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/HariomAcharya17/HariomAcharya17/main/metrics.isocalendar.svg" width="100%" alt="Isometric contribution calendar" />
@@ -111,9 +108,9 @@ Built **EaseExpense**, a full-stack expense tracker: budget limits with automate
 <p align="center"><sub>Most of my work lives in private repositories. These public ones are a glimpse ✨</sub></p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HariomAcharya17&label=Profile%20views&color=7C5CFF&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=HariomAcharya17&label=Profile%20views&color=D9467A&style=flat-square" alt="Profile views" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:22D3EE,35:A78BFA,70:F472B6,100:FBBF24" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:F9A8C9,33:9ED48A,66:F2A33A,100:C9D7EA" width="100%" alt="" />
 </p>

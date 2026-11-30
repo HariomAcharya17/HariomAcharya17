@@ -1,29 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-label="PhishGuard: Scores any URL for phishing risk from four independent layers: reputation feeds, about 35 address rules, domain records and a gradient-boosted hostname model.">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="370" viewBox="0 0 600 370" role="img" aria-label="PhishGuard: Scores any URL for phishing risk from four independent layers: reputation feeds, about 35 address rules, domain records and a gradient-boosted hostname model.">
   <defs>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#E11D74"><animate attributeName="stop-color" values="#E11D74;#A855F7;#E11D74" dur="5s" repeatCount="indefinite"/></stop>
-      <stop offset="1" stop-color="#A855F7"><animate attributeName="stop-color" values="#A855F7;#E11D74;#A855F7" dur="5s" repeatCount="indefinite"/></stop>
-    </linearGradient>
-    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
-    <radialGradient id="glow" cx="85%" cy="0%" r="75%"><stop offset="0" stop-color="#E11D74" stop-opacity="0.55"/><stop offset="1" stop-color="#E11D74" stop-opacity="0"/></radialGradient>
-    <radialGradient id="glow2" cx="0%" cy="100%" r="60%"><stop offset="0" stop-color="#A855F7" stop-opacity="0.22"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></radialGradient>
-    <clipPath id="c"><rect width="600" height="360" rx="22"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5F7FB"/><stop offset="1" stop-color="#E3E9F3"/></linearGradient>
+    <clipPath id="c"><rect width="600" height="370" rx="22"/></clipPath>
   </defs>
   <g clip-path="url(#c)">
-    <rect width="600" height="360" fill="#0B1022"/>
-    <rect width="600" height="360" fill="url(#glow)"><animate attributeName="opacity" values="1;0.6;1" dur="6s" begin="2.1s" repeatCount="indefinite"/></rect>
-    <rect width="600" height="360" fill="url(#glow2)"/>
-    <text x="560" y="96" text-anchor="end" font-size="64" opacity="0.9">🎣</text>
-    <rect x="36" y="34" width="253" height="26" rx="13" fill="#E11D74" fill-opacity="0.18"/>
-    <text x="49" y="51.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#A855F7">SECURITY · MACHINE LEARNING</text>
-    <text x="36" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1" fill="url(#title)">PhishGuard</text>
-    <text x="36" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" fill="#CBD5E1">Scores any URL for phishing risk from four independent layers:</text><text x="36" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" fill="#CBD5E1">reputation feeds, about 35 address rules, domain records and a</text><text x="36" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" fill="#CBD5E1">gradient-boosted hostname model.</text>
-    <circle cx="44" cy="280" r="4" fill="#A855F7"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
-    <text x="58" y="285" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#A855F7">Every verdict explains which layer flagged it</text>
-    <rect x="36" y="306" width="75" height="26" rx="13" fill="#E11D74" fill-opacity="0.14" stroke="#E11D74" stroke-opacity="0.45"/><text x="74" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#E2E8F0">FastAPI</text><rect x="119" y="306" width="113" height="26" rx="13" fill="#E11D74" fill-opacity="0.14" stroke="#E11D74" stroke-opacity="0.45"/><text x="176" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#E2E8F0">scikit-learn</text><rect x="240" y="306" width="75" height="26" rx="13" fill="#E11D74" fill-opacity="0.14" stroke="#E11D74" stroke-opacity="0.45"/><text x="278" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#E2E8F0">Next.js</text><rect x="324" y="306" width="98" height="26" rx="13" fill="#E11D74" fill-opacity="0.14" stroke="#E11D74" stroke-opacity="0.45"/><text x="373" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#E2E8F0">VirusTotal</text>
+    <rect width="600" height="370" fill="url(#bg)"/>
+    <path d="M606 18 C 566 38, 526 36, 486 64" stroke="#7A5235" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M551 40 C 544 58, 536 70, 530 84" stroke="#7A5235" stroke-width="2.5" fill="none" stroke-linecap="round"/><g transform="translate(586 22)"><circle r="6" fill="#C9D7EA"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g><g transform="translate(561 32)"><circle r="6" fill="#B4C6DE"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g><g transform="translate(534 40)"><circle r="6" fill="#DCE6F2"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g><g transform="translate(506 52)"><circle r="6" fill="#C9D7EA"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g><g transform="translate(486 64)"><circle r="6" fill="#B4C6DE"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g><g transform="translate(540 64)"><circle r="6" fill="#DCE6F2"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g><g transform="translate(528 84)"><circle r="6" fill="#C9D7EA"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g><g transform="translate(576 42)"><circle r="6" fill="#B4C6DE"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/></g>
+    
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="10.1s" begin="-4.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="525 -20;567 185;508 390" dur="10.1s" begin="-4.2s" repeatCount="indefinite"/>
+      <g transform="scale(0.81)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-359" dur="10.1s" begin="-4.2s" repeatCount="indefinite"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" fill="none"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="10.6s" begin="-8.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="509 -20;479 185;520 390" dur="10.6s" begin="-8.4s" repeatCount="indefinite"/>
+      <g transform="scale(0.94)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;324" dur="10.6s" begin="-8.4s" repeatCount="indefinite"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" fill="none"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="12.2s" begin="-10.7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="578 -20;604 185;567 390" dur="12.2s" begin="-10.7s" repeatCount="indefinite"/>
+      <g transform="scale(0.61)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;180" dur="12.2s" begin="-10.7s" repeatCount="indefinite"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" fill="none"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="12.9s" begin="-3.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="552 -20;520 185;565 390" dur="12.9s" begin="-3.2s" repeatCount="indefinite"/>
+      <g transform="scale(0.64)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;211" dur="12.9s" begin="-3.2s" repeatCount="indefinite"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" fill="none"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="9.2s" begin="-8.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="533 -20;495 185;549 390" dur="9.2s" begin="-8.4s" repeatCount="indefinite"/>
+      <g transform="scale(0.86)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;370" dur="9.2s" begin="-8.4s" repeatCount="indefinite"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" fill="none"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="8.5s" begin="-2.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="529 -20;562 185;515 390" dur="8.5s" begin="-2.6s" repeatCount="indefinite"/>
+      <g transform="scale(0.98)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-465" dur="8.5s" begin="-2.6s" repeatCount="indefinite"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" fill="none"/></g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="13.0s" begin="-3.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="470 -20;407 185;495 390" dur="13.0s" begin="-3.6s" repeatCount="indefinite"/>
+      <g transform="scale(0.73)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;369" dur="13.0s" begin="-3.6s" repeatCount="indefinite"/><path d="M0 -6 L0 6 M-5.2 -3 L5.2 3 M-5.2 3 L5.2 -3" stroke="#94A3B8" stroke-width="1.6" stroke-linecap="round" fill="none"/></g>
+      </g>
+    </g>
+    <text x="36" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#3E5878" opacity="0.75">WINTER  ·  SECURITY · MACHINE LEARNING</text>
+    <text x="34" y="118" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="44" font-style="italic" font-weight="700" fill="#3B2A20">PhishGuard</text>
+    <rect x="36" y="134" width="64" height="4" rx="2" fill="#3E5878" opacity="0.6"/>
+    <text x="36" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#6B5646">Scores any URL for phishing risk from four independent layers:</text><text x="36" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#6B5646">reputation feeds, about 35 address rules, domain records and a</text><text x="36" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#6B5646">gradient-boosted hostname model.</text>
+    <g transform="translate(46 288)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#C9D7EA" transform="rotate(40) scale(0.8)"/></g>
+    <text x="62" y="293" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="16" font-style="italic" fill="#3E5878">Every verdict explains which layer flagged it</text>
+    <rect x="36" y="314" width="76" height="26" rx="13" fill="#EAF0F7" stroke="#C7D3E3"/><text x="74" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#3E5878">FastAPI</text><rect x="120" y="314" width="113" height="26" rx="13" fill="#EAF0F7" stroke="#C7D3E3"/><text x="176" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#3E5878">scikit-learn</text><rect x="241" y="314" width="76" height="26" rx="13" fill="#EAF0F7" stroke="#C7D3E3"/><text x="278" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#3E5878">Next.js</text><rect x="324" y="314" width="98" height="26" rx="13" fill="#EAF0F7" stroke="#C7D3E3"/><text x="373" y="331.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#3E5878">VirusTotal</text>
   </g>
-  <rect x="1.5" y="1.5" width="597" height="357" rx="21" fill="none" stroke="url(#edge)" stroke-width="3"/>
-  <rect x="1.5" y="1.5" width="597" height="357" rx="21" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="80 1900" stroke-linecap="round" opacity="0.85">
-    <animate attributeName="stroke-dashoffset" values="0;-1980" dur="6.2s" repeatCount="indefinite"/>
-  </rect>
+  <rect x="1" y="1" width="598" height="368" rx="21" fill="none" stroke="#C7D3E3" stroke-width="2"/>
 </svg>
