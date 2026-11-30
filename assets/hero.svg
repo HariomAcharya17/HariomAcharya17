@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="Hariom Acharya, Applied AI Engineer building LLM pipelines">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070A1A"/>
+      <stop offset="0.55" stop-color="#0D1030"/>
+      <stop offset="1" stop-color="#1A0B2E"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"><animate attributeName="stop-color" values="#22D3EE;#A78BFA;#F472B6;#FBBF24;#22D3EE" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="0.5" stop-color="#A78BFA"><animate attributeName="stop-color" values="#A78BFA;#F472B6;#FBBF24;#22D3EE;#A78BFA" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#F472B6"><animate attributeName="stop-color" values="#F472B6;#FBBF24;#22D3EE;#A78BFA;#F472B6" dur="8s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="wire" x1="150" y1="0" x2="1050" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="0.25" stop-color="#A78BFA"/><stop offset="0.5" stop-color="#F472B6"/><stop offset="0.75" stop-color="#FBBF24"/><stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" opacity="0.07"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="430" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="430" fill="url(#bg)"/>
+    <g filter="url(#blur)" opacity="0.75">
+      <circle cx="220" cy="90" r="170" fill="#7C3AED"><animate attributeName="cx" values="220;330;220" dur="14s" repeatCount="indefinite"/><animate attributeName="cy" values="90;150;90" dur="11s" repeatCount="indefinite"/></circle>
+      <circle cx="980" cy="110" r="160" fill="#0EA5E9"><animate attributeName="cx" values="980;860;980" dur="12s" repeatCount="indefinite"/><animate attributeName="cy" values="110;60;110" dur="9s" repeatCount="indefinite"/></circle>
+      <circle cx="620" cy="400" r="190" fill="#DB2777" opacity="0.7"><animate attributeName="cx" values="620;720;560;620" dur="16s" repeatCount="indefinite"/></circle>
+    </g>
+    <rect width="1200" height="430" fill="url(#dots)"/>
+
+    <text x="600" y="58" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="5" fill="#94A3B8">APPLIED AI ENGINEER</text>
+    <text x="600" y="150" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="92" font-weight="800" letter-spacing="-3" fill="url(#name)" filter="url(#glow)">Hariom Acharya</text>
+    <text x="600" y="205" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="500" fill="#E2E8F0">I build LLM pipelines that hold up in production.</text>
+    <text x="600" y="243" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#94A3B8">RAG with access control  ·  guardrails  ·  eval gates  ·  real-time voice agents  ·  full-stack apps around them</text>
+
+    <path id="pipe" d="M150 352 L1050 352" stroke="url(#wire)" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+    <path d="M150 352 L1050 352" stroke="url(#wire)" stroke-width="3" stroke-linecap="round" stroke-dasharray="14 18">
+      <animate attributeName="stroke-dashoffset" values="0;-64" dur="1.2s" repeatCount="indefinite"/>
+    </path>
+    
+    <g>
+      <circle cx="150" cy="352" r="22" fill="#22D3EE" opacity="0.18">
+        <animate attributeName="r" values="22;30;22" dur="4s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.18;0.05;0.18" dur="4s" begin="0.0s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="150" cy="352" r="11" fill="#0B1022" stroke="#22D3EE" stroke-width="3"/>
+      <circle cx="150" cy="352" r="4" fill="#22D3EE">
+        <animate attributeName="opacity" values="1;0.3;1" dur="4s" begin="0.0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="150" y="396" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#22D3EE">Retrieve</text>
+    </g>
+    <g>
+      <circle cx="375" cy="352" r="22" fill="#A78BFA" opacity="0.18">
+        <animate attributeName="r" values="22;30;22" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.18;0.05;0.18" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="375" cy="352" r="11" fill="#0B1022" stroke="#A78BFA" stroke-width="3"/>
+      <circle cx="375" cy="352" r="4" fill="#A78BFA">
+        <animate attributeName="opacity" values="1;0.3;1" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="375" y="396" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#A78BFA">Guard</text>
+    </g>
+    <g>
+      <circle cx="600" cy="352" r="22" fill="#F472B6" opacity="0.18">
+        <animate attributeName="r" values="22;30;22" dur="4s" begin="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.18;0.05;0.18" dur="4s" begin="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="600" cy="352" r="11" fill="#0B1022" stroke="#F472B6" stroke-width="3"/>
+      <circle cx="600" cy="352" r="4" fill="#F472B6">
+        <animate attributeName="opacity" values="1;0.3;1" dur="4s" begin="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="600" y="396" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#F472B6">Generate</text>
+    </g>
+    <g>
+      <circle cx="825" cy="352" r="22" fill="#FBBF24" opacity="0.18">
+        <animate attributeName="r" values="22;30;22" dur="4s" begin="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.18;0.05;0.18" dur="4s" begin="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="825" cy="352" r="11" fill="#0B1022" stroke="#FBBF24" stroke-width="3"/>
+      <circle cx="825" cy="352" r="4" fill="#FBBF24">
+        <animate attributeName="opacity" values="1;0.3;1" dur="4s" begin="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="825" y="396" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#FBBF24">Evaluate</text>
+    </g>
+    <g>
+      <circle cx="1050" cy="352" r="22" fill="#34D399" opacity="0.18">
+        <animate attributeName="r" values="22;30;22" dur="4s" begin="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.18;0.05;0.18" dur="4s" begin="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1050" cy="352" r="11" fill="#0B1022" stroke="#34D399" stroke-width="3"/>
+      <circle cx="1050" cy="352" r="4" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.3;1" dur="4s" begin="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="1050" y="396" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#34D399">Ship</text>
+    </g>
+    <circle r="7" fill="#ffffff" filter="url(#glow)">
+      <animateMotion dur="4s" repeatCount="indefinite" path="M150 352 L1050 352"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <rect x="1" y="1" width="1198" height="428" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+</svg>

@@ -1,168 +1,119 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&text=Hariom%20Acharya&fontSize=62&fontAlignY=36&animation=fadeIn&fontColor=ffffff&color=0:4285F4,25:34A853,50:FBBC05,75:EA4335,100:8E44AD&desc=Full-Stack%20%E2%80%A2%20Cloud%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20DevOps&descAlignY=57&descSize=18&descColor=ffffff" width="100%" />
+  <a href="https://hariomacharya.vercel.app">
+    <img src="./assets/hero.svg" width="100%" alt="Hariom Acharya: Applied AI Engineer. I build LLM pipelines that hold up in production." />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4285F4&center=true&vCenter=true&width=700&lines=Aspiring+Software+Engineer;AI%2FML+Developer;Building+scalable+web+applications;Cloud+and+system-design+learner" />
-</p>
-
-## <img src="https://img.shields.io/badge/About%20Me-EA4335?style=for-the-badge" />
-
-I am a full-stack developer who enjoys building practical, reliable products from idea to deployment. My interests span responsive frontend interfaces, scalable backend services, AI-powered features, cloud infrastructure, DevOps practices, and system design.
-
-I like understanding how every part of a product works together—from the user experience and API design to databases, deployments, networking, and security. My goal is to build software that is clean, useful, maintainable, and ready to grow.
-
-- 🏗️ Building scalable full-stack applications with maintainable architecture
-- 🤖 Applying AI and machine learning to practical real-world problems
-- ☁️ Learning AWS, cloud deployment, DevOps workflows, and distributed systems
-- 🔐 Strengthening networking knowledge: DNS, routing, switching, and security
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=7&color=0:4285F4,25:34A853,50:FBBC05,75:EA4335,100:8E44AD" width="100%" />
-</p>
-
-## <img src="https://img.shields.io/badge/Experience-4285F4?style=for-the-badge" />
-
-### 🏢 Software Development Intern — NST Pvt. Ltd.
-
-At **NST Pvt. Ltd.**, I contributed to **EaseExpense**, a full-stack daily expense-tracking application designed to make personal-finance management easier and more proactive.
-
-My work included building budget-focused features such as automated spending-limit alerts and monthly receipt-style summary emails. I also collaborated on debugging, testing, and refining the application in a real product-development environment. The internship strengthened both my development skills and my understanding of networking fundamentals including DNS, routing, switching, and network security.
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=1&pause=100000&color=B794F6&center=true&vCenter=true&width=650&lines=%F0%9F%93%8C+Demo+down%3F+API+or+Supabase+likely+paused" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=A78BFA&center=true&vCenter=true&width=760&lines=Retrieval+that+respects+who+is+asking;Guardrails+before+and+after+the+model;Eval+gates+on+every+release;Voice+agents+that+talk+back+in+real+time;Full-stack+apps+around+the+model" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=7&color=0:8E44AD,25:4285F4,50:34A853,75:FBBC05,100:EA4335" width="100%" />
+  <a href="https://hariomacharya.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hariomacharya.vercel.app-7C5CFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/hariom-a-218649318/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hariomacharya2@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-F43F5E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-## <img src="https://img.shields.io/badge/Featured%20Projects-34A853?style=for-the-badge" />
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 🧠 About me
+
+I'm a final-year Computer Engineering student at LDRP-ITR who builds **applied AI**: LLM pipelines with retrieval, guardrails and evaluations, and the full-stack products around them. A model is only useful once the pipeline around it is trustworthy, so that's where I spend my time.
+
+```ts
+const hariom = {
+  role: "Applied AI Engineer",
+  buildsWith: ["RAG", "pgvector", "guardrails", "LLM evals", "voice agents"],
+  believes: [
+    "Access control belongs below the model, not in the prompt",
+    "Every release should pass an eval gate",
+    "Stream everything: users feel latency, not throughput",
+  ],
+  currentlyLearning: ["AI agents", "LLM evaluation", "retrieval quality"],
+  basedIn: "Gandhinagar, India",
+};
+```
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 🚀 Featured projects
 
 <table>
 <tr>
-<td width="50%" valign="top" bgcolor="#FFE5E9">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&text=%F0%9F%92%B0%20EaseExpense&fontSize=34&fontAlignY=55&fontColor=ffffff&color=0:ef476f,50:ff4d6d,100:ff8fa3" width="100%" />
-<p>A full-stack expense tracker built during my internship at NST Pvt. Ltd. It helps users record daily spending, understand their monthly habits, and stay within a planned budget.</p>
-<p>• Sends immediate email alerts when expenses exceed budget limits<br>• Delivers clear monthly receipt-style summaries<br>• Focused on fast, simple, daily expense logging</p>
-<p><b>Stack:</b> Node.js · React · Supabase</p>
+<td width="50%" valign="top">
+<a href="https://aegis-rag-eight.vercel.app"><img src="./assets/projects/aegis-rag.svg" width="100%" alt="Aegis RAG" /></a>
+<p align="center"><a href="https://aegis-rag-eight.vercel.app"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/HariomAcharya17/Aegis-RAG"><b>💻 Code</b></a> &nbsp;·&nbsp; <a href="https://hariomacharya.vercel.app/projects/aegis-rag"><b>📖 Case study</b></a></p>
 </td>
-
-<td width="50%" valign="top" bgcolor="#E5F0FF">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&text=%E2%9A%A1%20IoT%20Failure%20Detection&fontSize=30&fontAlignY=55&fontColor=ffffff&color=0:2563eb,50:06b6d4,100:38bdf8" width="100%" />
-<p>An IoT and machine-learning system that monitors sensor data to predict machine health and estimate Remaining Useful Life for predictive maintenance.</p>
-<p>• Collects real-time sensor data through ESP32<br>• Includes data preparation, ML training, and visualization<br>• Developed as a sixth-semester IoT case study</p>
-<p><b>Stack:</b> ESP32 · Python · React · Flask · Scikit-learn</p>
-<p><a href="https://github.com/HariomAcharya17/Techno-Expand">Repository →</a></p>
+<td width="50%" valign="top">
+<a href="https://hire-bench.vercel.app"><img src="./assets/projects/hirebench.svg" width="100%" alt="HireBench" /></a>
+<p align="center"><a href="https://hire-bench.vercel.app"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/HariomAcharya17/Hirebench"><b>💻 Code</b></a> &nbsp;·&nbsp; <a href="https://hariomacharya.vercel.app/projects/hirebench"><b>📖 Case study</b></a></p>
 </td>
 </tr>
-
 <tr>
-<td width="50%" valign="top" bgcolor="#E8F8EA">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&text=%F0%9F%A4%96%20Mira%20AI&fontSize=34&fontAlignY=55&fontColor=ffffff&color=0:059669,50:2ec4b6,100:6ee7b7" width="100%" />
-<p>A personalized AI assistant that routes user questions through multiple integrated APIs to provide helpful, natural, and responsive conversations.</p>
-<p>• Modern responsive interface with a scalable backend structure<br>• Designed for low-latency, natural-feeling interactions</p>
-<p><b>Stack:</b> React · Node.js · TypeScript · Tailwind CSS</p>
-<p><a href="https://github.com/HariomAcharya17/MIRA">Repository →</a> · <a href="mira-aichatbot.vercel.app/">Live Demo →</a></p>
+<td width="50%" valign="top">
+<a href="https://mira-aichatbot.vercel.app/"><img src="./assets/projects/mira.svg" width="100%" alt="MIRA AI Studio" /></a>
+<p align="center"><a href="https://mira-aichatbot.vercel.app/"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/HariomAcharya17/MIRA"><b>💻 Code</b></a> &nbsp;·&nbsp; <a href="https://hariomacharya.vercel.app/projects/mira-ai-studio"><b>📖 Case study</b></a></p>
 </td>
-
-<td width="50%" valign="top" bgcolor="#FFE8F2">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&text=%F0%9F%9B%A1%EF%B8%8F%20PhishGuard&fontSize=34&fontAlignY=55&fontColor=ffffff&color=0:be185d,50:d946ef,100:f9a8d4" width="100%" />
-<p>A phishing-URL detection platform that combines threat intelligence, domain information, heuristic checks, and machine learning for layered protection.</p>
-<p>• Uses VirusTotal, pattern analysis, domain intelligence, and Random Forest ML<br>• Designed to avoid reliance on one single security signal</p>
-<p><b>Stack:</b> Next.js · Python · FastAPI · Scikit-learn</p>
-<p><a href="https://github.com/HariomAcharya17/phishguard-api">Repository →</a> · <a href="https://your-phish-guard.vercel.app/">Live Demo →</a></p>
+<td width="50%" valign="top">
+<a href="https://your-phish-guard.vercel.app/"><img src="./assets/projects/phishguard.svg" width="100%" alt="PhishGuard" /></a>
+<p align="center"><a href="https://your-phish-guard.vercel.app/"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/HariomAcharya17/phishguard-api"><b>💻 Code</b></a> &nbsp;·&nbsp; <a href="https://hariomacharya.vercel.app/projects/phish-guard"><b>📖 Case study</b></a></p>
 </td>
 </tr>
-
 <tr>
-<td colspan="2" valign="top" bgcolor="#FFF3D6">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&text=%F0%9F%8E%AF%20Vox-Hire&fontSize=34&fontAlignY=55&fontColor=ffffff&color=0:f97316,50:ff9f1c,100:facc15" width="100%" />
-<p>An AI-powered recruitment platform where an intelligent interviewer conducts realistic technical interviews and adapts questions based on candidate responses.</p>
-<p>• Dynamic technical questions and contextual follow-ups<br>• Architecture prepared for interview analytics, feedback, and history tracking</p>
-<p><b>Stack:</b> React · Node.js · FastAPI · Tailwind CSS · AI APIs &nbsp;|&nbsp; 🚧 <i>In development</i></p>
+<td width="50%" valign="top">
+<a href="https://machine-prediction-live.vercel.app/"><img src="./assets/projects/technoexpand.svg" width="100%" alt="TechnoExpand" /></a>
+<p align="center"><a href="https://machine-prediction-live.vercel.app/"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/HariomAcharya17/Techno-Expand"><b>💻 Code</b></a> &nbsp;·&nbsp; <a href="https://hariomacharya.vercel.app/projects/iot-based-machine-failure-prediction"><b>📖 Case study</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://ease-expense-ashen.vercel.app/"><img src="./assets/projects/easeexpense.svg" width="100%" alt="EaseExpense" /></a>
+<p align="center"><a href="https://ease-expense-ashen.vercel.app/"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/HariomAcharya17/EaseExpense"><b>💻 Code</b></a> &nbsp;·&nbsp; <a href="https://hariomacharya.vercel.app/projects/ease-expense"><b>📖 Case study</b></a></p>
 </td>
 </tr>
 </table>
 
+<p align="center"><sub>📌 Demo slow or down? Free-tier databases sleep when idle. Give it a few seconds, or try again.</sub></p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 💼 Experience
+
+**Software Development Intern · NST Pvt. Ltd.** &nbsp;<sub>May – June 2026</sub>
+
+Built **EaseExpense**, a full-stack expense tracker: budget limits with automated email alerts, monthly receipt-style statements, and an AI assistant that points out where money is going. Worked through debugging, testing and refinement in a real product team, and picked up networking fundamentals (DNS, routing, switching, network security) along the way.
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 🛠️ Tech stack
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=7&color=0:EA4335,25:FBBC05,50:34A853,75:4285F4,100:8E44AD" width="100%" />
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack" />
 </p>
 
-## <img src="https://img.shields.io/badge/Tech%20Stack-FBBC05?style=for-the-badge" />
-
-<table>
-<tr>
-<td width="50%" valign="top" bgcolor="#E5F0FF">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&text=Frontend&fontSize=30&fontAlignY=55&fontColor=ffffff&color=0:2563eb,100:38bdf8" width="100%" />
-<p>Responsive interfaces, component-based UI development, and accessible web experiences.</p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7" />
-</td>
-<td width="50%" valign="top" bgcolor="#E8F8EA">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&text=Backend&fontSize=30&fontAlignY=55&fontColor=ffffff&color=0:047857,100:2ec4b6" width="100%" />
-<p>API design, server-side logic, data flow, and reliable application services.</p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask&perline=4" />
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top" bgcolor="#F3E8FF">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&text=AI%20and%20Machine%20Learning&fontSize=27&fontAlignY=55&fontColor=ffffff&color=0:7e22ce,100:d946ef" width="100%" />
-<p>Intelligent features, data processing, model development, and machine-learning experimentation.</p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,opencv,matlab&perline=6" />
-</td>
-<td width="50%" valign="top" bgcolor="#FFF3D6">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&text=Database%20and%20Cloud&fontSize=28&fontAlignY=55&fontColor=ffffff&color=0:ea580c,100:ff9f1c" width="100%" />
-<p>Database management, cloud services, containers, and deployment-ready infrastructure.</p>
-<img src="https://skillicons.dev/icons?i=supabase,postgres,aws,docker&perline=4" />
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top" bgcolor="#FFE5E9">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&text=Languages&fontSize=30&fontAlignY=55&fontColor=ffffff&color=0:dc2626,100:fb7185" width="100%" />
-<p>Core programming languages used for application, web, and problem-solving development.</p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,py,html,js,ts&perline=7" />
-</td>
-<td width="50%" valign="top" bgcolor="#E8EDF5">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&text=Tools%20and%20Platforms&fontSize=28&fontAlignY=55&fontColor=ffffff&color=0:334155,100:64748b" width="100%" />
-<p>Version control, development environments, deployment platforms, and production tooling.</p>
-<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode,nginx&perline=5" />
-</td>
-</tr>
-</table>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=7&color=0:34A853,25:4285F4,50:8E44AD,75:EA4335,100:FBBC05" width="100%" />
+  <img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,nodejs,fastapi,postgres,supabase,mongodb,pytorch,tensorflow,sklearn,tailwind,docker,githubactions,vercel,git&perline=17" alt="Tech icons" />
 </p>
 
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-
-## <img src="https://img.shields.io/badge/Let%27s%20Connect-34A853?style=for-the-badge" />
+## 📈 GitHub activity
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hariom-a-218649318/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" /></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/HariomAcharya17"><img src="https://skillicons.dev/icons?i=github" height="48" /></a>
-  &nbsp;&nbsp;
-  <a href="mailto:hariomacharya2@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" /></a>
-  &nbsp;&nbsp;
-<p align="center">
-  <img
-    width="49%"
-    src="https://streak-stats.demolab.com/?user=HariomAcharya17&theme=tokyonight&hide_border=true&background=0F172A&ring=FFD700&fire=FF8C42&currStreakNum=e0e0e0&v=20260911"
-    alt="HariomAcharya17's GitHub streak"
-  />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=HariomAcharya17&theme=tokyonight&hide_border=true&background=0B1022&ring=A78BFA&fire=F472B6&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B&stroke=1E293B" alt="HariomAcharya17's GitHub streak" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/HariomAcharya17/HariomAcharya17/main/metrics.isocalendar.svg" width="100%" alt="Isometric contribution calendar" />
 </p>
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HariomAcharya17&label=Profile%20Views&color=64748b&style=flat-square" alt="Profile views" />
+  <img src="./assets/quote.svg" width="100%" alt="Push first. Ask forgiveness in the PR." />
+</p>
+
+<p align="center"><sub>Most of my work lives in private repositories. These public ones are a glimpse ✨</sub></p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=HariomAcharya17&label=Profile%20views&color=7C5CFF&style=flat-square" alt="Profile views" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HariomAcharya17/HariomAcharya17/main/assets/quote.svg" width="100%" alt="Push first. Ask forgiveness in the PR." />
+  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:22D3EE,35:A78BFA,70:F472B6,100:FBBF24" width="100%" alt="" />
 </p>
-<p align="center">Most of my work lives in private repositories — these public ones are just a glimpse ✨</p>
-<p align ="center">THANK YOU FOR VISITING</p>

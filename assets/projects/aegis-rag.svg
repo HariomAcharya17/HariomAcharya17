@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-label="Aegis RAG: A company AI assistant where each person only gets answers from documents their role allows. Postgres Row Level Security filters every row before the model reads anything.">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C5CFF"><animate attributeName="stop-color" values="#7C5CFF;#22D3EE;#7C5CFF" dur="5s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#22D3EE"><animate attributeName="stop-color" values="#22D3EE;#7C5CFF;#22D3EE" dur="5s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <radialGradient id="glow" cx="85%" cy="0%" r="75%"><stop offset="0" stop-color="#7C5CFF" stop-opacity="0.55"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2" cx="0%" cy="100%" r="60%"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="600" height="360" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="600" height="360" fill="#0B1022"/>
+    <rect width="600" height="360" fill="url(#glow)"><animate attributeName="opacity" values="1;0.6;1" dur="6s" begin="0.0s" repeatCount="indefinite"/></rect>
+    <rect width="600" height="360" fill="url(#glow2)"/>
+    <text x="560" y="96" text-anchor="end" font-size="64" opacity="0.9">🛡️</text>
+    <rect x="36" y="34" width="202" height="26" rx="13" fill="#7C5CFF" fill-opacity="0.18"/>
+    <text x="49" y="51.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#22D3EE">APPLIED AI · SECURITY</text>
+    <text x="36" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1" fill="url(#title)">Aegis RAG</text>
+    <text x="36" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" fill="#CBD5E1">A company AI assistant where each person only gets answers</text><text x="36" y="195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" fill="#CBD5E1">from documents their role allows. Postgres Row Level Security</text><text x="36" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" fill="#CBD5E1">filters every row before the model reads anything.</text>
+    <circle cx="44" cy="280" r="4" fill="#22D3EE"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    <text x="58" y="285" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#22D3EE">0 leaked secrets across every role in the CI eval gate</text>
+    <rect x="36" y="306" width="75" height="26" rx="13" fill="#7C5CFF" fill-opacity="0.14" stroke="#7C5CFF" stroke-opacity="0.45"/><text x="74" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#E2E8F0">Next.js</text><rect x="119" y="306" width="83" height="26" rx="13" fill="#7C5CFF" fill-opacity="0.14" stroke="#7C5CFF" stroke-opacity="0.45"/><text x="161" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#E2E8F0">pgvector</text><rect x="210" y="306" width="45" height="26" rx="13" fill="#7C5CFF" fill-opacity="0.14" stroke="#7C5CFF" stroke-opacity="0.45"/><text x="232" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#E2E8F0">RLS</text><rect x="263" y="306" width="52" height="26" rx="13" fill="#7C5CFF" fill-opacity="0.14" stroke="#7C5CFF" stroke-opacity="0.45"/><text x="289" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#E2E8F0">Groq</text><rect x="323" y="306" width="68" height="26" rx="13" fill="#7C5CFF" fill-opacity="0.14" stroke="#7C5CFF" stroke-opacity="0.45"/><text x="357" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#E2E8F0">Gemini</text><rect x="399" y="306" width="83" height="26" rx="13" fill="#7C5CFF" fill-opacity="0.14" stroke="#7C5CFF" stroke-opacity="0.45"/><text x="440" y="323.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#E2E8F0">Langfuse</text>
+  </g>
+  <rect x="1.5" y="1.5" width="597" height="357" rx="21" fill="none" stroke="url(#edge)" stroke-width="3"/>
+  <rect x="1.5" y="1.5" width="597" height="357" rx="21" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="80 1900" stroke-linecap="round" opacity="0.85">
+    <animate attributeName="stroke-dashoffset" values="0;-1980" dur="5.0s" repeatCount="indefinite"/>
+  </rect>
+</svg>
