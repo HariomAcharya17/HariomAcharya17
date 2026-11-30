@@ -4,7 +4,8 @@ Usage: python3 scripts/gen_readme_svgs.py          (run from the repo root)
 Writes assets/{hero,stack,divider}.svg and assets/projects/*.svg.
 
 Theme: a night café. The hero shows a developer sipping steaming coffee beside a
-big window onto a glowing city (billboards, elevated metro, plane, taxis). The
+big window onto a Times Square-style street (LED screens, crowds, taxis,
+elevated metro, plane). The
 divider is a row of coffee beans. Each project card keeps its own season.
 SVGs use SMIL animation only: GitHub renders it inside <img>; no JS, no web fonts.
 """
@@ -105,76 +106,200 @@ def twinkle(lo=0.35, hi=1.0):
     return f'<animate attributeName="opacity" values="{hi};{lo};{hi}" dur="{d:.1f}s" begin="-{rng.uniform(0, d):.1f}s" repeatCount="indefinite"/>'
 
 
-# Stars
-stars = "".join(
-    f'<circle cx="{rng.uniform(WX0 + 10, WX1 - 10):.0f}" cy="{rng.uniform(WY0 + 8, 150):.0f}" r="{rng.choice([0.9, 1.2, 1.6])}" fill="#FFF6E0">{twinkle(0.2)}</circle>'
-    for _ in range(26)
-)
+# Times Square street seen through the window: two facades in perspective covered
+# in LED screens, a narrow tower with stacked screens at the vanishing point,
+# crowds on the sidewalks and taxis driving toward the viewer.
+import math as _m
 
-# Far skyline
-far, x = [], WX0 - 10
-while x < WX1:
-    w = rng.uniform(26, 58)
-    top = rng.uniform(120, 215)
-    far.append(f'<rect x="{x:.0f}" y="{top:.0f}" width="{w:.0f}" height="{300 - top:.0f}" fill="#2B2448"/>')
-    if rng.random() < 0.3:
-        far.append(f'<rect x="{x + w / 2 - 1:.0f}" y="{top - 18:.0f}" width="2" height="18" fill="#2B2448"/>'
-                   f'<circle cx="{x + w / 2:.0f}" cy="{top - 19:.0f}" r="2" fill="#FF5A5A">{twinkle(0.1)}</circle>')
-    x += w + rng.uniform(-6, 4)
-FAR_SVG = "".join(far)
+SKY_Y = 92            # facade top at the window edge
+VPX = 880             # vanishing x
+LIN, RIN = 820, 940   # inner facade edges
 
-# Near buildings (x, width, top). Billboards are placed on some of them.
-near = [(606, 92, 150), (704, 74, 112), (784, 118, 172), (908, 84, 92), (998, 108, 140), (1112, 60, 182)]
-skip = {  # areas covered by signs: (x0, y0, x1, y1)
-    0: (614, 160, 692, 206), 1: (710, 120, 772, 160), 2: (790, 180, 896, 236),
-    3: (952, 104, 982, 234), 4: (1006, 148, 1100, 196),
-}
-near_svg = []
-for i, (bx, bw, top) in enumerate(near):
-    near_svg.append(f'<rect x="{bx}" y="{top}" width="{bw}" height="{300 - top}" fill="#1B1730"/>')
-    near_svg.append(f'<rect x="{bx}" y="{top}" width="{bw}" height="3" fill="#3B3360"/>')
-    for wy in range(top + 12, 252, 15):
-        for wx in range(bx + 7, bx + bw - 8, 13):
-            s = skip.get(i)
-            if s and s[0] - 6 < wx < s[2] and s[1] - 10 < wy < s[3]:
-                continue
-            if rng.random() < 0.55:
-                col = rng.choice(["#FFD27A", "#FFE9B0", "#FFC56B", "#BFE3FF"])
-                anim = twinkle(0.25) if rng.random() < 0.18 else ""
-                near_svg.append(f'<rect x="{wx}" y="{wy}" width="6" height="8" rx="1" fill="{col}" opacity="0.9">{anim}</rect>')
+
+def _lt(x): return SKY_Y + 0.227 * (x - WX0)
+def _lb(x): return 330 - 0.19 * (x - WX0)
+def _rt(x): return SKY_Y + 0.227 * (WX1 - x)
+def _rb(x): return 330 - 0.19 * (WX1 - x)
+
+
+def _pt(side, x, u):
+    t, b = (_lt, _lb) if side == "L" else (_rt, _rb)
+    return x, t(x) + (b(x) - t(x)) * u
+
+
+def _poly(side, a, b, u0, u1):
+    return " ".join(f"{x:.1f},{y:.1f}" for x, y in (_pt(side, a, u0), _pt(side, b, u0), _pt(side, b, u1), _pt(side, a, u1)))
+
+
+def _skew(side, u):
+    s = (1 - u) * 0.227 + u * -0.19
+    return _m.degrees(_m.atan(s if side == "L" else -s))
+
+
+PALETTES = [
+    "#FF2E88;#7C4DFF;#00C2FF;#FF2E88", "#00E5A0;#00A3FF;#00E5A0", "#FFB703;#FB5607;#FF006E;#FFB703",
+    "#3A86FF;#8338EC;#3A86FF", "#E63946;#F77F00;#E63946", "#06D6A0;#118AB2;#FFD166;#06D6A0",
+    "#C1121F;#FF4D6D;#C1121F", "#00704A;#6F4E37;#00704A",
+]
+_sid = [0]
+
+
+def screen(side, a, b, u0, u1, kind, pal, words=(), dur=6):
+    _sid[0] += 1
+    sid = f"scr{_sid[0]}"
+    poly = _poly(side, a, b, u0, u1)
+    first = pal.split(";")[0]
+    out = [f'<clipPath id="{sid}"><polygon points="{poly}"/></clipPath>',
+           f'<polygon points="{poly}" fill="{first}"><animate attributeName="fill" values="{pal}" dur="{dur}s" repeatCount="indefinite"/></polygon>']
+    cx = (a + b) / 2
+    _, ytop = _pt(side, cx, u0)
+    _, ybot = _pt(side, cx, u1)
+    h = ybot - ytop
+    um = (u0 + u1) / 2
+    ang = _skew(side, um)
+    if kind == "text":
+        n = len(words)
+        for k, wd in enumerate(words):
+            fs = min(h * 0.5, abs(b - a) * 1.15 / max(len(wd), 1))
+            if n > 1:
+                vals = ["0"] * (n + 1)
+                vals[k] = "1"
+                if k == 0:
+                    vals[n] = "1"
+                anim = f'<animate attributeName="opacity" values="{";".join(vals)}" keyTimes="{";".join(f"{i / n:.3f}" for i in range(n + 1))}" calcMode="discrete" dur="{n * 2.5}s" repeatCount="indefinite"/>'
             else:
-                near_svg.append(f'<rect x="{wx}" y="{wy}" width="6" height="8" rx="1" fill="#2C2650"/>')
-NEAR_SVG = "".join(near_svg)
+                anim = '<animate attributeName="opacity" values="1;1;0.25;1" keyTimes="0;0.85;0.9;1" dur="3.5s" repeatCount="indefinite"/>'
+            out.append(f'<g transform="translate({cx:.1f} {(ytop + ybot) / 2:.1f}) skewY({ang:.1f})"><text y="{fs * 0.36:.1f}" text-anchor="middle" '
+                       f'font-family="{SANS}" font-size="{fs:.1f}" font-weight="900" fill="#FFFFFF" letter-spacing="1" opacity="{1 if k == 0 else 0}">{escape(wd)}{anim}</text></g>')
+    elif kind == "bars":
+        bars = []
+        xs = [a + (b - a) * (i + 0.5) / 7 for i in range(7)]
+        for i, x in enumerate(xs):
+            _, yb = _pt(side, x, u1)
+            _, yt = _pt(side, x, u0)
+            hh = yb - yt
+            lo, hi = hh * rng.uniform(0.15, 0.4), hh * rng.uniform(0.6, 0.92)
+            d = rng.uniform(0.7, 1.4)
+            w = abs(b - a) / 11
+            bars.append(f'<rect x="{x - w / 2:.1f}" y="{yb - lo:.1f}" width="{w:.1f}" height="{lo:.1f}" fill="#FFFFFF" opacity="0.85">'
+                        f'<animate attributeName="height" values="{lo:.1f};{hi:.1f};{lo:.1f}" dur="{d:.2f}s" repeatCount="indefinite"/>'
+                        f'<animate attributeName="y" values="{yb - lo:.1f};{yb - hi:.1f};{yb - lo:.1f}" dur="{d:.2f}s" repeatCount="indefinite"/></rect>')
+        out.append(f'<g clip-path="url(#{sid})">{"".join(bars)}</g>')
+    elif kind == "chase":
+        segs = []
+        n = 12
+        for i in range(n):
+            xa, xb = a + (b - a) * i / n, a + (b - a) * (i + 0.8) / n
+            segs.append(f'<polygon points="{_poly(side, xa, xb, u0 + 0.01, u1 - 0.01)}" fill="#FFFFFF" opacity="0.15">'
+                        f'<animate attributeName="opacity" values="0.15;0.95;0.15" dur="1.6s" begin="{i * 1.6 / n:.2f}s" repeatCount="indefinite"/></polygon>')
+        out.append("".join(segs))
+    # frame
+    out.append(f'<polygon points="{poly}" fill="none" stroke="#0B0916" stroke-width="2"/>')
+    return "".join(out)
 
-TICKER = "RAG  ✦  GUARDRAILS  ✦  LLM EVALS  ✦  VOICE AGENTS  ✦  SHIPPED TO PROD  ✦  "
-letters = "SHIPIT"
-vsign = "".join(
-    f'<text x="967" y="{124 + k * 18}" text-anchor="middle" font-family="{SANS}" font-size="15" font-weight="800" fill="#FFE27A">{c}'
-    f'<animate attributeName="fill" values="#FFE27A;#FF4FA3;#5CE1FF;#FFE27A" dur="3s" begin="{k * 0.25:.2f}s" repeatCount="indefinite"/></text>'
-    for k, c in enumerate(letters)
+
+SCREENS = "".join([
+    screen("L", 604, 748, 0.02, 0.30, "text", PALETTES[0], ("RAG", "AGENTS", "LLM")),
+    screen("L", 752, 818, 0.02, 0.30, "bars", PALETTES[3]),
+    screen("L", 604, 676, 0.34, 0.60, "text", PALETTES[7], ("COFFEE", "+ CODE")),
+    screen("L", 680, 818, 0.34, 0.60, "text", PALETTES[2], ("SHIP IT",)),
+    screen("L", 604, 818, 0.64, 0.72, "chase", PALETTES[4], dur=4),
+    screen("R", 1158, 1012, 0.02, 0.30, "text", PALETTES[1], ("EVALS", "GUARDRAILS", "PROD")),
+    screen("R", 1008, 942, 0.02, 0.30, "text", PALETTES[6], ("24/7",)),
+    screen("R", 1158, 1060, 0.34, 0.60, "bars", PALETTES[5]),
+    screen("R", 1056, 942, 0.34, 0.60, "text", PALETTES[3], ("HARIOM", "AI ENG")),
+    screen("R", 1158, 942, 0.64, 0.72, "chase", PALETTES[0], dur=4),
+])
+
+FACADES = (
+    f'<polygon points="{WX0},{_lt(WX0):.0f} {LIN},{_lt(LIN):.0f} {LIN},{_lb(LIN):.0f} {WX0},330" fill="#17132B"/>'
+    f'<polygon points="{WX1},{_rt(WX1):.0f} {RIN},{_rt(RIN):.0f} {RIN},{_rb(RIN):.0f} {WX1},330" fill="#17132B"/>'
+    # rooftop water towers / antennas
+    f'<path d="M640 {_lt(640) - 18:.0f} h18 v18 h-18 Z M644 {_lt(640):.0f} v8 M654 {_lt(640):.0f} v8" fill="#17132B" stroke="#17132B" stroke-width="2"/>'
+    f'<path d="M1110 {_rt(1110) - 26:.0f} v26" stroke="#17132B" stroke-width="3"/><circle cx="1110" cy="{_rt(1110) - 27:.0f}" r="2.5" fill="#FF3B3B">{twinkle(0.1)}</circle>'
 )
 
-BILLBOARDS = f"""
-    <!-- billboards -->
-    <rect x="614" y="160" width="78" height="44" rx="3" fill="#FF4FA3"><animate attributeName="fill" values="#FF4FA3;#7C4DFF;#00C2FF;#FF4FA3" dur="6s" repeatCount="indefinite"/></rect>
-    <text x="653" y="189" text-anchor="middle" font-family="{SANS}" font-size="20" font-weight="900" fill="#FFFFFF" letter-spacing="2">LLM<animate attributeName="opacity" values="1;1;0.2;1" keyTimes="0;0.8;0.85;1" dur="4s" repeatCount="indefinite"/></text>
-    <rect x="710" y="120" width="62" height="38" rx="3" fill="#0D0B1A" stroke="#5CE1FF" stroke-width="1.5"/>
-    {''.join(f'<rect x="{716 + k * 9}" y="130" width="6" height="22" fill="{c}"><animate attributeName="height" values="{a};{b};{a}" dur="{0.8 + k * 0.17:.2f}s" repeatCount="indefinite"/><animate attributeName="y" values="{152 - a};{152 - b};{152 - a}" dur="{0.8 + k * 0.17:.2f}s" repeatCount="indefinite"/></rect>' for k, (c, a, b) in enumerate([("#5CE1FF", 8, 20), ("#7C4DFF", 16, 6), ("#FF4FA3", 6, 18), ("#FFE27A", 18, 9), ("#5CE1FF", 10, 22), ("#7C4DFF", 20, 7)]))}
-    <clipPath id="tick"><rect x="790" y="182" width="106" height="52" rx="3"/></clipPath>
-    <rect x="790" y="182" width="106" height="52" rx="3" fill="#C1121F"><animate attributeName="fill" values="#C1121F;#E85D04;#C1121F" dur="5s" repeatCount="indefinite"/></rect>
-    <g clip-path="url(#tick)">
-      <text y="214" font-family="{SANS}" font-size="17" font-weight="800" fill="#FFFFFF" letter-spacing="1">{TICKER * 2}<animate attributeName="x" values="896;{896 - 760}" dur="12s" repeatCount="indefinite"/></text>
-    </g>
-    <rect x="952" y="104" width="30" height="128" rx="4" fill="#120F22" stroke="#FFE27A" stroke-width="1.5"/>
-    {vsign}
-    <rect x="1006" y="148" width="94" height="48" rx="3" fill="#00704A"><animate attributeName="fill" values="#00704A;#6F4E37;#00704A" dur="8s" repeatCount="indefinite"/></rect>
-    <text x="1053" y="170" text-anchor="middle" font-family="{SERIF}" font-size="15" font-weight="700" fill="{CREAM}">FRESH BREW
-      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="8s" repeatCount="indefinite"/></text>
-    <text x="1053" y="188" text-anchor="middle" font-family="{SERIF}" font-size="13" fill="{GOLD}">coffee + code
-      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="8s" repeatCount="indefinite"/></text>
-    <text x="1053" y="179" text-anchor="middle" font-family="{SERIF}" font-size="14" font-weight="700" fill="{CREAM}" opacity="0">OPEN LATE
-      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.45;0.5;0.95;1" dur="8s" repeatCount="indefinite"/></text>
+# Storefront lights along the sidewalk level (bottom band of each facade)
+SHOPS = "".join(
+    f'<polygon points="{_poly(s, a, a + (8 if s == "L" else -8), 0.78, 0.9)}" fill="{rng.choice(["#FFD27A", "#FFE9B0", "#FF9EC7", "#9EE6FF"])}" opacity="0.85">{twinkle(0.5)}</polygon>'
+    for s, rng_x in (("L", range(608, 812, 13)), ("R", range(1154, 948, -13))) for a in rng_x
+)
+
+TOWER = f"""
+      <!-- tower at the vanishing point -->
+      <path d="M852 122 L866 98 L894 98 L908 122 L908 290 L852 290 Z" fill="#1E1838"/>
+      <line x1="880" y1="98" x2="880" y2="66" stroke="#2C2650" stroke-width="3"/>
+      <circle cx="880" cy="64" r="6" fill="#FFF3C4"><animate attributeName="fill" values="#FFF3C4;#FF2E88;#00C2FF;#FFF3C4" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="880" cy="64" r="12" fill="#FFF3C4" opacity="0.25"><animate attributeName="r" values="9;14;9" dur="2.5s" repeatCount="indefinite"/></circle>
+      <rect x="856" y="126" width="48" height="26" fill="#FF2E88"><animate attributeName="fill" values="{PALETTES[2]}" dur="5s" repeatCount="indefinite"/></rect>
+      <text x="880" y="144" text-anchor="middle" font-family="{SANS}" font-size="13" font-weight="900" fill="#fff">NYC</text>
+      <rect x="856" y="156" width="48" height="34" fill="#00C2FF"><animate attributeName="fill" values="{PALETTES[1]}" dur="4s" repeatCount="indefinite"/></rect>
+      <text x="880" y="178" text-anchor="middle" font-family="{SANS}" font-size="15" font-weight="900" fill="#fff">☕</text>
+      <rect x="856" y="194" width="48" height="16" fill="#0B0916"/>
+      <clipPath id="tower-tick"><rect x="856" y="194" width="48" height="16"/></clipPath>
+      <g clip-path="url(#tower-tick)">
+        <text y="206" font-family="{SANS}" font-size="11" font-weight="800" fill="#FFD60A">BREAKING: MODEL PASSES EVALS ✦ RAG LATENCY DOWN ✦ COFFEE LEVELS NOMINAL ✦
+          <animate attributeName="x" values="904;-420" dur="11s" repeatCount="indefinite"/></text>
+      </g>
+      <rect x="856" y="214" width="48" height="40" fill="#7C4DFF"><animate attributeName="fill" values="{PALETTES[0]}" dur="6s" repeatCount="indefinite"/></rect>
+      <text x="880" y="240" text-anchor="middle" font-family="{SANS}" font-size="12" font-weight="900" fill="#fff">AI<animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/></text>
 """
+
+STREET = f"""
+      <polygon points="{LIN},{_lb(LIN):.0f} {RIN},{_rb(RIN):.0f} {WX1},330 {WX0},330" fill="#1A1626"/>
+      <polygon points="{LIN},{_lb(LIN):.0f} {RIN},{_rb(RIN):.0f} {WX1},330 {WX0},330" fill="#FF2E88" opacity="0.10"><animate attributeName="fill" values="#FF2E88;#00C2FF;#FFB703;#FF2E88" dur="6s" repeatCount="indefinite"/></polygon>
+      <line x1="{VPX}" y1="290" x2="{VPX}" y2="330" stroke="#FFD27A" stroke-width="2" stroke-dasharray="4 5"/>
+      <line x1="858" y1="290" x2="760" y2="330" stroke="#FFFFFF" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.5"/>
+      <line x1="902" y1="290" x2="1000" y2="330" stroke="#FFFFFF" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.5"/>
+"""
+
+# Taxi seen from the front, centred on (0, 0), driving toward the viewer
+TAXI_FRONT = ('<rect x="-17" y="-14" width="34" height="13" rx="3" fill="#F6C343"/>'
+              '<path d="M-12 -14 L-9 -22 H9 L12 -14 Z" fill="#F6C343"/>'
+              '<rect x="-8" y="-21" width="16" height="6" rx="1" fill="#3A4A66"/>'
+              '<rect x="-5" y="-26" width="10" height="4" rx="1" fill="#FFF6C8"/>'
+              '<circle cx="-11" cy="-7" r="2.6" fill="#FFF6C8"/><circle cx="11" cy="-7" r="2.6" fill="#FFF6C8"/>'
+              '<rect x="-15" y="-1" width="6" height="4" fill="#111"/><rect x="9" y="-1" width="6" height="4" fill="#111"/>')
+TAXI_BACK = ('<rect x="-17" y="-14" width="34" height="13" rx="3" fill="#F6C343"/>'
+             '<path d="M-12 -14 L-9 -22 H9 L12 -14 Z" fill="#F6C343"/>'
+             '<rect x="-8" y="-21" width="16" height="6" rx="1" fill="#2A3550"/>'
+             '<circle cx="-12" cy="-8" r="2.4" fill="#FF3B3B"/><circle cx="12" cy="-8" r="2.4" fill="#FF3B3B"/>'
+             '<rect x="-15" y="-1" width="6" height="4" fill="#111"/><rect x="9" y="-1" width="6" height="4" fill="#111"/>')
+
+
+def lane_car(body, x0, y0, x1, y1, s0, s1, dur, begin):
+    return (f'<g><animateTransform attributeName="transform" type="translate" values="{x0} {y0};{x1} {y1}" dur="{dur}s" begin="{begin}s" repeatCount="indefinite"/>'
+            f'<g><animateTransform attributeName="transform" type="scale" values="{s0};{s1}" dur="{dur}s" begin="{begin}s" repeatCount="indefinite"/>{body}</g></g>')
+
+
+TRAFFIC = (
+    lane_car(TAXI_FRONT, 870, 291, 790, 346, 0.2, 1.25, 5, 0)
+    + lane_car(TAXI_FRONT, 870, 291, 790, 346, 0.2, 1.25, 5, -2.5)
+    + lane_car(TAXI_BACK, 960, 346, 890, 291, 1.25, 0.2, 6, -1)
+    + lane_car(TAXI_BACK, 960, 346, 890, 291, 1.25, 0.2, 6, -4)
+)
+
+# Crowds on both sidewalks, smaller toward the vanishing point
+crowd = []
+for side in ("L", "R"):
+    for k in range(16):
+        t = k / 15
+        x = (WX0 + 6 + t * (LIN - WX0 - 14)) if side == "L" else (WX1 - 6 - t * (WX1 - RIN - 14))
+        y = (_lb(x) if side == "L" else _rb(x)) + 2
+        s = 1.0 - 0.6 * t
+        col = rng.choice(["#E85D75", "#5CA8E8", "#F6C343", "#9B7BFF", "#E8E1D6", "#56C596"])
+        d = rng.uniform(0.6, 1.1)
+        crowd.append(f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.2f})">'
+                     f'<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="{d:.2f}s" begin="-{rng.uniform(0, d):.2f}s" repeatCount="indefinite"/>'
+                     f'<rect x="-4" y="-20" width="8" height="14" rx="3" fill="{col}"/><circle cx="0" cy="-23" r="3.6" fill="{col}"/>'
+                     f'<rect x="-3.5" y="-7" width="3" height="7" fill="{col}"/><rect x="0.5" y="-7" width="3" height="7" fill="{col}"/></g></g>')
+CROWD = "".join(crowd)
+
+# Stars in the strip of sky above the street
+stars = "".join(
+    f'<circle cx="{rng.uniform(WX0 + 10, WX1 - 10):.0f}" cy="{rng.uniform(WY0 + 6, 96):.0f}" r="{rng.choice([0.9, 1.2, 1.5])}" fill="#FFF6E0">{twinkle(0.2)}</circle>'
+    for _ in range(22)
+)
 
 
 def train_car(x0, front=False):
@@ -305,11 +430,11 @@ LAMP = f"""
 """
 
 hero = f"""
-<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Hariom Acharya, Applied AI Engineer. A developer sips steaming coffee in a café beside a big window. Outside, a city glows at night: billboards flash, a metro train glides by and a plane crosses the sky.">
+<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Hariom Acharya, Applied AI Engineer. A developer sips steaming coffee in a café beside a big window. Outside, a Times Square-style street glows with giant LED screens, crowds and taxis while a metro train glides by and a plane crosses the sky.">
   <defs>
     <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{WALL_TOP}"/><stop offset="1" stop-color="{WALL_BOT}"/></linearGradient>
     <linearGradient id="nsky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0E1736"/><stop offset="0.55" stop-color="#3A2A62"/><stop offset="0.85" stop-color="#C2577A"/><stop offset="1" stop-color="#F29A5B"/>
+      <stop offset="0" stop-color="#0B1230"/><stop offset="0.22" stop-color="#2A2052"/><stop offset="1" stop-color="#3A2A62"/>
     </linearGradient>
     <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.55"/></linearGradient>
     <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.10"/><stop offset="0.4" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
@@ -323,41 +448,35 @@ hero = f"""
     <rect width="{W}" height="{H}" fill="url(#wall)"/>
     {''.join(f'<rect x="{x}" y="0" width="1" height="344" fill="#FFFFFF" opacity="0.035"/>' for x in range(30, 600, 38))}
 
-    <!-- city through the window -->
+    <!-- city through the window: a Times Square street at night -->
     <g clip-path="url(#win)">
       <rect x="{WX0}" y="{WY0}" width="{WX1 - WX0}" height="{WY1 - WY0}" fill="url(#nsky)"/>
       {stars}
-      <circle cx="1096" cy="76" r="30" fill="url(#moon)"/>
-      <circle cx="1096" cy="76" r="14" fill="#FFF3D6"/>
+      <circle cx="1104" cy="58" r="24" fill="url(#moon)"/>
+      <circle cx="1104" cy="58" r="11" fill="#FFF3D6"/>
       <g>
-        <animateTransform attributeName="transform" type="translate" values="540 92;1240 60" dur="18s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="540 66;1240 50" dur="18s" repeatCount="indefinite"/>
         {PLANE}
       </g>
-      {FAR_SVG}
-      {NEAR_SVG}
-      {BILLBOARDS}
-      <!-- street -->
-      <rect x="{WX0}" y="296" width="{WX1 - WX0}" height="34" fill="#15121F"/>
-      <rect x="{WX0}" y="296" width="{WX1 - WX0}" height="3" fill="#FF4FA3" opacity="0.35"/>
-      {''.join(f'<rect x="{x}" y="313" width="18" height="2" fill="#FFD27A" opacity="0.6"/>' for x in range(WX0, WX1, 34))}
-      <g><animateTransform attributeName="transform" type="translate" values="1200 310;540 310" dur="6.5s" repeatCount="indefinite"/>
-        {taxi("#F6C343", '<rect x="-2" y="-6" width="3" height="3" fill="#FFF6C8"/>')}</g>
-      <g><animateTransform attributeName="transform" type="translate" values="1200 310;540 310" dur="6.5s" begin="-3.4s" repeatCount="indefinite"/>
-        {taxi("#F6C343", '<rect x="-2" y="-6" width="3" height="3" fill="#FFF6C8"/>')}</g>
-      <g><animateTransform attributeName="transform" type="translate" values="540 326;1200 326" dur="8s" begin="-2s" repeatCount="indefinite"/>
-        {taxi("#4F7CFF", '<rect x="33" y="-6" width="3" height="3" fill="#FFF6C8"/>')}</g>
+      {FACADES}
+      {SCREENS}
+      {SHOPS}
+      {TOWER}
+      {STREET}
+      {CROWD}
+      {TRAFFIC}
       <!-- elevated metro -->
       <rect x="{WX0}" y="265" width="{WX1 - WX0}" height="7" fill="#3B3552"/>
-      {''.join(f'<rect x="{x}" y="272" width="7" height="24" fill="#2E2944"/>' for x in range(WX0 + 20, WX1, 72))}
+      {''.join(f'<rect x="{x}" y="272" width="7" height="58" fill="#2E2944"/>' for x in range(WX0 + 20, WX1, 96) if abs(x - VPX) > 70)}
       <g>
         <animateTransform attributeName="transform" type="translate" values="300 0;1180 0;1180 0" keyTimes="0;0.72;1" dur="11s" repeatCount="indefinite"/>
         {TRAIN}
       </g>
+      <rect x="{WX0}" y="{WY0}" width="{WX1 - WX0}" height="{WY1 - WY0}" fill="#FF2E88" opacity="0.06"><animate attributeName="fill" values="#FF2E88;#00C2FF;#FFB703;#FF2E88" dur="6s" repeatCount="indefinite"/></rect>
       <rect x="{WX0}" y="{WY0}" width="{WX1 - WX0}" height="{WY1 - WY0}" fill="url(#glass)"/>
     </g>
     <!-- window frame -->
     <rect x="{WX0 - 7}" y="{WY0 - 7}" width="{WX1 - WX0 + 14}" height="{WY1 - WY0 + 14}" rx="6" fill="none" stroke="#6B4423" stroke-width="14"/>
-    <rect x="879" y="{WY0}" width="8" height="{WY1 - WY0}" fill="#6B4423"/>
     <rect x="{WX0 - 18}" y="{WY1 + 4}" width="{WX1 - WX0 + 36}" height="12" rx="3" fill="#8B5A33"/>
 
     <!-- wainscot + floor -->
@@ -366,6 +485,7 @@ hero = f"""
     <rect x="0" y="384" width="{W}" height="56" fill="#33201A"/>
     {''.join(f'<rect x="0" y="{y}" width="{W}" height="1.5" fill="#24160F"/>' for y in (398, 414, 430))}
 
+    <polygon points="600,346 1162,346 1200,440 520,440" fill="#FF2E88" opacity="0.07"><animate attributeName="fill" values="#FF2E88;#00C2FF;#FFB703;#FF2E88" dur="6s" repeatCount="indefinite"/></polygon>
     {LAMP}
     {PERSON}
 
