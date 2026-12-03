@@ -1,38 +1,99 @@
-# Hariom Acharya
+<p align="center">
+  <a href="https://hariomacharya.vercel.app">
+    <img src="./assets/hero.svg" width="100%" alt="Hariom Acharya, Applied AI Engineer. I build LLM pipelines that hold up in production: retrieval, guardrails, evaluations and the products around them." />
+  </a>
+</p>
 
-Applied AI engineer and final-year Computer Engineering student at LDRP-ITR, Gandhinagar. I build LLM pipelines with retrieval, guardrails and evaluations, and the full-stack products around them.
+<p align="center">
+  <a href="https://hariomacharya.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hariomacharya.vercel.app-0B0D12?style=flat-square&logo=vercel&logoColor=white&labelColor=0B0D12" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/hariom-a-218649318/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B0D12?style=flat-square&logo=linkedin&logoColor=7C9CFF&labelColor=0B0D12" alt="LinkedIn" /></a>
+  <a href="mailto:hariomacharya2@gmail.com"><img src="https://img.shields.io/badge/Email-hariomacharya2%40gmail.com-0B0D12?style=flat-square&logo=gmail&logoColor=7C9CFF&labelColor=0B0D12" alt="Email" /></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-hariomacharya.vercel.app-24292f?style=flat-square&logo=vercel&logoColor=white)](https://hariomacharya.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hariom%20Acharya-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hariom-a-218649318/)
-[![Email](https://img.shields.io/badge/Email-hariomacharya2%40gmail.com-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:hariomacharya2@gmail.com)
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## About
+
+Final-year Computer Engineering student at LDRP-ITR, Gandhinagar. I build **applied AI**: LLM pipelines with retrieval, guardrails and evaluations, and the full-stack products around them. A model is only useful once the pipeline around it is trustworthy, so that is where I spend my time.
+
+<p align="center">
+  <img src="./assets/focus.svg" width="100%" alt="Focus: retrieval that respects who is asking, guardrails before and after the model, evaluations on every release, and reliable products around the model." />
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Featured projects
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| **Aegis RAG**<br>[Demo](https://aegis-rag-eight.vercel.app) · [Code](https://github.com/HariomAcharya17/Aegis-RAG) | Company AI assistant where each person only gets answers from documents their role allows. Postgres Row Level Security filters every row before the model reads it, with input guardrails, canary tokens and a CI eval gate. | Next.js, pgvector, Groq, Gemini, Langfuse |
-| **Research Desk**<br>[Demo](https://ai-research-assistant-snowy-two.vercel.app) · [Code](https://github.com/HariomAcharya17/ai-research-assistant) | AI research assistant. Searches 10+ scholarly databases, ranks and explains the closest papers with links to source passages, finds research gaps and builds verified references. | Next.js, Groq, OpenAlex, Transformers.js |
-| **HireBench**<br>[Demo](https://hire-bench.vercel.app) · [Code](https://github.com/HariomAcharya17/Hirebench) | Hiring platform with a live voice AI interviewer who has read the candidate's resume, followed by a coding round that runs real code against hidden tests. | Next.js, Neon, Drizzle, Groq, Pyodide |
-| **MIRA AI Studio**<br>[Demo](https://mira-aichatbot.vercel.app/) · [Code](https://github.com/HariomAcharya17/MIRA) | Chat studio for open models from Groq and NVIDIA. Switch models mid-conversation, with answers grounded in live web search. | React, TypeScript, Groq, Tavily |
-| **PhishGuard**<br>[Demo](https://your-phish-guard.vercel.app/) · [Code](https://github.com/HariomAcharya17/phishguard-api) | Phishing URL risk scoring from four layers: reputation feeds, address rules, domain records and a gradient-boosted hostname model. | FastAPI, scikit-learn, Next.js |
-| **TechnoExpand**<br>[Demo](https://machine-prediction-live.vercel.app/) · [Code](https://github.com/HariomAcharya17/Techno-Expand) | Predictive-maintenance dashboard that classifies machine condition with a Random Forest and estimates remaining useful life from ESP32 sensor data. | React, FastAPI, scikit-learn, ESP32 |
-| **EaseExpense**<br>[Demo](https://ease-expense-ashen.vercel.app/) · [Code](https://github.com/HariomAcharya17/EaseExpense) | Budgeting app built during my NST internship: category limits, email alerts, monthly PDF statements and an AI assistant. | React, Node.js, Express, MongoDB |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://aegis-rag-eight.vercel.app"><img src="./assets/projects/aegis-rag.svg" width="100%" alt="Aegis RAG" /></a>
+<p align="center"><a href="https://aegis-rag-eight.vercel.app">Live demo</a> · <a href="https://github.com/HariomAcharya17/Aegis-RAG">Code</a> · <a href="https://hariomacharya.vercel.app/projects/aegis-rag">Case study</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://ai-research-assistant-snowy-two.vercel.app"><img src="./assets/projects/research-desk.svg" width="100%" alt="Research Desk" /></a>
+<p align="center"><a href="https://ai-research-assistant-snowy-two.vercel.app">Live demo</a> · <a href="https://github.com/HariomAcharya17/ai-research-assistant">Code</a> · <a href="https://hariomacharya.vercel.app/projects/ai-research-assistant">Case study</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hire-bench.vercel.app"><img src="./assets/projects/hirebench.svg" width="100%" alt="HireBench" /></a>
+<p align="center"><a href="https://hire-bench.vercel.app">Live demo</a> · <a href="https://github.com/HariomAcharya17/Hirebench">Code</a> · <a href="https://hariomacharya.vercel.app/projects/hirebench">Case study</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://mira-aichatbot.vercel.app/"><img src="./assets/projects/mira.svg" width="100%" alt="MIRA AI Studio" /></a>
+<p align="center"><a href="https://mira-aichatbot.vercel.app/">Live demo</a> · <a href="https://github.com/HariomAcharya17/MIRA">Code</a> · <a href="https://hariomacharya.vercel.app/projects/mira-ai-studio">Case study</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://your-phish-guard.vercel.app/"><img src="./assets/projects/phishguard.svg" width="100%" alt="PhishGuard" /></a>
+<p align="center"><a href="https://your-phish-guard.vercel.app/">Live demo</a> · <a href="https://github.com/HariomAcharya17/phishguard-api">Code</a> · <a href="https://hariomacharya.vercel.app/projects/phish-guard">Case study</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://machine-prediction-live.vercel.app/"><img src="./assets/projects/technoexpand.svg" width="100%" alt="TechnoExpand" /></a>
+<p align="center"><a href="https://machine-prediction-live.vercel.app/">Live demo</a> · <a href="https://github.com/HariomAcharya17/Techno-Expand">Code</a> · <a href="https://hariomacharya.vercel.app/projects/iot-based-machine-failure-prediction">Case study</a></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<a href="https://ease-expense-ashen.vercel.app/"><img src="./assets/projects/easeexpense.svg" width="50%" alt="EaseExpense" /></a>
+<p align="center"><a href="https://ease-expense-ashen.vercel.app/">Live demo</a> · <a href="https://github.com/HariomAcharya17/EaseExpense">Code</a> · <a href="https://hariomacharya.vercel.app/projects/ease-expense">Case study</a></p>
+</td>
+</tr>
+</table>
 
-Case studies for each project are on my [portfolio](https://hariomacharya.vercel.app).
+<p align="center"><sub>Demo slow to load? Free-tier databases sleep when idle. Give it a few seconds.</sub></p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Experience
 
-**Software Development Intern, NST Pvt. Ltd.** · May – June 2026
+**Software Development Intern · NST Pvt. Ltd.** &nbsp;<sub>May – June 2026</sub>
 
-Built EaseExpense, a full-stack expense tracker with budget limits, automated email alerts, monthly statements and an AI assistant. Worked through debugging, testing and refinement in a product team, and learned networking fundamentals (DNS, routing, switching, network security).
+Built **EaseExpense**, a full-stack expense tracker: budget limits with automated email alerts, monthly statements, and an AI assistant that points out where money is going. Worked through debugging, testing and refinement in a product team, and learned networking fundamentals (DNS, routing, switching, network security).
 
-## Skills
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-- **AI and LLMs:** RAG, pgvector, guardrails, LLM evaluation, voice agents, prompt engineering, Groq, Gemini, Langfuse
-- **Machine learning:** Python, scikit-learn, PyTorch, TensorFlow, pandas, NumPy
-- **Full-stack:** TypeScript, React, Next.js, Node.js, FastAPI, Tailwind CSS
-- **Data and deployment:** PostgreSQL, Supabase, Neon, Drizzle, MongoDB, GitHub Actions, Vercel, Docker
+## Tech stack
 
-## Activity
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack: applied AI and LLMs, machine learning, full-stack, data and shipping." />
+</p>
 
-<img src="https://raw.githubusercontent.com/HariomAcharya17/HariomAcharya17/main/metrics.isocalendar.svg" width="100%" alt="Contribution calendar" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,nodejs,fastapi,postgres,supabase,mongodb,pytorch,tensorflow,sklearn,tailwind,docker,githubactions,vercel,git&perline=17&theme=dark" alt="Tech icons" />
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## GitHub activity
+
+<p align="center">
+  <img width="49%" src="https://streak-stats.demolab.com/?user=HariomAcharya17&hide_border=true&background=0B0D12&ring=7C9CFF&fire=7C9CFF&currStreakNum=E6E8EE&sideNums=E6E8EE&currStreakLabel=7C9CFF&sideLabels=9098AC&dates=5B6275&stroke=1F2430" alt="GitHub streak" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HariomAcharya17/HariomAcharya17/main/metrics.isocalendar.svg" width="100%" alt="Contribution calendar" />
+</p>
+
+<p align="center"><sub>Most of my work lives in private repositories. These public ones are a sample.</sub></p>
