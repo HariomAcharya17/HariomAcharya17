@@ -34,7 +34,7 @@ MAPLE = ("M0 -22 L5 -10 L14 -14 L11 -3 L22 -2 L12 6 L15 14 L4 10 L2 22 L-2 22 L-
          "L-15 14 L-12 6 L-22 -2 L-11 -3 L-14 -14 L-5 -10 Z")
 
 # One colour per season, used across every panel.
-S_SPRING, S_SUMMER, S_AUTUMN, S_WINTER = "#D9467A", "#2F8F46", "#C2410C", "#5B7590"
+S_SPRING, S_SUMMER, S_AUTUMN, S_WINTER = "#1F6FB2", "#C98A06", "#D9531E", "#B42318"
 
 
 def write(path, svg):
@@ -60,9 +60,18 @@ def paper(rid="paper", c1="#FFFBF5", c2="#FBF0E2"):
             f'<stop offset="1" stop-color="{c2}"/></linearGradient>')
 
 
-def blossom(color, r=1.0, center="#FDE68A"):
-    petals = "".join(f'<ellipse cx="0" cy="{-6 * r:.1f}" rx="{4.2 * r:.1f}" ry="{6.5 * r:.1f}" fill="{color}" transform="rotate({k * 72})"/>' for k in range(5))
-    return f'{petals}<circle r="{2.6 * r:.1f}" fill="{center}"/>'
+def blossom(color, r=1.0, center=None):
+    """A maple leaf with its stem (the name is kept from the earlier blossom version)."""
+    k = 0.4 * r
+    return (f'<path d="{MAPLE}" fill="{color}" transform="scale({k:.2f})"/>'
+            f'<path d="M0 {-12 * k:.1f} V{26 * k:.1f}" stroke="#00000033" stroke-width="{1.2 * r:.1f}"/>')
+
+
+def sprout(color="#5E9E3A", s=1.0):
+    """A seedling: a stem and two leaves."""
+    return (f'<g transform="scale({s})"><path d="M0 16 V-6" stroke="#3F6B22" stroke-width="2.6" stroke-linecap="round"/>'
+            f'<g transform="translate(-8 -6) rotate(-60)"><path d="{LEAF}" fill="{color}"/></g>'
+            f'<g transform="translate(8 -10) rotate(60)"><path d="{LEAF}" fill="{color}"/></g></g>')
 
 
 def rise(begin, dist=14, dur=0.9):
@@ -108,12 +117,12 @@ def falling(n, x0, x1, top, bottom, colors, shapes=("petal", "leaf"), scale=(0.7
 
 # Season cycle: spring, summer, autumn, winter (24 s loop, back to spring).
 SEASON = dict(
-    sky_top="#FBD5E5;#CFE6FA;#F9D9B0;#DDE5EF;#FBD5E5",
-    sky_mid="#FFF1F5;#EAF6FF;#FFEBD2;#F2F5F9;#FFF1F5",
+    sky_top="#D6E9F5;#CFE6FA;#F9D9B0;#DDE5EF;#D6E9F5",
+    sky_mid="#EEF6FB;#EAF6FF;#FFEBD2;#F2F5F9;#EEF6FB",
     sky_bot="#FFF8F0;#F3FBF1;#FFF5E8;#FAFBFD;#FFF8F0",
-    canopy_a="#F9A8C9;#5FB86A;#E8772E;#E3E9F1;#F9A8C9",
-    canopy_b="#FBC4DA;#7BC97F;#F2A33A;#F1F4F8;#FBC4DA",
-    canopy_c="#F48FB6;#4CA45A;#D9532B;#CFD8E3;#F48FB6",
+    canopy_a="#A3CF62;#4E9A45;#E8772E;#E3E9F1;#A3CF62",
+    canopy_b="#C2DE7E;#6DB25C;#F2B33A;#F1F4F8;#C2DE7E",
+    canopy_c="#86BC4A;#3D8A3A;#C8341E;#CFD8E3;#86BC4A",
     hill="#BFE3A5;#9ED48A;#E7C590;#EEF2F6;#BFE3A5",
     hill2="#A9D88F;#86C474;#D9AE72;#E2E8EF;#A9D88F",
     grass="#7FBF6A;#5FA34E;#B8935A;#C9D3DE;#7FBF6A",
@@ -199,8 +208,8 @@ hero = f"""
 <svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Hariom Acharya, Applied AI Engineer. I build LLM pipelines that grow, carefully, into products people can trust: RAG, guardrails, evaluations, voice agents and full-stack apps. 8.64 CPI at LDRP-ITR, 7 live projects, graduating 2027. A tree cycles through the four seasons as petals drift, clouds pass, birds cross and butterflies flutter.">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FBD5E5">{anim_stop(SEASON['sky_top'])}</stop>
-      <stop offset="0.55" stop-color="#FFF1F5">{anim_stop(SEASON['sky_mid'])}</stop>
+      <stop offset="0" stop-color="#D6E9F5">{anim_stop(SEASON['sky_top'])}</stop>
+      <stop offset="0.55" stop-color="#EEF6FB">{anim_stop(SEASON['sky_mid'])}</stop>
       <stop offset="1" stop-color="#FFF8F0">{anim_stop(SEASON['sky_bot'])}</stop>
     </linearGradient>
     <radialGradient id="sun" cx="50%" cy="50%" r="50%">
@@ -228,7 +237,7 @@ hero = f"""
       <path d="M{tx + 2} {cy0 + 40} C {tx + 6} {cy0 + 10}, {tx - 10} {cy0 - 15}, {tx - 20} {cy0 - 35}" stroke="#7A5235" stroke-width="7" fill="none" stroke-linecap="round"/>
       {''.join(canopy)}
     </g>
-    {butterfly("M780 330 C 830 280, 880 360, 840 300 S 760 260, 800 320 S 860 380, 780 330", 9, "#F59EC4")}
+    {butterfly("M780 330 C 830 280, 880 360, 840 300 S 760 260, 800 320 S 860 380, 780 330", 9, "#3B82C4")}
     {butterfly("M700 380 C 740 340, 640 320, 690 360 S 760 400, 720 350 S 660 330, 700 380", 11, "#FDBA74", -3)}
     {grass}
 
@@ -257,7 +266,7 @@ vine_leaves = []
 for i in range(22):
     x = 30 + i * 52
     y = 20 + (8 if i % 2 else -8)
-    col = ["#F48FB6", "#7BC97F", "#F2A33A", "#E8772E", "#9FC8E8"][i % 5]
+    col = ["#5B9BD5", "#86BC4A", "#E8B023", "#E8772E", "#C8341E"][i % 5]
     ang = -35 if i % 2 else 35
     vine_leaves.append(
         f'<g transform="translate({x} {y}) rotate({ang})"><path d="{LEAF}" fill="{col}">'
@@ -273,11 +282,11 @@ write("divider.svg", f"""
 
 # ── Seasons strip: what I focus on ───────────────────────────────────
 def icon_spring():
-    return f'<g>{blossom("#F48FB6", 2.2)}<animateTransform attributeName="transform" type="rotate" values="0;360" dur="30s" repeatCount="indefinite"/></g>'
+    return f'<g transform="translate(0 4)"><g>{sprout("#5E9E3A", 1.9)}<animateTransform attributeName="transform" type="rotate" values="-5;5;-5" dur="4s" repeatCount="indefinite"/></g></g>'
 
 
 def icon_summer():
-    rays = "".join(f'<path d="M0 -22 V-30" stroke="#F2A33A" stroke-width="3" stroke-linecap="round" transform="rotate({k * 30})"/>' for k in range(12))
+    rays = "".join(f'<path d="M0 -22 V-30" stroke="#E0A100" stroke-width="3" stroke-linecap="round" transform="rotate({k * 30})"/>' for k in range(12))
     return (f'<g>{rays}<animateTransform attributeName="transform" type="rotate" values="0;360" dur="40s" repeatCount="indefinite"/></g>'
             f'<circle r="16" fill="#FBBF24"><animate attributeName="r" values="15;17;15" dur="3s" repeatCount="indefinite"/></circle>')
 
@@ -293,10 +302,10 @@ def icon_winter():
 
 
 focus = [
-    ("SPRING", "Retrieval", "Answers that respect who is asking, from the documents a person may see.", S_SPRING, "#FFF1F6", "#FFE1EC", "#F7C6DA", icon_spring),
-    ("SUMMER", "Guardrails", "Checks before and after the model: injection guards, canaries, PII masking.", S_SUMMER, "#F2FBEF", "#DDF2D6", "#B6E0A8", icon_summer),
+    ("SPRING", "Retrieval", "Answers that respect who is asking, from the documents a person may see.", S_SPRING, "#EFF6FD", "#DCEAF8", "#B5D0EC", icon_spring),
+    ("SUMMER", "Guardrails", "Checks before and after the model: injection guards, canaries, PII masking.", S_SUMMER, "#FFFBEB", "#FDF0C2", "#F2D885", icon_summer),
     ("AUTUMN", "Evaluations", "Eval suites and red-team cases that run on every release.", S_AUTUMN, "#FFF6EA", "#FDE3C3", "#F9C98E", icon_autumn),
-    ("WINTER", "Products", "Quiet, reliable full-stack apps around the model, with fallbacks.", S_WINTER, "#F5F7FB", "#E3E9F3", "#C7D3E3", icon_winter),
+    ("WINTER", "Products", "Quiet, reliable full-stack apps around the model, with fallbacks.", S_WINTER, "#FEF4F2", "#F9DCD6", "#EDB8AE", icon_winter),
 ]
 PW_, GAP, FH = 285, 20, 236
 panels = []
@@ -374,13 +383,13 @@ def sprig(x, y, colors, kind):
 CW, CH = 600, 430
 projects = [
     dict(slug="aegis-rag", season="SPRING", title="Aegis RAG", tag="Applied AI · Security",
-         bg1="#FFF1F6", bg2="#FFE1EC", ink="#9D1F52", chip="#FCE7F0", chipb="#F7C6DA", kind="blossom", petals=["#F9A8C9", "#FBC4DA", "#F48FB6"],
+         bg1="#EFF6FD", bg2="#D9E8F7", ink="#1D4E89", chip="#E3EEF9", chipb="#B5CFEA", kind="leaf", petals=["#86BC4A", "#A3CF62", "#5E9E3A"],
          text="A company AI assistant where each person only gets answers from the documents their role allows. Postgres Row Level Security filters every row before the model reads anything.",
          flow=["User + role", "RLS filter", "pgvector", "LLM", "Eval gate"],
          stat="0 leaked secrets across every role in the CI eval gate",
          stack=["Next.js", "pgvector", "RLS", "Groq", "Gemini", "Langfuse"]),
-    dict(slug="research-desk", season="LATE SPRING", title="Research Desk", tag="Applied AI · Research",
-         bg1="#F7F2FF", bg2="#E7DDFB", ink="#5B3A9E", chip="#EFE8FC", chipb="#CDBDF2", kind="blossom", petals=["#B79CEB", "#CDB8F2", "#9F7FE0"],
+    dict(slug="research-desk", season="HIGH SUMMER", title="Research Desk", tag="Applied AI · Research",
+         bg1="#FFFAEB", bg2="#FCEBB8", ink="#7A4E00", chip="#FEF3D0", chipb="#F0CF75", kind="leaf", petals=["#E8B023", "#F2C94C", "#D4930D"],
          text="An AI research assistant. It searches 10+ scholarly databases, ranks and explains the closest papers, finds research gaps and builds verified references.",
          flow=["Idea", "10+ sources", "BM25 + AI", "Explain", "Cite"],
          stat="Every summary point links to the passage it came from",
@@ -410,7 +419,7 @@ projects = [
          stat="ESP32 prototype streaming live sensor readings",
          stack=["React", "FastAPI", "scikit-learn", "ESP32"]),
     dict(slug="easeexpense", season="LATE AUTUMN", title="EaseExpense", tag="Full-stack product",
-         bg1="#FFF3EE", bg2="#F9D9CC", ink="#8C2F1B", chip="#FCE4DA", chipb="#EFB7A2", kind="leaf", petals=["#C2410C", "#B45309", "#DC6B3A"],
+         bg1="#FEF2F0", bg2="#F8D3CC", ink="#8F1D14", chip="#FCE3DE", chipb="#EBAFA4", kind="leaf", petals=["#B91C1C", "#DC2626", "#E4572E"],
          text="A budgeting app built during my internship at NST: daily spending against category limits, email alerts before you overspend, and monthly PDF statements.",
          flow=["Expenses", "Limits", "Email alerts", "Statement", "AI tips"],
          stat="AI assistant that suggests where to save",
@@ -472,7 +481,7 @@ principles = [
      "In Aegis RAG, retrieval runs as the signed-in user, so Postgres Row Level Security removes restricted documents before the model sees them. A prompt can be talked around; a database policy cannot."),
     ("Measure every release", S_AUTUMN,
      "Aegis RAG replays its eval suite as every role after each deployment and fails the check if anything leaks or correctness drops. Successful red-team attacks become permanent tests."),
-    ("Ground every claim", "#5B3A9E",
+    ("Ground every claim", "#1D4E89",
      "Research Desk links each summary point to the passage it came from, and keeps a quoted limitation only when the server finds it word for word in the paper."),
     ("Stream for latency", "#9A3412",
      "In HireBench the model writes its decision first and then the words to speak, and the browser speaks each sentence as it arrives, so Ava answers after the first sentence."),
@@ -503,7 +512,7 @@ write("principles.svg", f"""
   <defs>{paper()}<clipPath id="c"><rect width="1200" height="{PRH}" rx="24"/></clipPath></defs>
   <g clip-path="url(#c)">
     <rect width="1200" height="{PRH}" fill="url(#paper)"/>
-    {falling(8, 1000, 1190, -20, PRH + 20, ["#F9A8C9", "#7BC97F", "#F2A33A", "#B79CEB"], shapes=("petal", "leaf"), scale=(0.6, 0.9), dur=(10, 15), opacity=0.5)}
+    {falling(8, 1000, 1190, -20, PRH + 20, ["#86BC4A", "#E8B023", "#E8772E", "#C8341E"], shapes=("petal", "leaf"), scale=(0.6, 0.9), dur=(10, 15), opacity=0.5)}
     {seps}
     {''.join(blocks)}
   </g>
@@ -513,7 +522,7 @@ write("principles.svg", f"""
 
 
 # ── Journey: a vine that grows and blooms at each milestone ─────────
-EDU, WORK, PROJ, CERT, VOL = "#5B7590", "#2F8F46", "#D9467A", "#C2410C", "#8A6A4F"
+EDU, WORK, PROJ, CERT, VOL = "#1F6FB2", "#3D8A3A", "#B42318", "#E08A00", "#8A6A4F"
 milestones = [
     ("2023", "Started B.Tech", "Computer Eng., LDRP-ITR", EDU),
     ("OCT 2024", "Event volunteer", "College event logistics", VOL),
@@ -604,19 +613,19 @@ write("certs.svg", f"""
 # ── Stack panel: one season per group ────────────────────────────────
 def season_icon(kind, ink):
     if kind == "spring":
-        return f'<g transform="scale(1.1)">{blossom("#F48FB6")}</g>'
+        return f'<g transform="translate(0 -2) scale(0.75)">{sprout("#5E9E3A")}</g>'
     if kind == "summer":
-        return f'<g transform="rotate(35)"><path d="{LEAF}" fill="#5FB86A"/><path d="M0 -8 L0 8" stroke="#00000022"/></g>'
+        return f'<g transform="rotate(35)"><path d="{LEAF}" fill="#E0A100"/><path d="M0 -8 L0 8" stroke="#00000022"/></g>'
     if kind == "autumn":
         return f'<g transform="scale(0.5)"><path d="{MAPLE}" fill="#E8772E"/></g>'
     return f'<g transform="scale(1.3)"><path d="{FLAKE}" stroke="{ink}" stroke-width="1.8" stroke-linecap="round"/></g>'
 
 
 groups = [
-    ("spring", "Applied AI & LLMs", "#9D1F52", "#FCE7F0", "#F7C6DA", ["RAG", "pgvector", "Guardrails", "LLM evals", "Voice agents", "Prompt engineering", "Groq", "Gemini", "Langfuse"]),
-    ("summer", "Machine learning", "#256D35", "#E5F6E0", "#B6E0A8", ["Python", "scikit-learn", "PyTorch", "TensorFlow", "Pandas", "NumPy", "Transformers.js"]),
+    ("spring", "Applied AI & LLMs", "#1D4E89", "#E3EEF9", "#B5CFEA", ["RAG", "pgvector", "Guardrails", "LLM evals", "Voice agents", "Prompt engineering", "Groq", "Gemini", "Langfuse"]),
+    ("summer", "Machine learning", "#7A4E00", "#FEF3D0", "#F0CF75", ["Python", "scikit-learn", "PyTorch", "TensorFlow", "Pandas", "NumPy", "Transformers.js"]),
     ("autumn", "Full-stack", "#9A3412", "#FFEDD5", "#F9C98E", ["TypeScript", "React", "Next.js", "Node.js", "FastAPI", "Tailwind CSS"]),
-    ("winter", "Data & shipping", "#3E5878", "#EAF0F7", "#C7D3E3", ["PostgreSQL", "Supabase", "Neon", "Drizzle", "MongoDB", "GitHub Actions", "Vercel", "Docker"]),
+    ("winter", "Data & shipping", "#8F1D14", "#FCE3DE", "#EBAFA4", ["PostgreSQL", "Supabase", "Neon", "Drizzle", "MongoDB", "GitHub Actions", "Vercel", "Docker"]),
 ]
 rows, y = [], 84
 for kind, label, ink, fill, stroke, items_ in groups:
@@ -630,7 +639,7 @@ write("stack.svg", f"""
   <defs>{paper()}<clipPath id="c"><rect width="1200" height="{SH}" rx="24"/></clipPath></defs>
   <g clip-path="url(#c)">
     <rect width="1200" height="{SH}" fill="url(#paper)"/>
-    {falling(10, 900, 1190, -20, SH + 20, ["#F9A8C9", "#7BC97F", "#F2A33A", "#E8772E"], shapes=("petal", "leaf"), scale=(0.6, 0.9), dur=(9, 14), opacity=0.6)}
+    {falling(10, 900, 1190, -20, SH + 20, ["#86BC4A", "#E8B023", "#E8772E", "#C8341E"], shapes=("petal", "leaf"), scale=(0.6, 0.9), dur=(9, 14), opacity=0.6)}
     <text x="44" y="52" font-family="{SERIF}" font-size="26" font-style="italic" font-weight="700" fill="{INK}">What I grow things with</text>
     {''.join(rows)}
   </g>
@@ -650,18 +659,18 @@ def branch(x, flip, flowers):
                       for j, (bx, by, f) in enumerate(flowers)) + "</g>")
 
 
-quote_l = branch(80, False, [(-22, 18, blossom("#F9A8C9", 1.3)), (6, -2, blossom("#F48FB6", 1.3)), (34, -22, blossom("#FBC4DA", 1.3))])
+quote_l = branch(80, False, [(-22, 18, blossom("#86BC4A", 1.3)), (6, -2, blossom("#E8B023", 1.3)), (34, -22, blossom("#5E9E3A", 1.3))])
 quote_r = branch(1120, True, [(-22, 18, f'<path d="{MAPLE}" fill="#E8772E" transform="scale(0.6)"/>'),
                               (6, -2, f'<path d="{MAPLE}" fill="#F2A33A" transform="scale(0.6)"/>'),
                               (34, -22, f'<path d="{MAPLE}" fill="#D9532B" transform="scale(0.6)"/>')])
 write("quote.svg", f"""
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{QH}" viewBox="0 0 1200 {QH}" role="img" aria-label="Push first. Ask forgiveness in the PR. Thanks for visiting.">
   <defs>{paper()}
-    <linearGradient id="qt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{S_SPRING}"/><stop offset="0.5" stop-color="#B4532A"/><stop offset="1" stop-color="{S_AUTUMN}"/></linearGradient>
+    <linearGradient id="qt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{S_SPRING}"/><stop offset="0.5" stop-color="#C98A06"/><stop offset="1" stop-color="{S_AUTUMN}"/></linearGradient>
     <clipPath id="c"><rect width="1200" height="{QH}" rx="24"/></clipPath></defs>
   <g clip-path="url(#c)">
     <rect width="1200" height="{QH}" fill="url(#paper)"/>
-    {falling(12, 40, 1160, -20, QH + 20, ["#F9A8C9", "#F2A33A", "#E8772E", "#FBC4DA"], shapes=("petal", "leaf"), scale=(0.6, 0.9), dur=(8, 13), opacity=0.5)}
+    {falling(12, 40, 1160, -20, QH + 20, ["#86BC4A", "#E8B023", "#E8772E", "#C8341E"], shapes=("petal", "leaf"), scale=(0.6, 0.9), dur=(8, 13), opacity=0.5)}
     {quote_l}{quote_r}
     <text x="600" y="104" text-anchor="middle" font-family="{SERIF}" font-size="48" font-style="italic" font-weight="700" fill="url(#qt)" textLength="820" lengthAdjust="spacingAndGlyphs">Push first. Ask forgiveness in the PR.</text>
     <text x="600" y="146" text-anchor="middle" font-family="{SANS}" font-size="13" letter-spacing="4" fill="{SOFT_INK}">THANKS FOR VISITING  ·  SEE YOU NEXT SEASON</text>

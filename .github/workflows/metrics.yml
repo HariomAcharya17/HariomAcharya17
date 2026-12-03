@@ -18,9 +18,9 @@ jobs:
           plugin_isocalendar_duration: full-year
           extras_css: |
             :root {
-              --color-calendar-graph-day-bg: #f3e8ff;
-              --color-calendar-graph-day-L1-bg: #d8b4fe;
-              --color-calendar-graph-day-L2-bg: #c084fc;
-              --color-calendar-graph-day-L3-bg: #a855f7;
-              --color-calendar-graph-day-L4-bg: #7e22ce;
+              --color-calendar-graph-day-bg: #fef3c7;
+              --color-calendar-graph-day-L1-bg: #fcd34d;
+              --color-calendar-graph-day-L2-bg: #f59e0b;
+              --color-calendar-graph-day-L3-bg: #ea580c;
+              --color-calendar-graph-day-L4-bg: #b91c1c;
             }

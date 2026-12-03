@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Lora&weight=500&size=22&pause=1300&color=B4532A&center=true&vCenter=true&width=760&lines=%F0%9F%8C%B8+Retrieval+that+respects+who+is+asking;%F0%9F%8C%BF+Guardrails+before+and+after+the+model;%F0%9F%8D%82+Evaluations+on+every+release;%F0%9F%93%9A+Research+tools+that+cite+their+sources;%E2%9D%84%EF%B8%8F+Voice+agents+that+talk+back+in+real+time" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Lora&weight=500&size=22&pause=1300&color=B4532A&center=true&vCenter=true&width=760&lines=%F0%9F%8C%B1+Retrieval+that+respects+who+is+asking;%F0%9F%8C%BF+Guardrails+before+and+after+the+model;%F0%9F%8D%82+Evaluations+on+every+release;%F0%9F%93%9A+Research+tools+that+cite+their+sources;%E2%9D%84%EF%B8%8F+Voice+agents+that+talk+back+in+real+time" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <a href="https://hariomacharya.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hariomacharya.vercel.app-D9467A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/hariom-a-218649318/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2F8F46?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:hariomacharya2@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-C2410C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://ai-research-assistant-snowy-two.vercel.app"><img src="https://img.shields.io/badge/New-Research%20Desk-5B3A9E?style=for-the-badge&logo=bookstack&logoColor=white" alt="New: Research Desk" /></a>
+  <a href="https://hariomacharya.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hariomacharya.vercel.app-1F6FB2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/hariom-a-218649318/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C98A06?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hariomacharya2@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D9531E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://ai-research-assistant-snowy-two.vercel.app"><img src="https://img.shields.io/badge/New-Research%20Desk-B42318?style=for-the-badge&logo=bookstack&logoColor=white" alt="New: Research Desk" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -78,7 +78,7 @@ I'm a final-year Computer Engineering student at LDRP-ITR, Gandhinagar, and I bu
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🌷 How I build
+## 🍁 How I build
 
 <p align="center">
   <img src="./assets/principles.svg" width="100%" alt="How I build: enforce access below the model, measure every release, ground every claim, stream for latency, design for failure, and pair models with classical methods." />
@@ -137,7 +137,7 @@ CPI 8.64 · latest SPI 9.29
 ## 🌾 GitHub activity
 
 <p align="center">
-  <img width="49%" src="https://streak-stats.demolab.com/?user=HariomAcharya17&hide_border=true&background=FFF8F0&ring=D9467A&fire=E8772E&currStreakNum=3B2A20&sideNums=3B2A20&currStreakLabel=C2410C&sideLabels=6B5646&dates=8A7565&stroke=E9DCCB" alt="HariomAcharya17's GitHub streak" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=HariomAcharya17&hide_border=true&background=FFF8F0&ring=1F6FB2&fire=E8772E&currStreakNum=3B2A20&sideNums=3B2A20&currStreakLabel=C2410C&sideLabels=6B5646&dates=8A7565&stroke=E9DCCB" alt="HariomAcharya17's GitHub streak" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/HariomAcharya17/HariomAcharya17/main/metrics.isocalendar.svg" width="100%" alt="Isometric contribution calendar" />
@@ -150,7 +150,7 @@ CPI 8.64 · latest SPI 9.29
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HariomAcharya17&label=Profile%20views&color=D9467A&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=HariomAcharya17&label=Profile%20views&color=1F6FB2&style=flat-square" alt="Profile views" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:F9A8C9,33:9ED48A,66:F2A33A,100:C9D7EA" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:5B9BD5,33:E8B023,66:E8772E,100:C8341E" width="100%" alt="" />
