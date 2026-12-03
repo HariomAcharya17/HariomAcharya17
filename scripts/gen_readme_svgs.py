@@ -8,7 +8,8 @@ billboard framed by chasing marquee bulbs, side screens that cycle through the
 projects, a stack "exchange" board, an LED news zipper, the red TKTS steps, a
 crowd and taxis. Project cards are Broadway show posters framed by marquee
 bulbs, each with a gold title, a tagline and an animated story scene: Aegis RAG
-a castle gate that admits one visitor and turns another away, HireBench Ava
+a castle gate that admits one visitor and turns another away, Research Desk
+the project's own poster art under a sweeping reading lamp, HireBench Ava
 interviewing on a stage, MIRA a lighthouse whose beam changes colour, PhishGuard
 a fish that refuses a baited email, TechnoExpand a watermill with a beating
 heart, EaseExpense a piggy bank catching coins;
@@ -97,6 +98,12 @@ projects = [
          stat="0 leaked secrets across every role in the CI eval gate",
          flow=["User + role", "RLS filter", "pgvector", "LLM answer", "CI eval gate"],
          stack=["Next.js", "pgvector", "RLS", "Groq", "Gemini", "Langfuse"]),
+    dict(slug="research-desk", title="Research Desk", tag="Applied AI · Research", accent=GRN, tl=466,
+         bill="Papers, gaps & citations",
+         text="An AI research assistant: describe an idea and it searches 10+ scholarly databases, ranks and explains the closest papers, finds research gaps and builds verified references.",
+         stat="Every summary point links to the passage it came from",
+         flow=["Idea", "10+ databases", "BM25 + AI rank", "Explain", "Cite"],
+         stack=["Next.js", "Groq", "OpenAlex", "arXiv", "Transformers.js"]),
     dict(slug="hirebench", title="HireBench", tag="Applied AI · Voice agent", accent=ORG,
          bill="Voice AI interviewer",
          text="A hiring platform with Ava, a live voice AI interviewer who has read your resume. She follows up, corrects and teaches, in English or Hindi, then a coding round runs real code.",
@@ -153,7 +160,7 @@ def screen_box(x, y, w, h, color, rid):
             f'<clipPath id="{rid}"><rect x="{x + 2}" y="{y + 2}" width="{w - 4}" height="{h - 4}" rx="3"/></clipPath>')
 
 
-# Left top: project billboard cycling through the six projects
+# Left top: project billboard cycling through the projects
 NP = len(projects)
 proj_slides = []
 for i, p in enumerate(projects):
@@ -246,7 +253,7 @@ ZIP = ("BREAKING ◆ FINAL-YEAR COMPUTER ENGINEERING STUDENT SHIPS LLM PIPELINES
        "NOW BREWING: AI AGENTS · LLM EVALUATION · RETRIEVAL QUALITY ◆ GANDHINAGAR, INDIA ◆ ")
 
 hero = f"""
-<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Hariom Acharya, Applied AI Engineer, on a giant Times Square billboard at night. Side screens cycle through his projects: Aegis RAG, HireBench, MIRA AI Studio, PhishGuard, TechnoExpand and EaseExpense. An LED news ticker scrolls his headlines while taxis drive past the red steps and the crowd.">
+<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Hariom Acharya, Applied AI Engineer, on a giant Times Square billboard at night. Side screens cycle through his projects: Aegis RAG, Research Desk, HireBench, MIRA AI Studio, PhishGuard, TechnoExpand and EaseExpense. An LED news ticker scrolls his headlines while taxis drive past the red steps and the crowd.">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04050F"/><stop offset="0.6" stop-color="#140F38"/><stop offset="1" stop-color="#2B1350"/></linearGradient>
     <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15162A"/><stop offset="1" stop-color="#08090F"/></linearGradient>
@@ -533,6 +540,19 @@ def scene_hirebench():
 """
 
 
+def scene_research():
+    """The project's own poster art, embedded so GitHub's <img> can show it, with a reading-lamp sweep."""
+    import base64
+    with open(f"{OUT}/assets/projects/research-desk-poster.jpg", "rb") as f:
+        data = base64.b64encode(f.read()).decode()
+    return f"""
+<rect width="520" height="270" fill="#22BB78"/>
+<image href="data:image/jpeg;base64,{data}" x="-10" y="0" width="540" height="270" preserveAspectRatio="xMidYMid slice"/>
+<path d="M-120 0 H-40 L-110 270 H-190 Z" fill="#FFFFFF" opacity="0.18">
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 0;760 0" keyTimes="0;0.55;1" dur="6s" repeatCount="indefinite"/></path>
+"""
+
+
 def scene_mira():
     waves = "".join(
         f'<g><path d="M-80 {y} {" ".join(f"q20 -7 40 0 t40 0" for _ in range(9))}" fill="none" stroke="{c}" stroke-width="2.4" opacity="0.7"/>'
@@ -679,6 +699,7 @@ def scene_easeexpense():
 
 SHOWS = {
     "aegis-rag": dict(scene=scene_aegis, bg=("#0E1A3A", "#24356F"), line="Every answer knows who is asking."),
+    "research-desk": dict(scene=scene_research, bg=("#0B3324", "#17654A"), line="Every source found. Every quote checked."),
     "hirebench": dict(scene=scene_hirebench, bg=("#3E0A18", "#7A1A2E"), line="The interviewer who read your resume."),
     "mira": dict(scene=scene_mira, bg=("#1A0F40", "#3D2280"), line="Change the model. Keep the conversation."),
     "phishguard": dict(scene=scene_phishguard, bg=("#06303A", "#0F5A66"), line="Four layers between you and the bait."),
@@ -706,7 +727,8 @@ for idx, p in enumerate(projects):
     syn = "".join(f'<text x="300" y="{486 + j * 21}" text-anchor="middle" font-family="{SERIF}" font-size="14.5" fill="{CREAM}" opacity="0.85">{escape(l)}</text>'
                   for j, l in enumerate(wrap(p["text"], 62)[:3]))
     title = p["title"].upper()
-    tl = min(len(title) * 33, 470)
+    # Wide letters (W, M, D) need more room than the per-letter estimate: a card can set "tl".
+    tl = p.get("tl", min(len(title) * 33, 470))
     starring = "  ·  ".join(s.upper() for s in p["stack"])
     st_len = len(starring) * 9.6
     st_attr = f' textLength="440" lengthAdjust="spacingAndGlyphs"' if st_len > 440 else ""

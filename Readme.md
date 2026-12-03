@@ -42,27 +42,33 @@ I'm a final-year Computer Engineering student at LDRP-ITR who builds **applied A
 <p align="center"><a href="https://aegis-rag-eight.vercel.app"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/HariomAcharya17/Aegis-RAG"><b>💻 Code</b></a> &nbsp;·&nbsp; <a href="https://hariomacharya.vercel.app/projects/aegis-rag"><b>📖 Case study</b></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://hire-bench.vercel.app"><img src="./assets/projects/hirebench.svg" width="100%" alt="HireBench" /></a>
-<p align="center"><a href="https://hire-bench.vercel.app"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/HariomAcharya17/Hirebench"><b>💻 Code</b></a> &nbsp;·&nbsp; <a href="https://hariomacharya.vercel.app/projects/hirebench"><b>📖 Case study</b></a></p>
+<a href="https://ai-research-assistant-snowy-two.vercel.app"><img src="./assets/projects/research-desk.svg" width="100%" alt="Research Desk" /></a>
+<p align="center"><a href="https://ai-research-assistant-snowy-two.vercel.app"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/HariomAcharya17/ai-research-assistant"><b>💻 Code</b></a> &nbsp;·&nbsp; <a href="https://hariomacharya.vercel.app/projects/ai-research-assistant"><b>📖 Case study</b></a></p>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://hire-bench.vercel.app"><img src="./assets/projects/hirebench.svg" width="100%" alt="HireBench" /></a>
+<p align="center"><a href="https://hire-bench.vercel.app"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/HariomAcharya17/Hirebench"><b>💻 Code</b></a> &nbsp;·&nbsp; <a href="https://hariomacharya.vercel.app/projects/hirebench"><b>📖 Case study</b></a></p>
+</td>
 <td width="50%" valign="top">
 <a href="https://mira-aichatbot.vercel.app/"><img src="./assets/projects/mira.svg" width="100%" alt="MIRA AI Studio" /></a>
 <p align="center"><a href="https://mira-aichatbot.vercel.app/"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/HariomAcharya17/MIRA"><b>💻 Code</b></a> &nbsp;·&nbsp; <a href="https://hariomacharya.vercel.app/projects/mira-ai-studio"><b>📖 Case study</b></a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://your-phish-guard.vercel.app/"><img src="./assets/projects/phishguard.svg" width="100%" alt="PhishGuard" /></a>
 <p align="center"><a href="https://your-phish-guard.vercel.app/"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/HariomAcharya17/phishguard-api"><b>💻 Code</b></a> &nbsp;·&nbsp; <a href="https://hariomacharya.vercel.app/projects/phish-guard"><b>📖 Case study</b></a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://machine-prediction-live.vercel.app/"><img src="./assets/projects/technoexpand.svg" width="100%" alt="TechnoExpand" /></a>
 <p align="center"><a href="https://machine-prediction-live.vercel.app/"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/HariomAcharya17/Techno-Expand"><b>💻 Code</b></a> &nbsp;·&nbsp; <a href="https://hariomacharya.vercel.app/projects/iot-based-machine-failure-prediction"><b>📖 Case study</b></a></p>
 </td>
-<td width="50%" valign="top">
-<a href="https://ease-expense-ashen.vercel.app/"><img src="./assets/projects/easeexpense.svg" width="100%" alt="EaseExpense" /></a>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<a href="https://ease-expense-ashen.vercel.app/"><img src="./assets/projects/easeexpense.svg" width="50%" alt="EaseExpense" /></a>
 <p align="center"><a href="https://ease-expense-ashen.vercel.app/"><b>🌐 Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/HariomAcharya17/EaseExpense"><b>💻 Code</b></a> &nbsp;·&nbsp; <a href="https://hariomacharya.vercel.app/projects/ease-expense"><b>📖 Case study</b></a></p>
 </td>
 </tr>
