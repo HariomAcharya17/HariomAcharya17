@@ -6,7 +6,12 @@ Writes assets/{hero,stack,divider,quote}.svg and assets/projects/*.svg.
 Theme: Times Square at night. The hero is the square itself: a giant name
 billboard framed by chasing marquee bulbs, side screens that cycle through the
 projects, a stack "exchange" board, an LED news zipper, the red TKTS steps, a
-crowd and taxis. Project cards are neon billboards with an animated pipeline;
+crowd and taxis. Project cards are Broadway show posters framed by marquee
+bulbs, each with a gold title, a tagline and an animated story scene: Aegis RAG
+a castle gate that admits one visitor and turns another away, HireBench Ava
+interviewing on a stage, MIRA a lighthouse whose beam changes colour, PhishGuard
+a fish that refuses a baited email, TechnoExpand a watermill with a beating
+heart, EaseExpense a piggy bank catching coins;
 the stack panel is an LED board where a lit dot means "used in a featured
 project".
 SVGs use SMIL animation only: GitHub renders it inside <img>; no JS, no web fonts.
@@ -417,70 +422,331 @@ def chips(items, x, y, accent, maxw, lit=None, size=12.5):
     return "".join(out), cy + 26
 
 
-def pulse(i, n, peak):
-    """Opacity keyframes that light node i of n when the travelling dot reaches it."""
-    t = i / (n - 1)
-    if i == 0:
-        return f'values="{peak};0;0" keyTimes="0;0.12;1"'
-    if i == n - 1:
-        return f'values="0;0;{peak}" keyTimes="0;0.88;1"'
-    return f'values="0;0;{peak};0;0" keyTimes="0;{t - 0.1:.3f};{t:.3f};{t + 0.1:.3f};1"'
+# ── Project cards: Broadway show posters with an animated story scene ─
+# Each scene is drawn in a 520 x 270 box (clipped to an arch) and placed on the poster.
+import math
+
+GOLD, GOLD_L, CREAM = "#E9B949", "#FFE7A3", "#FFF1D6"
+ARCH = "M0 270 V100 Q0 0 100 0 H420 Q520 0 520 100 V270 Z"
 
 
-CW, CH = 600, 420
+def figure(color, skin="#F1C7A0", hair="#3B2416"):
+    """A little person standing on (0, 0), facing the viewer."""
+    return (f'<rect x="-8" y="-30" width="16" height="22" rx="7" fill="{color}"/>'
+            f'<rect x="-7" y="-10" width="5" height="10" rx="2" fill="#2B2340"/><rect x="2" y="-10" width="5" height="10" rx="2" fill="#2B2340"/>'
+            f'<circle cy="-38" r="8" fill="{skin}"/><path d="M-8 -40 Q0 -50 8 -40 Q4 -45 0 -44 Q-4 -45 -8 -40 Z" fill="{hair}"/>'
+            f'<circle cx="0" cy="-22" r="2.6" fill="#FFFFFF" opacity="0.9"/>')
+
+
+def twinkle_stars(n, w, h, seed):
+    r = random.Random(seed)
+    return "".join(f'<circle cx="{r.uniform(0, w):.0f}" cy="{r.uniform(0, h):.0f}" r="{r.uniform(0.7, 1.7):.1f}" fill="#FFFFFF">{blink(r.uniform(2, 5), 0.15, r.uniform(0, 4))}</circle>' for _ in range(n))
+
+
+def scene_aegis():
+    crenels = "".join(f'<rect x="{x}" y="108" width="12" height="14" fill="#5B6A9A"/>' for x in range(172, 350, 20))
+    portc = "".join(f'<path d="M{x} 140 V252" stroke="#AEB6D8" stroke-width="2.6"/>' for x in range(232, 290, 9)) + \
+            "".join(f'<path d="M226 {y} H294" stroke="#AEB6D8" stroke-width="2.6"/>' for y in range(150, 252, 13))
+    torch = lambda x: (f'<rect x="{x - 2}" y="196" width="4" height="18" fill="#6B4A2A"/>'
+                       f'<path d="M{x} 182 Q{x + 7} 192 {x} 198 Q{x - 7} 192 {x} 182 Z" fill="#FFB347" filter="url(#glow)">'
+                                              f'<animate attributeName="opacity" values="1;0.7;1;0.85;1" dur="0.9s" repeatCount="indefinite"/></path>')
+    flag = lambda x, d: (f'<path d="M{x} 30 V6" stroke="#D9D3C0" stroke-width="2"/>'
+                         f'<path fill="#E9B949"><animate attributeName="d" values="M{x} 7 Q{x + 12} 2 {x + 24} 9 Q{x + 12} 14 {x} 18 Z;M{x} 7 Q{x + 12} 12 {x + 24} 7 Q{x + 12} 20 {x} 18 Z;M{x} 7 Q{x + 12} 2 {x + 24} 9 Q{x + 12} 14 {x} 18 Z" dur="{d}s" repeatCount="indefinite"/></path>')
+    return f"""
+<defs><linearGradient id="skyA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1433"/><stop offset="1" stop-color="#4A2F6E"/></linearGradient>
+<clipPath id="gateA"><path d="M226 252 V186 Q260 146 294 186 V252 Z"/></clipPath></defs>
+<rect width="520" height="270" fill="url(#skyA)"/>{twinkle_stars(30, 520, 120, 5)}
+<circle cx="440" cy="52" r="34" fill="#FFF1C9" opacity="0.25" filter="url(#haze)"/><circle cx="440" cy="52" r="20" fill="#FFF1C9"/>
+<path d="M0 232 Q130 205 260 226 T520 214 V270 H0 Z" fill="#141C44"/>
+<rect x="160" y="120" width="200" height="132" fill="#5B6A9A"/>{crenels}
+<path d="M160 150 H360 M160 185 H360 M160 220 H360" stroke="#4C5A88" stroke-width="1.5"/>
+<rect x="112" y="78" width="58" height="174" fill="#4C5A88"/><rect x="350" y="78" width="58" height="174" fill="#4C5A88"/>
+<path d="M104 80 L141 30 L178 80 Z" fill="#9B2C3E"/><path d="M342 80 L379 30 L416 80 Z" fill="#9B2C3E"/>
+{flag(141, 2.2)}{flag(379, 2.6)}
+<path d="M134 120 V108 Q141 100 148 108 V120 Z M372 120 V108 Q379 100 386 108 V120 Z" fill="#FFD27A">{blink(3, 0.5)}</path>
+<path d="M134 170 V158 Q141 150 148 158 V170 Z M372 170 V158 Q379 150 386 158 V170 Z" fill="#FFD27A">{blink(4, 0.5, 1)}</path>
+<path d="M226 252 V186 Q260 146 294 186 V252 Z" fill="#170C24"/>
+<g clip-path="url(#gateA)"><g>{portc}<animateTransform attributeName="transform" type="translate" values="0 0;0 -78;0 -78;0 0;0 0" keyTimes="0;0.22;0.55;0.75;1" dur="9s" repeatCount="indefinite"/></g></g>
+<path d="M226 252 V186 Q260 146 294 186 V252" fill="none" stroke="#3B466E" stroke-width="5"/>
+<path d="M248 122 H272 V136 Q272 148 260 152 Q248 148 248 136 Z" fill="#E9B949"/><circle cx="260" cy="134" r="3.4" fill="#5B3A0A"/><path d="M258.5 136 H261.5 L262.5 144 H257.5 Z" fill="#5B3A0A"/>
+{torch(214)}{torch(306)}
+<path d="M226 252 H294 L340 270 H180 Z" fill="#2A2440"/>
+<g transform="translate(30 262)"><g transform="scale(1.25)">{figure("#3FAE6A")}</g>
+  <animateTransform attributeName="transform" type="translate" values="30 262;30 262;255 262;255 262;30 262" keyTimes="0;0.05;0.42;0.95;1" dur="9s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.52;0.96;1" dur="9s" repeatCount="indefinite"/></g>
+<g transform="translate(540 262)"><g transform="scale(1.25)">{figure("#C8455A", "#C68A5E", "#1A1A1A")}</g>
+  <g opacity="0"><circle cy="-74" r="11" fill="#C8455A"/><rect x="-6" y="-76" width="12" height="4" fill="#FFFFFF"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.76;0.79;0.9;0.93;1" dur="9s" repeatCount="indefinite"/></g>
+  <animateTransform attributeName="transform" type="translate" values="540 262;540 262;318 262;318 262;540 262" keyTimes="0;0.55;0.76;0.92;1" dur="9s" repeatCount="indefinite"/></g>
+"""
+
+
+def scene_hirebench():
+    scallops = "".join(f'<circle cx="{x}" cy="24" r="10" fill="#8E0E24"/>' for x in range(10, 521, 20))
+    planks = "".join(f'<path d="M0 {y} H520" stroke="#3E1F0C" stroke-width="1.2"/>' for y in (232, 246, 260))
+    phase = lambda i: cycle(3, i, 9)
+    def bubble(x, y, w, text, tail_x, i):
+        return (f'<g opacity="{1 if i == 0 else 0}">{phase(i)}<rect x="{x}" y="{y}" width="{w}" height="34" rx="17" fill="#FFF8EC"/>'
+                f'<path d="M{tail_x - 8} {y + 32} L{tail_x} {y + 46} L{tail_x + 8} {y + 32} Z" fill="#FFF8EC"/>'
+                f'<text x="{x + w / 2}" y="{y + 22}" text-anchor="middle" font-family="{SANS}" font-size="14" font-weight="700" fill="#5A1020">{text}</text></g>')
+    cone = lambda x, i_on: (f'<path d="M{x - 18} 30 L{x - 80} 230 H{x + 80} L{x + 18} 30 Z" fill="#FFF3C4" opacity="0.08">'
+                            f'<animate attributeName="opacity" values="{";".join("0.22" if k in i_on else "0.06" for k in range(3))};{"0.22" if 0 in i_on else "0.06"}" keyTimes="0;0.3333;0.6667;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/></path>')
+    return f"""
+<defs><linearGradient id="wallH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A0812"/><stop offset="1" stop-color="#4E1424"/></linearGradient></defs>
+<rect width="520" height="270" fill="url(#wallH)"/>
+{cone(170, (0, 2))}{cone(350, (1,))}
+<rect y="222" width="520" height="48" fill="#6B3A18"/>{planks}
+<ellipse cx="170" cy="230" rx="60" ry="8" fill="#FFF3C4" opacity="0.12"/><ellipse cx="350" cy="230" rx="60" ry="8" fill="#FFF3C4" opacity="0.12"/>
+<!-- table with laptop: the coding round -->
+<rect x="238" y="196" width="46" height="5" fill="#8A5530"/><rect x="258" y="201" width="6" height="26" fill="#8A5530"/>
+<rect x="246" y="178" width="30" height="18" rx="2" fill="#2B2B3A"/><text x="261" y="191" text-anchor="middle" font-family="{SANS}" font-size="10" font-weight="700" fill="#7CE3A1">{{ }}</text>
+<!-- Ava, the interviewer -->
+<g transform="translate(170 226)">
+  <path d="M-22 0 Q-24 -46 0 -50 Q24 -46 22 0 Z" fill="#E9B949"/>
+  <circle cy="-66" r="18" fill="#C68A5E"/>
+  <path d="M-19 -66 Q-20 -90 0 -88 Q20 -90 19 -66 Q14 -80 0 -80 Q-14 -80 -19 -66 Z" fill="#2A1408"/><circle cx="0" cy="-90" r="8" fill="#2A1408"/>
+  <path d="M-20 -66 Q-20 -92 0 -92 Q20 -92 20 -66" fill="none" stroke="#3A3A4A" stroke-width="3"/>
+  <rect x="-24" y="-72" width="7" height="12" rx="3" fill="#3A3A4A"/><path d="M-20 -60 Q-16 -52 -6 -54" stroke="#3A3A4A" stroke-width="2" fill="none"/>
+  <ellipse cx="-6" cy="-67" rx="2.2" ry="2.4" fill="#2A1408"><animate attributeName="ry" values="2.4;2.4;0.3;2.4" keyTimes="0;0.9;0.95;1" dur="4s" repeatCount="indefinite"/></ellipse>
+  <ellipse cx="7" cy="-67" rx="2.2" ry="2.4" fill="#2A1408"><animate attributeName="ry" values="2.4;2.4;0.3;2.4" keyTimes="0;0.9;0.95;1" dur="4s" repeatCount="indefinite"/></ellipse>
+  <path d="M-6 -58 Q0 -53 6 -58" stroke="#5A2A10" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M18 -40 L34 -58" stroke="#C68A5E" stroke-width="6" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="0 18 -40;-20 18 -40;0 18 -40" dur="1.6s" repeatCount="indefinite"/></path>
+</g>
+<!-- the candidate, sitting with a resume -->
+<g transform="translate(350 226)">
+  <path d="M-24 0 V-22 H20 V0 M-24 -22 V-52" stroke="#8A5530" stroke-width="5" fill="none"/>
+  <path d="M-16 -22 Q-18 -56 0 -58 Q18 -56 16 -22 Z" fill="#3E6FB8"/>
+  <rect x="-12" y="-22" width="9" height="22" rx="3" fill="#2B2340"/><rect x="3" y="-22" width="9" height="22" rx="3" fill="#2B2340"/>
+  <circle cy="-72" r="16" fill="#E8B88E"/><path d="M-16 -74 Q-14 -92 0 -90 Q16 -92 16 -74 Q10 -84 0 -84 Q-10 -84 -16 -74 Z" fill="#4A2A14"/>
+  <circle cx="-5" cy="-72" r="2" fill="#2A1408"/><circle cx="6" cy="-72" r="2" fill="#2A1408"/><path d="M-5 -64 Q0 -60 5 -64" stroke="#5A2A10" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <g transform="rotate(-8)"><rect x="-30" y="-46" width="22" height="28" rx="2" fill="#FFFFFF"/><path d="M-26 -40 H-12 M-26 -34 H-12 M-26 -28 H-16" stroke="#9AA" stroke-width="1.5"/></g>
+</g>
+{bubble(96, 86, 188, "Hi! I read your resume.", 170, 0)}
+{bubble(270, 92, 160, "Great, let's begin!", 350, 1)}
+{bubble(96, 86, 188, "Namaste! Hindi mein?", 170, 2)}
+<!-- curtains -->
+<g><path d="M0 0 H86 Q60 110 92 270 H0 Z" fill="#B3122E"/><path d="M24 0 Q14 130 30 270 M52 0 Q38 120 60 270" stroke="#7E0A20" stroke-width="3" fill="none"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0" dur="5s" repeatCount="indefinite"/></g>
+<g><path d="M520 0 H434 Q460 110 428 270 H520 Z" fill="#B3122E"/><path d="M496 0 Q506 130 490 270 M468 0 Q482 120 460 270" stroke="#7E0A20" stroke-width="3" fill="none"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;-3 0;0 0" dur="5s" repeatCount="indefinite"/></g>
+<rect width="520" height="24" fill="#8E0E24"/>{scallops}<rect y="2" width="520" height="3" fill="#E9B949"/>
+"""
+
+
+def scene_mira():
+    waves = "".join(
+        f'<g><path d="M-80 {y} {" ".join(f"q20 -7 40 0 t40 0" for _ in range(9))}" fill="none" stroke="{c}" stroke-width="2.4" opacity="0.7"/>'
+        f'<animateTransform attributeName="transform" type="translate" values="0 0;-80 0" dur="{d}s" repeatCount="indefinite"/></g>'
+        for y, c, d in ((206, "#3E7BC8", 4), (228, "#2C5FA8", 5.5), (250, "#1E4A8A", 7)))
+    return f"""
+<defs><linearGradient id="skyM" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B0B2E"/><stop offset="1" stop-color="#3A2270"/></linearGradient>
+<linearGradient id="seaM" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#123A78"/><stop offset="1" stop-color="#061A3A"/></linearGradient>
+<linearGradient id="beam" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-opacity="0.85"><animate attributeName="stop-color" values="#FFC56B;#FFC56B;#9CF0C5;#9CF0C5;#C4B5FD;#C4B5FD;#FFC56B" keyTimes="0;0.3;0.34;0.63;0.67;0.96;1" dur="9s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs>
+<rect width="520" height="270" fill="url(#skyM)"/>{twinkle_stars(40, 520, 170, 9)}
+<circle cx="86" cy="54" r="20" fill="#FFF1C9"/><circle cx="96" cy="48" r="18" fill="#191340"/>
+<path d="M395 70 L-60 20 L-60 130 Z" fill="url(#beam)">
+  <animateTransform attributeName="transform" type="rotate" values="-14 395 70;16 395 70;-14 395 70" dur="9s" repeatCount="indefinite"/></path>
+<rect y="192" width="520" height="78" fill="url(#seaM)"/>{waves}
+<path d="M330 236 L352 204 L380 198 L420 196 L452 206 L476 238 Z" fill="#241A3A"/><path d="M352 204 L380 198 L392 214 Z" fill="#33284F"/>
+<path d="M378 92 H412 L422 202 H368 Z" fill="#F4EEE4"/>
+<path d="M375 122 H415 L418 144 H372 Z M371 160 H419 L421 182 H369 Z" fill="#C8314A"/>
+<rect x="372" y="84" width="46" height="8" fill="#2B2340"/>
+<rect x="381" y="60" width="28" height="24" fill="#FFE08A" filter="url(#glow)"><animate attributeName="opacity" values="1;0.8;1" dur="2s" repeatCount="indefinite"/></rect>
+<path d="M376 60 L395 42 L414 60 Z" fill="#C8314A"/>
+<rect x="388" y="186" width="14" height="16" rx="2" fill="#2B2340"/>
+<path d="M395 205 V262" stroke="#FFE08A" stroke-width="10" opacity="0.18" filter="url(#haze)"/>
+<g transform="translate(150 206)"><g>
+  <path d="M-34 0 H34 L24 14 H-24 Z" fill="#8A5530"/><path d="M0 0 V-58" stroke="#E9E1D2" stroke-width="2.5"/>
+  <path d="M2 -56 Q30 -30 26 -4 H2 Z" fill="#FFF8EC"/><path d="M-2 -46 Q-22 -26 -20 -6 H-2 Z" fill="#E9B949"/>
+  <animateTransform attributeName="transform" type="rotate" values="-4;4;-4" dur="3.2s" repeatCount="indefinite"/></g>
+  <animateTransform attributeName="transform" type="translate" values="130 206;190 204;130 206" dur="16s" repeatCount="indefinite"/></g>
+"""
+
+
+def scene_phishguard():
+    weeds = "".join(f'<path d="M{x} 270 Q{x - 10} 245 {x} 222 Q{x + 10} 200 {x} 180" fill="none" stroke="#2E8B57" stroke-width="5" stroke-linecap="round">'
+                    f'<animateTransform attributeName="transform" type="rotate" values="-6 {x} 270;6 {x} 270;-6 {x} 270" dur="{3 + k * 0.6:.1f}s" repeatCount="indefinite"/></path>'
+                    for k, x in enumerate((40, 62, 470, 492)))
+    bubbles = "".join(f'<circle cx="{x}" cy="260" r="{r}" fill="none" stroke="#BFF3FF" stroke-width="1.4" opacity="0.7">'
+                      f'<animate attributeName="cy" values="262;100" dur="{d}s" begin="-{b}s" repeatCount="indefinite"/>'
+                      f'<animate attributeName="opacity" values="0.8;0" dur="{d}s" begin="-{b}s" repeatCount="indefinite"/></circle>'
+                      for x, r, d, b in ((120, 3, 5, 0), (132, 2, 6, 2), (420, 3.5, 5.5, 1), (440, 2, 7, 3), (300, 2.5, 6.5, 4)))
+    fish_r = ('<g><ellipse rx="20" ry="12" fill="#FF8A3D"/><path d="M-18 0 L-32 -11 L-32 11 Z" fill="#FF8A3D"/>'
+              '<path d="M-4 -11 Q0 0 -4 11 M6 -10 Q10 0 6 10" stroke="#FFFFFF" stroke-width="3" fill="none"/>'
+              '<circle cx="12" cy="-3" r="3" fill="#FFFFFF"/><circle cx="13" cy="-3" r="1.6" fill="#1A1A1A"/></g>')
+    school = "".join(f'<g opacity="0.55"><path d="M0 0 q8 -5 14 0 q-6 5 -14 0 Z M0 0 l-5 -4 v8 Z" fill="#9FE0F0"/>'
+                     f'<animateTransform attributeName="transform" type="translate" values="560 {y};-40 {y}" dur="{d}s" begin="-{b}s" repeatCount="indefinite"/></g>'
+                     for y, d, b in ((140, 14, 0), (150, 14, 1), (146, 14, 2.2), (230, 18, 6), (238, 18, 7)))
+    return f"""
+<defs><linearGradient id="skyP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9E7A"/><stop offset="1" stop-color="#FFD9A8"/></linearGradient>
+<linearGradient id="seaP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C8A9C"/><stop offset="1" stop-color="#0A3A4F"/></linearGradient></defs>
+<rect width="520" height="86" fill="url(#skyP)"/><circle cx="430" cy="84" r="30" fill="#FFE8A8"/>
+<rect y="84" width="520" height="186" fill="url(#seaP)"/>
+<path d="M0 86 {" ".join("q13 -5 26 0 t26 0" for _ in range(11))}" fill="none" stroke="#BFF3FF" stroke-width="2"><animateTransform attributeName="transform" type="translate" values="0 0;-52 0" dur="3s" repeatCount="indefinite"/></path>
+{school}{weeds}{bubbles}
+<g><path d="M110 80 H232 L218 98 H124 Z" fill="#8A5530"/><rect x="118" y="76" width="118" height="5" fill="#A8703F"/>
+  <g transform="translate(176 76)"><rect x="-8" y="-24" width="16" height="22" rx="6" fill="#E9B949"/><circle cy="-31" r="8" fill="#E8B88E"/>
+    <path d="M-12 -34 H12 L8 -40 H-8 Z" fill="#3B2416"/></g>
+  <path d="M184 62 L300 22" stroke="#6B4A2A" stroke-width="3" stroke-linecap="round"/>
+  <animateTransform attributeName="transform" type="rotate" values="-2 170 90;2 170 90;-2 170 90" dur="3s" repeatCount="indefinite"/></g>
+<g><path d="M300 22 V168" stroke="#E9E1D2" stroke-width="1.2"/>
+  <path d="M300 168 V178 Q300 188 292 188 Q286 188 286 182" stroke="#D0D4DC" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <g transform="translate(300 196)"><rect x="-17" y="-2" width="34" height="23" rx="3" fill="#FFF8EC"/><path d="M-17 0 L0 12 L17 0" stroke="#C8455A" stroke-width="2" fill="none"/>
+    <text y="33" text-anchor="middle" font-family="{SANS}" font-size="9" font-weight="800" fill="#FFE8A8">"verify now!"</text></g>
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 6;0 0" dur="2.8s" repeatCount="indefinite"/></g>
+<g opacity="1"><g transform="translate(40 206)">{fish_r}<animateTransform attributeName="transform" type="translate" values="-40 206;240 206;240 206" keyTimes="0;0.4;1" dur="9s" repeatCount="indefinite"/></g>
+  <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="9s" repeatCount="indefinite"/></g>
+<g opacity="0"><g transform="translate(240 206)"><g transform="scale(-1 1)">{fish_r}</g><animateTransform attributeName="transform" type="translate" values="240 206;240 206;-60 206" keyTimes="0;0.55;1" dur="9s" repeatCount="indefinite"/></g>
+  <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5;0.51;1" dur="9s" repeatCount="indefinite"/></g>
+<g opacity="0"><circle cx="262" cy="172" r="11" fill="#FFFFFF"/><text x="262" y="177.5" text-anchor="middle" font-family="{SANS}" font-size="15" font-weight="900" fill="#C8455A">!</text>
+  <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4;0.42;0.6;0.62;1" dur="9s" repeatCount="indefinite"/></g>
+"""
+
+
+def scene_technoexpand():
+    spokes = "".join(f'<path d="M0 0 L{46 * math.cos(k * math.pi / 4):.1f} {46 * math.sin(k * math.pi / 4):.1f}" stroke="#7A4A2A" stroke-width="4"/>'
+                     f'<rect x="{46 * math.cos(k * math.pi / 4) - 7:.1f}" y="{46 * math.sin(k * math.pi / 4) - 7:.1f}" width="14" height="14" fill="#A8703F" transform="rotate({k * 45} {46 * math.cos(k * math.pi / 4):.1f} {46 * math.sin(k * math.pi / 4):.1f})"/>'
+                     for k in range(8))
+    smoke = "".join(f'<circle cx="358" cy="86" r="7" fill="#E4E0DA" opacity="0"><animate attributeName="cy" values="86;20" dur="4s" begin="-{k * 1.33:.2f}s" repeatCount="indefinite"/>'
+                    f'<animate attributeName="r" values="6;16" dur="4s" begin="-{k * 1.33:.2f}s" repeatCount="indefinite"/>'
+                    f'<animate attributeName="opacity" values="0.9;0" dur="4s" begin="-{k * 1.33:.2f}s" repeatCount="indefinite"/>'
+                    f'<animate attributeName="cx" values="358;372" dur="4s" begin="-{k * 1.33:.2f}s" repeatCount="indefinite"/></circle>' for k in range(3))
+    clouds = "".join(f'<g opacity="0.9"><path d="M0 0 a12 12 0 0 1 20 -8 a16 16 0 0 1 30 4 a10 10 0 0 1 4 18 H0 a8 8 0 0 1 0 -14 Z" fill="#FFFFFF"/>'
+                     f'<animateTransform attributeName="transform" type="translate" values="{x0} {y};{x0 + 600} {y}" dur="{d}s" begin="-{b}s" repeatCount="indefinite"/></g>'
+                     for x0, y, d, b in ((-80, 40, 40, 0), (-80, 70, 55, 25), (-80, 28, 48, 12)))
+    rays = "".join(f'<path d="M0 -30 V-40" stroke="#FFC94A" stroke-width="3" stroke-linecap="round" transform="rotate({k * 30})"/>' for k in range(12))
+    return f"""
+<defs><linearGradient id="skyT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE3F5"/><stop offset="1" stop-color="#FDF1D6"/></linearGradient></defs>
+<rect width="520" height="270" fill="url(#skyT)"/>
+<g transform="translate(70 52)"><circle r="22" fill="#FFC94A"/><g>{rays}<animateTransform attributeName="transform" type="rotate" values="0;360" dur="30s" repeatCount="indefinite"/></g></g>
+{clouds}
+<path d="M0 190 Q120 140 260 176 T520 160 V270 H0 Z" fill="#8BC07A"/>
+<path d="M0 230 Q160 200 300 222 T520 212 V270 H0 Z" fill="#5E9A4A"/>
+<path d="M520 200 Q470 220 452 250 L446 270 H520 Z" fill="#5DADE2"/>
+<path d="M512 206 Q468 226 456 262" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="8 10" fill="none" opacity="0.8"><animate attributeName="stroke-dashoffset" values="0;-36" dur="1.2s" repeatCount="indefinite"/></path>
+<rect x="250" y="128" width="130" height="102" fill="#E9D6B4"/><path d="M240 130 L315 76 L390 130 Z" fill="#A0442C"/>
+<rect x="350" y="88" width="16" height="30" fill="#7A3A22"/>{smoke}
+<rect x="300" y="182" width="30" height="48" rx="3" fill="#7A4A2A"/><rect x="264" y="148" width="24" height="22" fill="#FFE8A8"/><rect x="340" y="148" width="24" height="22" fill="#FFE8A8"/>
+<path d="M276 148 V170 M264 159 H288 M352 148 V170 M340 159 H364" stroke="#A0442C" stroke-width="2"/>
+<g transform="translate(410 192)"><circle r="46" fill="none" stroke="#7A4A2A" stroke-width="6"/><g>{spokes}<animateTransform attributeName="transform" type="rotate" values="0;360" dur="7s" repeatCount="indefinite"/></g><circle r="8" fill="#5A3418"/></g>
+<g transform="translate(220 230)">
+  <rect x="-9" y="-34" width="18" height="26" rx="6" fill="#3E6FB8"/><rect x="-6" y="-34" width="12" height="10" fill="#3E6FB8"/>
+  <rect x="-8" y="-10" width="6" height="10" fill="#2B2340"/><rect x="2" y="-10" width="6" height="10" fill="#2B2340"/>
+  <circle cy="-42" r="8" fill="#C68A5E"/><path d="M-9 -44 Q0 -54 9 -44 Z" fill="#E9B949"/><rect x="-11" y="-45" width="22" height="3" rx="1.5" fill="#E9B949"/>
+  <rect x="-22" y="-30" width="12" height="16" rx="1.5" fill="#FFFFFF"/><path d="M-20 -26 H-12 M-20 -22 H-12" stroke="#5E9A4A" stroke-width="1.5"/>
+</g>
+<g transform="translate(150 66)"><path d="M-46 14 a14 14 0 0 1 10 -24 a20 20 0 0 1 36 -6 a18 18 0 0 1 34 10 a12 12 0 0 1 2 24 H-40 a10 10 0 0 1 -6 -4 Z" fill="#FFFFFF"/>
+  <path d="M8 26 L18 40 L22 24" fill="#FFFFFF"/>
+  <g transform="translate(-14 10)"><path d="M0 6 C-12 -4 -6 -16 0 -9 C6 -16 12 -4 0 6 Z" fill="#E5484D">
+    <animateTransform attributeName="transform" type="scale" values="1;1.25;1;1.15;1" keyTimes="0;0.15;0.3;0.45;1" dur="1.2s" repeatCount="indefinite"/></path></g>
+  <polyline points="0,10 8,10 12,2 16,18 20,6 24,10 34,10" fill="none" stroke="#3FAE6A" stroke-width="2.2" stroke-linejoin="round"/></g>
+"""
+
+
+def scene_easeexpense():
+    bars = "".join(f'<text x="78" y="{150 + k * 22}" font-family="{SANS}" font-size="10" font-weight="700" fill="#6B4A2A">{lab}</text>'
+                   f'<rect x="112" y="{142 + k * 22}" width="60" height="9" rx="4.5" fill="#F2E3C8"/>'
+                   f'<rect x="112" y="{142 + k * 22}" width="10" height="9" rx="4.5" fill="{c}"><animate attributeName="width" values="6;{w};{w};6" keyTimes="0;0.6;0.95;1" dur="8s" begin="-{k * 0.5}s" repeatCount="indefinite"/></rect>'
+                   for k, (lab, w, c) in enumerate((("Food", 44, "#3FAE6A"), ("Travel", 30, "#3FAE6A"), ("Bills", 58, "#E5484D"))))
+    leaves = "".join(f'<path d="M454 196 Q{454 + dx} {150 + dy} {454 + dx * 1.6:.0f} {140 + dy}" stroke="#3E8A4A" stroke-width="7" fill="none" stroke-linecap="round">'
+                     f'<animateTransform attributeName="transform" type="rotate" values="-4 454 196;4 454 196;-4 454 196" dur="{3 + k * 0.4:.1f}s" repeatCount="indefinite"/></path>'
+                     for k, (dx, dy) in enumerate(((-22, 0), (-6, -18), (14, -6), (24, 10))))
+    return f"""
+<defs><linearGradient id="wallE" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDE8C8"/><stop offset="1" stop-color="#F3C88F"/></linearGradient></defs>
+<rect width="520" height="270" fill="url(#wallE)"/>
+<rect x="330" y="26" width="110" height="80" rx="6" fill="#BFE3F5" stroke="#A8703F" stroke-width="6"/><path d="M385 26 V106 M330 66 H440" stroke="#A8703F" stroke-width="4"/>
+<rect y="222" width="520" height="48" fill="#8A5A35"/><rect y="218" width="520" height="8" fill="#A8703F"/>
+<g><rect x="66" y="112" width="118" height="104" rx="6" fill="#FFF8EC" stroke="#D9B98A" stroke-width="2"/>
+  <text x="125" y="132" text-anchor="middle" font-family="{SERIF}" font-size="13" font-weight="700" fill="#6B4A2A">Budget</text>{bars}</g>
+<g opacity="0"><g><rect x="-13" y="-9" width="26" height="18" rx="2" fill="#FFFFFF" stroke="#E5484D" stroke-width="1.6"/><path d="M-13 -9 L0 2 L13 -9" stroke="#E5484D" stroke-width="1.6" fill="none"/>
+  <animateTransform attributeName="transform" type="translate" values="170 150;230 70" keyTimes="0;1" dur="8s" repeatCount="indefinite"/></g>
+  <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.58;0.62;0.85;1" dur="8s" repeatCount="indefinite"/></g>
+<g><g transform="translate(280 172)">
+  <ellipse rx="78" ry="56" fill="#F7A1B5"/><ellipse cx="-10" cy="-8" rx="54" ry="34" fill="#FFC2D1" opacity="0.5"/>
+  <path d="M28 -48 L42 -70 L50 -42 Z M-6 -54 L2 -76 L14 -50 Z" fill="#F28AA4"/>
+  <ellipse cx="74" cy="4" rx="18" ry="15" fill="#F27E9A"/><ellipse cx="69" cy="3" rx="3" ry="5" fill="#B04A64"/><ellipse cx="80" cy="3" rx="3" ry="5" fill="#B04A64"/>
+  <ellipse cx="40" cy="-18" rx="4" ry="5" fill="#3A1A24"><animate attributeName="ry" values="5;5;0.6;5" keyTimes="0;0.9;0.95;1" dur="4s" repeatCount="indefinite"/></ellipse>
+  <rect x="-20" y="-58" width="40" height="7" rx="3.5" fill="#B04A64"/>
+  <rect x="-54" y="40" width="18" height="22" rx="6" fill="#F28AA4"/><rect x="-20" y="44" width="18" height="20" rx="6" fill="#F28AA4"/><rect x="24" y="44" width="18" height="20" rx="6" fill="#F28AA4"/><rect x="50" y="38" width="18" height="22" rx="6" fill="#F28AA4"/>
+  <path d="M-78 -6 q-14 -6 -8 -16 q8 -4 6 6" stroke="#F28AA4" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -7;0 0;0 0" keyTimes="0;0.5;0.62;0.75;1" dur="2s" repeatCount="indefinite"/></g>
+<g><circle r="11" fill="#FFD23F" stroke="#B8860B" stroke-width="2"/><text y="4.5" text-anchor="middle" font-family="{SANS}" font-size="13" font-weight="900" fill="#8A6200">₹</text>
+  <animateTransform attributeName="transform" type="translate" values="280 -20;280 112;280 112" keyTimes="0;0.5;1" dur="2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.52;1" dur="2s" repeatCount="indefinite"/></g>
+<rect x="436" y="196" width="36" height="26" rx="4" fill="#C8643A"/>{leaves}
+"""
+
+
+SHOWS = {
+    "aegis-rag": dict(scene=scene_aegis, bg=("#0E1A3A", "#24356F"), line="Every answer knows who is asking."),
+    "hirebench": dict(scene=scene_hirebench, bg=("#3E0A18", "#7A1A2E"), line="The interviewer who read your resume."),
+    "mira": dict(scene=scene_mira, bg=("#1A0F40", "#3D2280"), line="Change the model. Keep the conversation."),
+    "phishguard": dict(scene=scene_phishguard, bg=("#06303A", "#0F5A66"), line="Four layers between you and the bait."),
+    "technoexpand": dict(scene=scene_technoexpand, bg=("#0F2E1E", "#1F5A36"), line="Hears trouble before the machine breaks."),
+    "easeexpense": dict(scene=scene_easeexpense, bg=("#3A1E0A", "#7A4512"), line="Your budget, with a friendly nudge."),
+}
+
+
+def deco_corner(x, y, sx, sy):
+    rays = "".join(f'<path d="M0 0 L{34 * math.cos(math.radians(a)):.1f} {34 * math.sin(math.radians(a)):.1f}" stroke="{GOLD}" stroke-width="1.2"/>' for a in range(0, 91, 15))
+    return (f'<g transform="translate({x} {y}) scale({sx} {sy})" opacity="0.75">{rays}'
+            f'<path d="M34 0 A34 34 0 0 1 0 34" fill="none" stroke="{GOLD}" stroke-width="1.6"/><path d="M20 0 A20 20 0 0 1 0 20" fill="none" stroke="{GOLD}" stroke-width="1.2"/></g>')
+
+
+def lining(t):
+    """Georgia has old-style figures ("0" looks like "o"): set digits in the sans font."""
+    import re
+    return re.sub(r"\d+", lambda m: f'<tspan font-family="{SANS}">{m.group(0)}</tspan>', escape(t))
+
+
+CW, CH = 600, 720
 for idx, p in enumerate(projects):
-    a = p["accent"]
-    desc = "".join(f'<text x="36" y="{158 + j * 23}" font-family="{SANS}" font-size="15" fill="#C7CBE6">{escape(l)}</text>'
-                   for j, l in enumerate(wrap(p["text"], 66)[:4]))
-    n = len(p["flow"])
-    gap = 14
-    nw = (528 - (n - 1) * gap) / n
-    fy = 268
-    nodes, arrows = [], []
-    dur = 4.5
-    for i, lab in enumerate(p["flow"]):
-        nx = 36 + i * (nw + gap)
-        fs = 12 if len(lab) * 7 < nw - 8 else 10.5
-        nodes.append(f'<rect x="{nx:.1f}" y="{fy}" width="{nw:.1f}" height="38" rx="8" fill="{PANEL}" stroke="{a}" stroke-opacity="0.55"/>'
-                     f'<rect x="{nx:.1f}" y="{fy}" width="{nw:.1f}" height="38" rx="8" fill="{a}" opacity="0"><animate attributeName="opacity" {pulse(i, n, 0.28)} dur="{dur}s" repeatCount="indefinite"/></rect>'
-                     f'<text x="{nx + nw / 2:.1f}" y="{fy + 23.5}" text-anchor="middle" font-family="{SANS}" font-size="{fs}" font-weight="700" fill="{TEXT}">{escape(lab)}</text>')
-        if i < n - 1:
-            ax = nx + nw
-            arrows.append(f'<path d="M{ax + 2:.1f} {fy + 19} H{ax + gap - 2:.1f} M{ax + gap - 6:.1f} {fy + 15} L{ax + gap - 2:.1f} {fy + 19} L{ax + gap - 6:.1f} {fy + 23}" stroke="{a}" stroke-width="1.6" fill="none" opacity="0.8"/>')
-    x_first, x_last = 36 + nw / 2, 36 + (n - 1) * (nw + gap) + nw / 2
-    dot = (f'<circle r="4.5" fill="{a}" filter="url(#glow)"><animateMotion path="M{x_first:.1f} {fy + 38 + 7} H{x_last:.1f}" dur="{dur}s" repeatCount="indefinite"/></circle>')
-    # one row of chips: shrink the type until the whole stack fits
-    csz = next(z for z in (12.5, 12, 11.5, 11, 10.5) if sum(chip_w(t, z) for t in p["stack"]) + 8 * (len(p["stack"]) - 1) <= CW - 72)
-    chip_svg, _ = chips(p["stack"], 36, CH - 50, a, CW - 72, size=csz)
+    show = SHOWS[p["slug"]]
+    c1, c2 = show["bg"]
+    syn = "".join(f'<text x="300" y="{486 + j * 21}" text-anchor="middle" font-family="{SERIF}" font-size="14.5" fill="{CREAM}" opacity="0.85">{escape(l)}</text>'
+                  for j, l in enumerate(wrap(p["text"], 62)[:3]))
+    title = p["title"].upper()
+    tl = min(len(title) * 33, 470)
+    starring = "  ·  ".join(s.upper() for s in p["stack"])
+    st_len = len(starring) * 9.6
+    st_attr = f' textLength="440" lengthAdjust="spacingAndGlyphs"' if st_len > 440 else ""
+    rays = "".join(f'<path d="M0 0 L{400 * math.cos(math.radians(a)):.0f} {400 * math.sin(math.radians(a)):.0f} L{400 * math.cos(math.radians(a + 6)):.0f} {400 * math.sin(math.radians(a + 6)):.0f} Z" fill="{GOLD}" opacity="0.07"/>' for a in range(0, 360, 12))
     card = f"""
-<svg xmlns="http://www.w3.org/2000/svg" width="{CW}" height="{CH}" viewBox="0 0 {CW} {CH}" role="img" aria-label="{escape(p['title'])}: {escape(p['text'])} Pipeline: {escape(' to '.join(p['flow']))}. {escape(p['stat'])}. Stack: {escape(', '.join(p['stack']))}.">
+<svg xmlns="http://www.w3.org/2000/svg" width="{CW}" height="{CH}" viewBox="0 0 {CW} {CH}" role="img" aria-label="Show poster for {escape(p['title'])}: {escape(show['line'])} {escape(p['text'])} {escape(p['stat'])}. Starring {escape(', '.join(p['stack']))}.">
   <defs>
-    {glow_defs(2.6, 14)}
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0 H0 V24" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/></pattern>
-    <linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{a}" stop-opacity="0.22"/><stop offset="1" stop-color="{a}" stop-opacity="0.02"/></linearGradient>
-    <clipPath id="c"><rect width="{CW}" height="{CH}" rx="20"/></clipPath>
+    {glow_defs(2.4, 10)}
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{GOLD_L}"/><stop offset="0.55" stop-color="{GOLD}"/><stop offset="1" stop-color="#B07A1E"/></linearGradient>
+    <clipPath id="arch"><path d="{ARCH}"/></clipPath>
+    <clipPath id="inner"><rect x="34" y="34" width="532" height="652" rx="8"/></clipPath>
   </defs>
-  <g clip-path="url(#c)">
-    <rect width="{CW}" height="{CH}" fill="{NIGHT}"/>
-    <rect width="{CW}" height="{CH}" fill="url(#grid)"/>
-    <circle cx="{CW - 40}" cy="40" r="120" fill="{a}" opacity="0.10" filter="url(#haze)"/>
-    <rect width="{CW}" height="46" fill="url(#top)"/>
-    <text x="36" y="29" font-family="{MONO}" font-size="12" font-weight="700" fill="{a}" letter-spacing="2">◆ {idx + 1:02d}/{len(projects):02d}  ·  {escape(p['tag'].upper())}</text>
-    <rect x="{CW - 124}" y="12" width="96" height="22" rx="11" fill="{PANEL}" stroke="{GRN}" stroke-opacity="0.6"/>
-    <circle cx="{CW - 110}" cy="23" r="4" fill="{GRN}" filter="url(#glow)">{blink(1.1, 0.15)}</circle>
-    <text x="{CW - 99}" y="27.5" font-family="{MONO}" font-size="11" font-weight="700" fill="{GRN}" letter-spacing="1">LIVE DEMO</text>
-    <text x="34" y="100" font-family="{SANS}" font-size="40" font-weight="800" letter-spacing="-0.5" fill="{a}" filter="url(#haze)" opacity="0.55">{escape(p['title'])}</text>
-    <text x="34" y="100" font-family="{SANS}" font-size="40" font-weight="800" letter-spacing="-0.5" fill="#FFFFFF">{escape(p['title'])}</text>
-    <rect x="36" y="116" width="70" height="3.5" rx="1.75" fill="{a}" filter="url(#glow)"/>
-    {desc}
-    <text x="36" y="258" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{DIM}" letter-spacing="3">HOW IT WORKS</text>
-    {''.join(nodes)}{''.join(arrows)}{dot}
-    <rect x="36" y="{CH - 98}" width="528" height="34" rx="8" fill="{a}" fill-opacity="0.10" stroke="{a}" stroke-opacity="0.5"/>
-    <text x="52" y="{CH - 76}" font-family="{SANS}" font-size="14" font-weight="700" fill="{a}">★</text>
-    <text x="72" y="{CH - 76}" font-family="{SANS}" font-size="14" font-weight="600" fill="#FFFFFF">{escape(p['stat'])}</text>
-    {chip_svg}
+  <rect width="{CW}" height="{CH}" rx="20" fill="#1A0E08"/>
+  {bulbs(20, 20, 580, 700, step=20, r=3.4, color="#FFE08A")}
+  <rect x="34" y="34" width="532" height="652" rx="8" fill="url(#bg)"/>
+  <g clip-path="url(#inner)">
+    <g transform="translate(300 210)"><g>{rays}<animateTransform attributeName="transform" type="rotate" values="0;360" dur="90s" repeatCount="indefinite"/></g></g>
+    <path d="M60 686 L180 120 L260 686 Z" fill="#FFF3C4" opacity="0.05"><animateTransform attributeName="transform" type="rotate" values="-8 60 686;8 60 686;-8 60 686" dur="10s" repeatCount="indefinite"/></path>
+    <path d="M540 686 L420 120 L340 686 Z" fill="#FFF3C4" opacity="0.05"><animateTransform attributeName="transform" type="rotate" values="8 540 686;-8 540 686;8 540 686" dur="11s" repeatCount="indefinite"/></path>
   </g>
-  <rect x="1" y="1" width="{CW - 2}" height="{CH - 2}" rx="19" fill="none" stroke="{a}" stroke-width="2"><animate attributeName="stroke-opacity" values="0.35;0.9;0.35" dur="3.2s" repeatCount="indefinite"/></rect>
+  <rect x="42" y="42" width="516" height="636" rx="5" fill="none" stroke="{GOLD}" stroke-width="1.5" opacity="0.8"/>
+  <rect x="47" y="47" width="506" height="626" rx="4" fill="none" stroke="{GOLD}" stroke-width="0.8" opacity="0.6"/>
+  {deco_corner(47, 47, 1, 1)}{deco_corner(553, 47, -1, 1)}{deco_corner(47, 673, 1, -1)}{deco_corner(553, 673, -1, -1)}
+  <text x="300" y="74" text-anchor="middle" font-family="{SERIF}" font-size="11.5" font-weight="700" fill="{GOLD}" letter-spacing="5">A HARIOM ACHARYA PRODUCTION</text>
+  <g transform="translate(66 88) scale(0.9)">
+    <g clip-path="url(#arch)">{show['scene']()}</g>
+    <path d="{ARCH}" fill="none" stroke="url(#gold)" stroke-width="6"/>
+  </g>
+  <text x="302" y="396" text-anchor="middle" font-family="{SERIF}" font-size="50" font-weight="700" fill="#000000" opacity="0.45" textLength="{tl}" lengthAdjust="spacingAndGlyphs">{escape(title)}</text>
+  <text x="300" y="393" text-anchor="middle" font-family="{SERIF}" font-size="50" font-weight="700" fill="url(#gold)" textLength="{tl}" lengthAdjust="spacingAndGlyphs">{escape(title)}</text>
+  <text x="300" y="430" text-anchor="middle" font-family="{SERIF}" font-style="italic" font-size="19" fill="{CREAM}">“{escape(show['line'])}”</text>
+  <path d="M170 452 H284 M316 452 H430" stroke="{GOLD}" stroke-width="1.2"/><path d="M300 444 L308 452 L300 460 L292 452 Z" fill="{GOLD}"/>
+  {syn}
+  <rect x="78" y="554" width="444" height="34" rx="17" fill="#000000" fill-opacity="0.25" stroke="{GOLD}" stroke-opacity="0.8"/>
+  <text x="300" y="576" text-anchor="middle" font-family="{SERIF}" font-size="14" font-weight="700" fill="{GOLD_L}">★ {lining(p['stat'])}</text>
+  <text x="300" y="616" text-anchor="middle" font-family="{SERIF}" font-size="11" font-weight="700" fill="{GOLD}" letter-spacing="6">STARRING</text>
+  <text x="300" y="640" text-anchor="middle" font-family="{SERIF}" font-size="16" font-weight="700" fill="{CREAM}"{st_attr}>{escape(starring)}</text>
+  <circle cx="226" cy="661" r="3.5" fill="#FF5A6E" filter="url(#glow)">{blink(1.2, 0.2)}</circle>
+  <text x="236" y="665" font-family="{SANS}" font-size="10.5" font-weight="700" fill="{GOLD}" letter-spacing="3">NOW PLAYING · LIVE DEMO</text>
 </svg>
 """
     write(f"projects/{p['slug']}.svg", card)

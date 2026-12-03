@@ -33,7 +33,7 @@ I'm a final-year Computer Engineering student at LDRP-ITR who builds **applied A
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🎬 Featured projects
+## 🎭 Featured projects
 
 <table>
 <tr>
