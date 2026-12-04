@@ -197,7 +197,7 @@ grass = "".join(
     f'{anim_stroke(SEASON["grass"])}<animateTransform attributeName="transform" type="rotate" values="-4 {x} 500;4 {x} 500;-4 {x} 500" dur="{2.5 + (x % 7) * 0.3:.1f}s" repeatCount="indefinite"/></path>'
     for x in range(6, 1200, 14))
 
-facts = [("8.64", "CPI at LDRP-ITR"), ("7", "live projects"), ("2027", "graduating")]
+facts = [("8.64", "CPI at LDRP-ITR"), ("8", "live projects"), ("2027", "graduating")]
 fact_svg = "".join(
     f'<g>{rise(0.3 + k * 0.25)}'
     f'<text x="{72 + k * 168}" y="392" font-family="{SERIF}" font-size="30" font-weight="700" fill="{INK}">{v}</text>'
@@ -205,7 +205,7 @@ fact_svg = "".join(
     for k, (v, lbl) in enumerate(facts))
 
 hero = f"""
-<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Hariom Acharya, Applied AI Engineer. I build LLM pipelines that grow, carefully, into products people can trust: RAG, guardrails, evaluations, voice agents and full-stack apps. 8.64 CPI at LDRP-ITR, 7 live projects, graduating 2027. A tree cycles through the four seasons as petals drift, clouds pass, birds cross and butterflies flutter.">
+<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Hariom Acharya, Applied AI Engineer. I build LLM pipelines that grow, carefully, into products people can trust: RAG, guardrails, evaluations, voice agents and full-stack apps. 8.64 CPI at LDRP-ITR, 8 live projects, graduating 2027. A tree cycles through the four seasons as petals drift, clouds pass, birds cross and butterflies flutter.">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#D6E9F5">{anim_stop(SEASON['sky_top'])}</stop>
@@ -329,7 +329,7 @@ write("seasons.svg", f"""
 # ── At a glance: numbers ─────────────────────────────────────────────
 glance = [("8.64", "CPI", "B.Tech Computer Engineering", S_SPRING),
           ("9.29", "latest SPI", "Grades trending upward", S_SUMMER),
-          ("7", "live projects", "All deployed, code on GitHub", S_AUTUMN),
+          ("8", "live projects", "All deployed, code on GitHub", S_AUTUMN),
           ("2027", "graduating", "LDRP-ITR, Gandhinagar", S_WINTER)]
 GH = 150
 tiles = []
@@ -342,7 +342,7 @@ for k, (num, lbl, sub, ink) in enumerate(glance):
         f'<text x="{38 + sum(13 if c == "." else 28.5 for c in num):.0f}" y="80" font-family="{SERIF}" font-size="17" font-style="italic" fill="{INK}">{escape(lbl)}</text>'
         f'<text x="28" y="114" font-family="{SANS}" font-size="14" fill="{SOFT_INK}">{escape(sub)}</text></g></g>')
 write("glance.svg", f"""
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{GH}" viewBox="0 0 1200 {GH}" role="img" aria-label="At a glance: 8.64 CPI in B.Tech Computer Engineering, 9.29 latest SPI, 7 live projects, graduating in 2027 from LDRP-ITR, Gandhinagar.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{GH}" viewBox="0 0 1200 {GH}" role="img" aria-label="At a glance: 8.64 CPI in B.Tech Computer Engineering, 9.29 latest SPI, 8 live projects, graduating in 2027 from LDRP-ITR, Gandhinagar.">
   <defs>{paper()}</defs>
   {''.join(tiles)}
 </svg>

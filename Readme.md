@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://hariomacharya.vercel.app">
-    <img src="./assets/hero.svg" width="100%" alt="Hariom Acharya, Applied AI Engineer. I build LLM pipelines that grow, carefully, into products people can trust. 8.64 CPI, 7 live projects, graduating 2027." />
+    <img src="./assets/hero.svg" width="100%" alt="Hariom Acharya, Applied AI Engineer. I build LLM pipelines that grow, carefully, into products people can trust. 8.64 CPI, 8 live projects, graduating 2027." />
   </a>
 </p>
 
@@ -12,7 +12,7 @@
   <a href="https://hariomacharya.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hariomacharya.vercel.app-1F6FB2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/hariom-a-218649318/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C98A06?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:hariomacharya2@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D9531E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/HariomAcharya17/vigil"><img src="https://img.shields.io/badge/New-Vigil-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="New: Vigil" /></a>
+  <a href="https://vigil-two-brown.vercel.app"><img src="https://img.shields.io/badge/New-Vigil-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="New: Vigil" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -26,7 +26,7 @@ I'm a final-year Computer Engineering student at LDRP-ITR, Gandhinagar, and I bu
 </p>
 
 <p align="center">
-  <img src="./assets/glance.svg" width="100%" alt="At a glance: 8.64 CPI, 9.29 latest SPI, 7 live projects, graduating 2027." />
+  <img src="./assets/glance.svg" width="100%" alt="At a glance: 8.64 CPI, 9.29 latest SPI, 8 live projects, graduating 2027." />
 </p>
 
 <p align="center"><i>Currently growing: AI agents, LLM evaluation and retrieval quality · Gandhinagar, India · Open to AI engineering internships and roles</i></p>
@@ -48,8 +48,8 @@ I'm a final-year Computer Engineering student at LDRP-ITR, Gandhinagar, and I bu
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/HariomAcharya17/vigil"><img src="./assets/projects/vigil.svg" width="100%" alt="Vigil" /></a>
-<p align="center">💻 <a href="https://github.com/HariomAcharya17/vigil">Code</a> · 📖 <a href="https://hariomacharya.vercel.app/projects/vigil">Case study</a></p>
+<a href="https://vigil-two-brown.vercel.app"><img src="./assets/projects/vigil.svg" width="100%" alt="Vigil" /></a>
+<p align="center">🌐 <a href="https://vigil-two-brown.vercel.app">Live demo</a> · 💻 <a href="https://github.com/HariomAcharya17/vigil">Code</a> · 📖 <a href="https://hariomacharya.vercel.app/projects/vigil">Case study</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://hire-bench.vercel.app"><img src="./assets/projects/hirebench.svg" width="100%" alt="HireBench" /></a>
