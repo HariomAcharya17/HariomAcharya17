@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Lora&weight=500&size=22&pause=1300&color=B4532A&center=true&vCenter=true&width=760&lines=%F0%9F%8C%B1+Retrieval+that+respects+who+is+asking;%F0%9F%8C%BF+Guardrails+before+and+after+the+model;%F0%9F%8D%82+Evaluations+on+every+release;%F0%9F%93%9A+Research+tools+that+cite+their+sources;%E2%9D%84%EF%B8%8F+Voice+agents+that+talk+back+in+real+time" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Lora&weight=500&size=22&pause=1300&color=B4532A&center=true&vCenter=true&width=760&lines=%F0%9F%8C%B1+Retrieval+that+respects+who+is+asking;%F0%9F%8C%BF+Guardrails+before+and+after+the+model;%F0%9F%8D%82+Evaluations+on+every+release;%F0%9F%93%9A+Research+tools+that+cite+their+sources;%F0%9F%8E%AF+Red-teaming+AI+apps+before+users+do;%E2%9D%84%EF%B8%8F+Voice+agents+that+talk+back+in+real+time" alt="Typing animation" />
 </p>
 
 <p align="center">
   <a href="https://hariomacharya.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hariomacharya.vercel.app-1F6FB2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/hariom-a-218649318/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C98A06?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:hariomacharya2@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D9531E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://ai-research-assistant-snowy-two.vercel.app"><img src="https://img.shields.io/badge/New-Research%20Desk-B42318?style=for-the-badge&logo=bookstack&logoColor=white" alt="New: Research Desk" /></a>
+  <a href="https://github.com/HariomAcharya17/vigil"><img src="https://img.shields.io/badge/New-Vigil-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="New: Vigil" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -48,27 +48,31 @@ I'm a final-year Computer Engineering student at LDRP-ITR, Gandhinagar, and I bu
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/HariomAcharya17/vigil"><img src="./assets/projects/vigil.svg" width="100%" alt="Vigil" /></a>
+<p align="center">💻 <a href="https://github.com/HariomAcharya17/vigil">Code</a> · 📖 <a href="https://hariomacharya.vercel.app/projects/vigil">Case study</a></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://hire-bench.vercel.app"><img src="./assets/projects/hirebench.svg" width="100%" alt="HireBench" /></a>
 <p align="center">🌐 <a href="https://hire-bench.vercel.app">Live demo</a> · 💻 <a href="https://github.com/HariomAcharya17/Hirebench">Code</a> · 📖 <a href="https://hariomacharya.vercel.app/projects/hirebench">Case study</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://mira-aichatbot.vercel.app/"><img src="./assets/projects/mira.svg" width="100%" alt="MIRA AI Studio" /></a>
 <p align="center">🌐 <a href="https://mira-aichatbot.vercel.app/">Live demo</a> · 💻 <a href="https://github.com/HariomAcharya17/MIRA">Code</a> · 📖 <a href="https://hariomacharya.vercel.app/projects/mira-ai-studio">Case study</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://your-phish-guard.vercel.app/"><img src="./assets/projects/phishguard.svg" width="100%" alt="PhishGuard" /></a>
 <p align="center">🌐 <a href="https://your-phish-guard.vercel.app/">Live demo</a> · 💻 <a href="https://github.com/HariomAcharya17/phishguard-api">Code</a> · 📖 <a href="https://hariomacharya.vercel.app/projects/phish-guard">Case study</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://machine-prediction-live.vercel.app/"><img src="./assets/projects/technoexpand.svg" width="100%" alt="TechnoExpand" /></a>
 <p align="center">🌐 <a href="https://machine-prediction-live.vercel.app/">Live demo</a> · 💻 <a href="https://github.com/HariomAcharya17/Techno-Expand">Code</a> · 📖 <a href="https://hariomacharya.vercel.app/projects/iot-based-machine-failure-prediction">Case study</a></p>
 </td>
-</tr>
-<tr>
-<td colspan="2" align="center" valign="top">
-<a href="https://ease-expense-ashen.vercel.app/"><img src="./assets/projects/easeexpense.svg" width="50%" alt="EaseExpense" /></a>
+<td width="50%" valign="top">
+<a href="https://ease-expense-ashen.vercel.app/"><img src="./assets/projects/easeexpense.svg" width="100%" alt="EaseExpense" /></a>
 <p align="center">🌐 <a href="https://ease-expense-ashen.vercel.app/">Live demo</a> · 💻 <a href="https://github.com/HariomAcharya17/EaseExpense">Code</a> · 📖 <a href="https://hariomacharya.vercel.app/projects/ease-expense">Case study</a></p>
 </td>
 </tr>
@@ -89,7 +93,7 @@ I'm a final-year Computer Engineering student at LDRP-ITR, Gandhinagar, and I bu
 ## 🌿 Journey
 
 <p align="center">
-  <img src="./assets/journey.svg" width="100%" alt="Journey from starting B.Tech in 2023, through volunteering, certificates, MIRA, the NST internship, Aegis RAG, HireBench, PhishGuard, TechnoExpand and Research Desk, to graduation in June 2027." />
+  <img src="./assets/journey.svg" width="100%" alt="Journey from starting B.Tech in 2023, through volunteering, certificates, MIRA, the NST internship, Aegis RAG, HireBench, PhishGuard, TechnoExpand, Research Desk and Vigil, to graduation in June 2027." />
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />

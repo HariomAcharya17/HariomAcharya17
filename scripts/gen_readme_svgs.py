@@ -394,6 +394,12 @@ projects = [
          flow=["Idea", "10+ sources", "BM25 + AI", "Explain", "Cite"],
          stat="Every summary point links to the passage it came from",
          stack=["Next.js", "Groq", "OpenAlex", "arXiv", "Transformers.js"]),
+    dict(slug="vigil", season="DUSK", title="Vigil", tag="Applied AI · Red-teaming",
+         bg1="#F4F3FE", bg2="#E1DEFA", ink="#3730A3", chip="#ECEAFD", chipb="#C4BEF3", kind="leaf", petals=["#6D63E8", "#8E86F0", "#4F46E5"],
+         text="Red-teaming for AI apps. Paste a chatbot's API URL and it runs 60 attack and quality probes, from prompt injection to hallucination, then grades the app and shows how to fix each failure.",
+         flow=["URL or cURL", "Connect", "60 probes", "Canary check", "Grade + fix"],
+         stat="Fresh canary tokens every run make leak checks exact",
+         stack=["FastAPI", "Next.js", "Claude", "SQLite", "pytest"]),
     dict(slug="hirebench", season="AUTUMN", title="HireBench", tag="Applied AI · Voice agent",
          bg1="#FFF6EA", bg2="#FDE3C3", ink="#9A3412", chip="#FFEDD5", chipb="#F9C98E", kind="leaf", petals=["#E8772E", "#F2A33A", "#D9532B"],
          text="A hiring platform with Ava, a live voice AI interviewer who has read your resume. She follows up, corrects and teaches, in English or Hindi, then a coding round runs real code.",
@@ -532,7 +538,7 @@ milestones = [
     ("FEB 2026", "AI Engineer course", "Udemy certificate", CERT),
     ("MAY 2026", "Intern at NST", "Built EaseExpense", WORK),
     ("2026", "Aegis · HireBench", "PhishGuard · TechnoExpand", PROJ),
-    ("DEC 2026", "Research Desk", "AI research assistant", PROJ),
+    ("DEC 2026", "Research Desk", "Vigil · LLM red-teaming", PROJ),
     ("JUN 2027", "Graduation", "B.Tech CE, LDRP-ITR", EDU),
 ]
 JW, JH = 1200, 480

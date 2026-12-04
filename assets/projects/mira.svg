@@ -8,62 +8,62 @@
     <path d="M606 18 C 566 38, 526 36, 486 64" stroke="#7A5235" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M551 40 C 544 58, 536 70, 530 84" stroke="#7A5235" stroke-width="2.5" fill="none" stroke-linecap="round"/><g transform="translate(586 22) rotate(-45)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5FB86A"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="2.8s" repeatCount="indefinite"/></path></g><g transform="translate(561 32) rotate(2)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7BC97F"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.1s" repeatCount="indefinite"/></path></g><g transform="translate(534 40) rotate(-41)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#4CA45A"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.4s" repeatCount="indefinite"/></path></g><g transform="translate(506 52) rotate(6)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5FB86A"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="3.7s" repeatCount="indefinite"/></path></g><g transform="translate(486 64) rotate(-37)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7BC97F"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.0s" repeatCount="indefinite"/></path></g><g transform="translate(540 64) rotate(10)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#4CA45A"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.3s" repeatCount="indefinite"/></path></g><g transform="translate(528 84) rotate(-33)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5FB86A"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.6s" repeatCount="indefinite"/></path></g><g transform="translate(576 42) rotate(14)"><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7BC97F"><animateTransform attributeName="transform" type="rotate" values="-10;10;-10" dur="4.9s" repeatCount="indefinite"/></path></g>
     
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="9.0s" begin="-6.9s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="459 -20;505 215;441 450" dur="9.0s" begin="-6.9s" repeatCount="indefinite"/>
-      <g transform="scale(0.68)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;219" dur="9.0s" begin="-6.9s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#4CA45A"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="11.6s" begin="-6.9s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="407 -20;340 215;434 450" dur="11.6s" begin="-6.9s" repeatCount="indefinite"/>
+      <g transform="scale(0.92)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-477" dur="11.6s" begin="-6.9s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7BC97F"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="9.1s" begin="-3.8s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="379 -20;311 215;406 450" dur="9.1s" begin="-3.8s" repeatCount="indefinite"/>
-      <g transform="scale(0.87)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;200" dur="9.1s" begin="-3.8s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#4CA45A"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="10.3s" begin="-8.0s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="516 -20;582 215;490 450" dur="10.3s" begin="-8.0s" repeatCount="indefinite"/>
+      <g transform="scale(0.92)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-514" dur="10.3s" begin="-8.0s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5FB86A"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="8.3s" begin="-0.5s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="367 -20;432 215;341 450" dur="8.3s" begin="-0.5s" repeatCount="indefinite"/>
-      <g transform="scale(0.76)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-539" dur="8.3s" begin="-0.5s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7BC97F"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="11.7s" begin="-9.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="539 -20;591 215;518 450" dur="11.7s" begin="-9.6s" repeatCount="indefinite"/>
+      <g transform="scale(0.91)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;346" dur="11.7s" begin="-9.6s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#4CA45A"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="11.3s" begin="-5.9s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="380 -20;419 215;364 450" dur="11.3s" begin="-5.9s" repeatCount="indefinite"/>
-      <g transform="scale(0.79)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;535" dur="11.3s" begin="-5.9s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5FB86A"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="11.8s" begin="-2.9s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="381 -20;408 215;371 450" dur="11.8s" begin="-2.9s" repeatCount="indefinite"/>
+      <g transform="scale(0.63)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-533" dur="11.8s" begin="-2.9s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5FB86A"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="8.4s" begin="-0.7s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="358 -20;293 215;384 450" dur="8.4s" begin="-0.7s" repeatCount="indefinite"/>
-      <g transform="scale(0.77)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;308" dur="8.4s" begin="-0.7s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7BC97F"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="8.4s" begin="-0.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="399 -20;456 215;376 450" dur="8.4s" begin="-0.8s" repeatCount="indefinite"/>
+      <g transform="scale(0.80)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-264" dur="8.4s" begin="-0.8s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7BC97F"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="11.5s" begin="-2.3s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="353 -20;398 215;335 450" dur="11.5s" begin="-2.3s" repeatCount="indefinite"/>
-      <g transform="scale(0.82)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;445" dur="11.5s" begin="-2.3s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#5FB86A"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="11.4s" begin="-8.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="491 -20;436 215;513 450" dur="11.4s" begin="-8.5s" repeatCount="indefinite"/>
+      <g transform="scale(0.94)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;286" dur="11.4s" begin="-8.5s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7BC97F"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="9.2s" begin="-5.8s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="494 -20;536 215;477 450" dur="9.2s" begin="-5.8s" repeatCount="indefinite"/>
-      <g transform="scale(0.76)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;-469" dur="9.2s" begin="-5.8s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7BC97F"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="9.3s" begin="-4.1s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="396 -20;432 215;382 450" dur="9.3s" begin="-4.1s" repeatCount="indefinite"/>
+      <g transform="scale(0.67)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-297" dur="9.3s" begin="-4.1s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7BC97F"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="8.3s" begin="-5.0s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="translate" values="381 -20;341 215;397 450" dur="8.3s" begin="-5.0s" repeatCount="indefinite"/>
-      <g transform="scale(0.75)">
-        <g><animateTransform attributeName="transform" type="rotate" values="0;449" dur="8.3s" begin="-5.0s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7BC97F"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.1;0.85;1" dur="10.5s" begin="-2.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="588 -20;534 215;610 450" dur="10.5s" begin="-2.4s" repeatCount="indefinite"/>
+      <g transform="scale(0.92)">
+        <g><animateTransform attributeName="transform" type="rotate" values="0;-182" dur="10.5s" begin="-2.4s" repeatCount="indefinite"/><path d="M0 -9 C 7 -5, 7 5, 0 9 C -7 5, -7 -5, 0 -9 Z" fill="#7BC97F"></path><path d="M0 -8 L0 8" stroke="#00000022" stroke-width="0.8"/></g>
       </g>
     </g>
-    <text x="36" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#256D35" opacity="0.75">04  ·  SUMMER  ·  APPLIED AI · MULTI-MODEL</text>
+    <text x="36" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#256D35" opacity="0.75">05  ·  SUMMER  ·  APPLIED AI · MULTI-MODEL</text>
     <text x="34" y="118" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="44" font-style="italic" font-weight="700" fill="#3B2A20">MIRA AI Studio</text>
     <rect x="36" y="134" width="64" height="4" rx="2" fill="#256D35" opacity="0.6"/>
     <text x="36" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#6B5646">A chat studio for open models from Groq and NVIDIA. Switch</text><text x="36" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#6B5646">models mid-conversation without losing context, with answers</text><text x="36" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#6B5646">grounded in live web search and sources.</text>
