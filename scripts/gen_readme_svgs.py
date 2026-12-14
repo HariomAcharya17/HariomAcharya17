@@ -6,8 +6,8 @@ quote, divider, and projects/<slug>.svg.
 
 Theme: warm paper backgrounds, serif type and the four seasons. The hero's tree
 cycles spring blossom, summer green, autumn orange and winter frost while petals
-drift, clouds pass, birds cross and butterflies flutter. Each project card has
-its own season and shows its pipeline. The journey is a vine that grows across
+drift, clouds pass, birds cross and butterflies flutter. Project cards are kept
+quiet and static: title, a short description and the stack. The journey is a vine that grows across
 the page and blooms at each milestone.
 SVGs use SMIL animation only: GitHub renders it inside <img>; no JS, no web fonts.
 One-shot animations end in their resting state, so a renderer without SMIL
@@ -380,102 +380,56 @@ def sprig(x, y, colors, kind):
     return "".join(parts)
 
 
-CW, CH = 600, 430
+# Quiet, static cards: paper background, serif title, a short description and
+# the stack in plain text. One small leaf in the project's colour is the only ornament.
+CW, CH = 600, 270
 projects = [
-    dict(slug="aegis-rag", season="SPRING", title="Aegis RAG", tag="Applied AI · Security",
-         bg1="#EFF6FD", bg2="#D9E8F7", ink="#1D4E89", chip="#E3EEF9", chipb="#B5CFEA", kind="leaf", petals=["#86BC4A", "#A3CF62", "#5E9E3A"],
-         text="A company AI assistant where each person only gets answers from the documents their role allows. Postgres Row Level Security filters every row before the model reads anything.",
-         flow=["User + role", "RLS filter", "pgvector", "LLM", "Eval gate"],
-         stat="0 leaked secrets across every role in the CI eval gate",
-         stack=["Next.js", "pgvector", "RLS", "Groq", "Gemini", "Langfuse"]),
-    dict(slug="research-desk", season="HIGH SUMMER", title="Research Desk", tag="Applied AI · Research",
-         bg1="#FFFAEB", bg2="#FCEBB8", ink="#7A4E00", chip="#FEF3D0", chipb="#F0CF75", kind="leaf", petals=["#E8B023", "#F2C94C", "#D4930D"],
-         text="An AI research assistant. It searches 10+ scholarly databases, ranks and explains the closest papers, finds research gaps and builds verified references.",
-         flow=["Idea", "10+ sources", "BM25 + AI", "Explain", "Cite"],
-         stat="Every summary point links to the passage it came from",
+    dict(slug="aegis-rag", title="Aegis RAG", tag="Applied AI · Security", ink="#1D4E89", leaf="#5E9E3A",
+         text="An internal assistant that answers from company documents, but only the ones your role is allowed to see. Postgres row-level security filters every document before the model reads it, and an eval suite checks for leaks on each deploy.",
+         stack=["Next.js", "pgvector", "Postgres RLS", "Groq", "Gemini", "Langfuse"]),
+    dict(slug="research-desk", title="Research Desk", tag="Applied AI · Research", ink="#7A4E00", leaf="#D4930D",
+         text="Searches more than ten scholarly databases for papers close to your idea, explains why each one matters and points out gaps in the field. Every summary point links back to the passage it came from.",
          stack=["Next.js", "Groq", "OpenAlex", "arXiv", "Transformers.js"]),
-    dict(slug="vigil", season="DUSK", title="Vigil", tag="Applied AI · Red-teaming",
-         bg1="#F4F3FE", bg2="#E1DEFA", ink="#3730A3", chip="#ECEAFD", chipb="#C4BEF3", kind="leaf", petals=["#6D63E8", "#8E86F0", "#4F46E5"],
-         text="Red-teaming for AI apps. Paste a chatbot's API URL and it runs 60 attack and quality probes, from prompt injection to hallucination, then grades the app and shows how to fix each failure.",
-         flow=["URL or cURL", "Connect", "60 probes", "Canary check", "Grade + fix"],
-         stat="Fresh canary tokens every run make leak checks exact",
+    dict(slug="vigil", title="Vigil", tag="AI safety · Testing", ink="#3730A3", leaf="#6D63E8",
+         text="Point it at a chatbot's API and it runs 60 attack and quality probes, from prompt injection to made-up answers. It then grades the app and explains how to fix each failure.",
          stack=["FastAPI", "Next.js", "Claude", "SQLite", "pytest"]),
-    dict(slug="hirebench", season="AUTUMN", title="HireBench", tag="Applied AI · Voice agent",
-         bg1="#FFF6EA", bg2="#FDE3C3", ink="#9A3412", chip="#FFEDD5", chipb="#F9C98E", kind="leaf", petals=["#E8772E", "#F2A33A", "#D9532B"],
-         text="A hiring platform with Ava, a live voice AI interviewer who has read your resume. She follows up, corrects and teaches, in English or Hindi, then a coding round runs real code.",
-         flow=["Resume", "Whisper", "Groq LLM", "Ava speaks", "Code round"],
-         stat="Replies stream and are spoken sentence by sentence",
+    dict(slug="hirebench", title="HireBench", tag="Voice AI · Hiring", ink="#9A3412", leaf="#E8772E",
+         text="A hiring platform with Ava, a voice interviewer who has read your resume and asks follow-up questions in English or Hindi. A coding round then runs your code in the browser.",
          stack=["Next.js", "Neon", "Drizzle", "Groq", "Whisper", "Pyodide"]),
-    dict(slug="mira", season="SUMMER", title="MIRA AI Studio", tag="Applied AI · Multi-model",
-         bg1="#F2FBEF", bg2="#DDF2D6", ink="#256D35", chip="#E5F6E0", chipb="#B6E0A8", kind="leaf", petals=["#5FB86A", "#7BC97F", "#4CA45A"],
-         text="A chat studio for open models from Groq and NVIDIA. Switch models mid-conversation without losing context, with answers grounded in live web search and sources.",
-         flow=["Prompt", "Pick model", "Web search", "Answer", "Sources"],
-         stat="Automatic retries and fallback when a model fails",
+    dict(slug="mira", title="MIRA AI Studio", tag="Chat · Multi-model", ink="#256D35", leaf="#4CA45A",
+         text="A chat studio for open models on Groq and NVIDIA. You can switch models in the middle of a conversation without losing context, and answers can draw on live web search with sources.",
          stack=["React", "TypeScript", "Groq", "NVIDIA", "Tavily"]),
-    dict(slug="phishguard", season="WINTER", title="PhishGuard", tag="Security · Machine learning",
-         bg1="#F5F7FB", bg2="#E3E9F3", ink="#3E5878", chip="#EAF0F7", chipb="#C7D3E3", kind="flake", petals=["#C9D7EA", "#B4C6DE", "#DCE6F2"],
-         text="Scores any URL for phishing risk from four independent layers: reputation feeds, about 35 address rules, domain records and a gradient-boosted hostname model.",
-         flow=["URL", "Feeds", "~35 rules", "Domain", "GBM", "Verdict"],
-         stat="Every verdict explains which layer flagged it",
+    dict(slug="phishguard", title="PhishGuard", tag="Security · Machine learning", ink="#3E5878", leaf="#7D97B8",
+         text="Rates how likely a link is to be phishing using reputation feeds, about 35 address rules, domain records and a gradient-boosted model, and shows which check raised the flag.",
          stack=["FastAPI", "scikit-learn", "Next.js", "VirusTotal"]),
-    dict(slug="technoexpand", season="EARLY SPRING", title="TechnoExpand", tag="IoT · Predictive ML",
-         bg1="#F1F8F7", bg2="#D9EFEA", ink="#1F6B5E", chip="#E0F2EE", chipb="#A9DACF", kind="leaf", petals=["#8BD3C1", "#A7E0B5", "#6CC3A8"],
-         text="A predictive-maintenance dashboard that classifies machine condition as Healthy, Medium or Fail with a Random Forest and estimates remaining useful life.",
-         flow=["ESP32", "FastAPI", "Random Forest", "Condition", "Useful life"],
-         stat="ESP32 prototype streaming live sensor readings",
+    dict(slug="technoexpand", title="TechnoExpand", tag="IoT · Predictive maintenance", ink="#1F6B5E", leaf="#6CC3A8",
+         text="A dashboard that reads live sensor data from an ESP32, classifies a machine as healthy, at risk or failing with a random forest, and estimates how long it has left.",
          stack=["React", "FastAPI", "scikit-learn", "ESP32"]),
-    dict(slug="easeexpense", season="LATE AUTUMN", title="EaseExpense", tag="Full-stack product",
-         bg1="#FEF2F0", bg2="#F8D3CC", ink="#8F1D14", chip="#FCE3DE", chipb="#EBAFA4", kind="leaf", petals=["#B91C1C", "#DC2626", "#E4572E"],
-         text="A budgeting app built during my internship at NST: daily spending against category limits, email alerts before you overspend, and monthly PDF statements.",
-         flow=["Expenses", "Limits", "Email alerts", "Statement", "AI tips"],
-         stat="AI assistant that suggests where to save",
+    dict(slug="easeexpense", title="EaseExpense", tag="Internship · Full-stack", ink="#8F1D14", leaf="#DC2626",
+         text="A budgeting app I built during my internship at NST. It tracks spending against category limits, emails you before you overspend and puts together a monthly PDF statement.",
          stack=["React", "Node.js", "Express", "MongoDB"]),
 ]
 
 for i, p in enumerate(projects):
+    # The old animated cards drew falling leaves here. Draw the same numbers so the
+    # shared random sequence, and with it every other SVG, stays exactly as it was.
+    falling(8, 330, 590, -20, CH + 20, [p["leaf"]], shapes=("leaf",), scale=(0.6, 1.0), dur=(8, 13), opacity=0.75)
+    lines = wrap(p["text"], 62)[:4]
     body = "".join(
-        f'<text x="36" y="{176 + j * 25}" font-family="{SANS}" font-size="16" fill="{SOFT_INK}">{escape(l)}</text>'
-        for j, l in enumerate(wrap(p["text"], 64)[:4])
+        f'<text x="36" y="{118 + j * 24}" font-family="{SANS}" font-size="16" fill="{SOFT_INK}">{escape(l)}</text>'
+        for j, l in enumerate(lines)
     )
-    shapes = ("flake",) if p["kind"] == "flake" else (("petal",) if p["kind"] == "blossom" else ("leaf",))
-    # The pipeline: small stages joined by a stem, lit one after another.
-    fy = 290
-    widths = [len(f) * 6.9 + 20 for f in p["flow"]]
-    gap = (CW - 72 - sum(widths)) / (len(widths) - 1)
-    fx, stages = 36.0, []
-    n = len(p["flow"])
-    for k, (f, w) in enumerate(zip(p["flow"], widths)):
-        a0, a1 = k / n, (k + 0.9) / n
-        stages.append(
-            f'<rect x="{fx:.1f}" y="{fy}" width="{w:.1f}" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.75" stroke="{p["chipb"]}" stroke-width="1.5"/>'
-            f'<rect x="{fx:.1f}" y="{fy}" width="{w:.1f}" height="28" rx="14" fill="{p["petals"][0]}" fill-opacity="0.35" stroke="{p["ink"]}" stroke-opacity="0.6" stroke-width="1.5" opacity="0">'
-            f'<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;{max(a0, 0.001):.3f};{(a0 + a1) / 2:.3f};{a1:.3f};1" dur="{n * 1.1:.1f}s" repeatCount="indefinite"/></rect>'
-            f'<text x="{fx + w / 2:.1f}" y="{fy + 18.5}" text-anchor="middle" font-family="{SANS}" font-size="12" font-weight="600" fill="{p["ink"]}">{escape(f)}</text>')
-        if k < n - 1:
-            mx = fx + w + gap / 2
-            stages.append(f'<path d="M{fx + w + 3:.1f} {fy + 14} H{fx + w + gap - 3:.1f}" stroke="{p["chipb"]}" stroke-width="1.5"/>'
-                          f'<g transform="translate({mx:.1f} {fy + 14}) rotate(90) scale(0.42)"><path d="{LEAF}" fill="{p["petals"][1]}"/></g>')
-        fx += w + gap
+    rule_y = CH - 52
     card = f"""
-<svg xmlns="http://www.w3.org/2000/svg" width="{CW}" height="{CH}" viewBox="0 0 {CW} {CH}" role="img" aria-label="{escape(p['title'])}: {escape(p['text'])} Pipeline: {escape(' to '.join(p['flow']))}. {escape(p['stat'])}. Built with {escape(', '.join(p['stack']))}.">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{p['bg1']}"/><stop offset="1" stop-color="{p['bg2']}"/></linearGradient>
-    <clipPath id="c"><rect width="{CW}" height="{CH}" rx="22"/></clipPath>
-  </defs>
-  <g clip-path="url(#c)">
-    <rect width="{CW}" height="{CH}" fill="url(#bg)"/>
-    {sprig(CW + 6, 18, p['petals'], p['kind'])}
-    {falling(8, 330, 590, -20, CH + 20, p['petals'], shapes=shapes, scale=(0.6, 1.0), dur=(8, 13), opacity=0.75)}
-    <text x="36" y="52" font-family="{SANS}" font-size="12" font-weight="700" letter-spacing="3" fill="{p['ink']}" opacity="0.75">{i + 1:02d}  ·  {escape(p['season'])}  ·  {escape(p['tag'].upper())}</text>
-    <text x="34" y="118" font-family="{SERIF}" font-size="44" font-style="italic" font-weight="700" fill="{INK}">{escape(p['title'])}</text>
-    <rect x="36" y="134" width="64" height="4" rx="2" fill="{p['ink']}" opacity="0.6"/>
-    {body}
-    {''.join(stages)}
-    <g transform="translate(46 {CH - 87})"><path d="{LEAF}" fill="{p['petals'][0]}" transform="rotate(40) scale(0.8)"/></g>
-    <text x="62" y="{CH - 82}" font-family="{SERIF}" font-size="16" font-style="italic" fill="{p['ink']}">{escape(p['stat'])}</text>
-    {chips(p['stack'], 36, CH - 58, p['chip'], p['chipb'], p['ink'], CW - 72)}
-  </g>
-  <rect x="1" y="1" width="{CW - 2}" height="{CH - 2}" rx="21" fill="none" stroke="{p['chipb']}" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="{CW}" height="{CH}" viewBox="0 0 {CW} {CH}" role="img" aria-label="{escape(p['title'])}. {escape(p['text'])} Built with {escape(', '.join(p['stack']))}.">
+  <defs>{paper("cardpaper", "#FFFDF9", "#FBF5EC")}</defs>
+  <rect x="1" y="1" width="{CW - 2}" height="{CH - 2}" rx="14" fill="url(#cardpaper)" stroke="{PAPER_EDGE}" stroke-width="1.5"/>
+  <g transform="translate(43 39) rotate(35) scale(0.62)"><path d="{LEAF}" fill="{p['leaf']}" opacity="0.85"/></g>
+  <text x="56" y="44" font-family="{SANS}" font-size="12" font-weight="600" letter-spacing="1.4" fill="{p['ink']}">{escape(p['tag'].upper())}</text>
+  <text x="35" y="86" font-family="{SERIF}" font-size="32" fill="{INK}">{escape(p['title'])}</text>
+  {body}
+  <path d="M36 {rule_y} H{CW - 36}" stroke="{PAPER_EDGE}" stroke-width="1"/>
+  <text x="36" y="{rule_y + 30}" font-family="{SANS}" font-size="14" fill="#8A7565">{escape('  ·  '.join(p['stack']))}</text>
 </svg>
 """
     write(f"projects/{p['slug']}.svg", card)
